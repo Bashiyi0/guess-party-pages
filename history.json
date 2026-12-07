@@ -1,0 +1,104 @@
+{
+  "timezone": "Asia/Shanghai",
+  "days": 14,
+  "history": [
+    {
+      "date": "2026-12-07",
+      "types": {
+        "lyrics": {
+          "id": "demo-lyrics-1",
+          "type": "lyrics",
+          "typeLabel": "猜歌词",
+          "categoryWeekday": 1,
+          "category": {
+            "weekday": 1,
+            "name": "周一"
+          },
+          "answer": "夜车",
+          "aliases": [],
+          "body": "星期1的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
+          "artist": "演示歌手",
+          "status": "reviewed",
+          "version": 1,
+          "source": "seed-demo",
+          "isNew": false,
+          "createdAt": "2026-12-06T17:08:36.783Z",
+          "updatedAt": "2026-12-06T17:08:36.783Z",
+          "reviewedAt": "2026-12-06T17:08:36.783Z",
+          "publishedDate": "2026-12-07"
+        },
+        "trivia": {
+          "id": "demo-trivia-1",
+          "type": "trivia",
+          "typeLabel": "猜百科",
+          "categoryWeekday": 1,
+          "category": {
+            "weekday": 1,
+            "name": "周一"
+          },
+          "answer": "雨巷",
+          "aliases": [],
+          "body": "这是星期1的演示百科正文，围绕「雨巷」展开，用于验证每日抽取和逐字遮罩。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "seed-demo",
+          "isNew": false,
+          "createdAt": "2026-12-06T17:08:36.777Z",
+          "updatedAt": "2026-12-06T17:08:36.777Z",
+          "reviewedAt": "2026-12-06T17:08:36.777Z",
+          "publishedDate": "2026-12-07"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "types": {
+        "lyrics": {
+          "id": "demo-lyrics-7",
+          "type": "lyrics",
+          "typeLabel": "猜歌词",
+          "categoryWeekday": 7,
+          "category": {
+            "weekday": 7,
+            "name": "周日"
+          },
+          "answer": "旧站台",
+          "aliases": [],
+          "body": "星期7的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
+          "artist": "演示歌手",
+          "status": "reviewed",
+          "version": 1,
+          "source": "seed-demo",
+          "isNew": false,
+          "createdAt": "2026-12-06T17:08:36.819Z",
+          "updatedAt": "2026-12-06T17:08:36.819Z",
+          "reviewedAt": "2026-12-06T17:08:36.819Z",
+          "publishedDate": "2026-12-06"
+        },
+        "trivia": {
+          "id": "demo-trivia-7",
+          "type": "trivia",
+          "typeLabel": "猜百科",
+          "categoryWeekday": 7,
+          "category": {
+            "weekday": 7,
+            "name": "周日"
+          },
+          "answer": "风铃",
+          "aliases": [],
+          "body": "这是星期7的演示百科正文，围绕「风铃」展开，用于验证每日抽取和逐字遮罩。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "seed-demo",
+          "isNew": false,
+          "createdAt": "2026-12-06T17:08:36.817Z",
+          "updatedAt": "2026-12-06T17:08:36.817Z",
+          "reviewedAt": "2026-12-06T17:08:36.817Z",
+          "publishedDate": "2026-12-06"
+        }
+      }
+    }
+  ]
+}

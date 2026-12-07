@@ -1,0 +1,61 @@
+{
+  "type": "lyrics",
+  "questions": [
+    {
+      "categoryWeekday": 1,
+      "categoryName": "周一",
+      "question": {
+        "id": "demo-lyrics-1",
+        "type": "lyrics",
+        "typeLabel": "猜歌词",
+        "categoryWeekday": 1,
+        "category": {
+          "weekday": 1,
+          "name": "周一"
+        },
+        "answer": "夜车",
+        "aliases": [],
+        "body": "星期1的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
+        "artist": "演示歌手",
+        "status": "reviewed",
+        "version": 1,
+        "source": "seed-demo",
+        "isNew": false,
+        "usedDates": [
+          "2026-12-07"
+        ],
+        "createdAt": "2026-12-06T17:08:36.783Z",
+        "updatedAt": "2026-12-06T17:08:36.783Z",
+        "reviewedAt": "2026-12-06T17:08:36.783Z"
+      }
+    },
+    {
+      "categoryWeekday": 7,
+      "categoryName": "周日",
+      "question": {
+        "id": "demo-lyrics-7",
+        "type": "lyrics",
+        "typeLabel": "猜歌词",
+        "categoryWeekday": 7,
+        "category": {
+          "weekday": 7,
+          "name": "周日"
+        },
+        "answer": "旧站台",
+        "aliases": [],
+        "body": "星期7的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
+        "artist": "演示歌手",
+        "status": "reviewed",
+        "version": 1,
+        "source": "seed-demo",
+        "isNew": false,
+        "usedDates": [
+          "2026-12-06"
+        ],
+        "createdAt": "2026-12-06T17:08:36.819Z",
+        "updatedAt": "2026-12-06T17:08:36.819Z",
+        "reviewedAt": "2026-12-06T17:08:36.819Z"
+      }
+    }
+  ]
+}
