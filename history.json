@@ -3,6 +3,63 @@
   "days": 14,
   "history": [
     {
+      "date": "2026-12-12",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-030",
+          "type": "trivia",
+          "categoryId": "history-people",
+          "answer": "武则天",
+          "aliases": [
+            "武曌"
+          ],
+          "body": "中国历史上唯一正统女皇帝，建立武周，晚年退位，与唐高宗合葬在乾陵，留下无字碑。她重视科举，开创殿试，提拔狄仁杰等官员。晚年被迫退位，唐朝复辟，乾陵无字碑任人评说，她曾出家为尼。永徽六年，在“废王立武”事件后被立为皇后。上元元年，加号“天后”，与高宗并称“二圣”，参预朝政。高宗去世后，她以皇太后身份于唐中宗、唐睿宗朝临朝称制。当朝期间，开创殿试、武举、自举、试官等制；经济上采取薄赋敛、息干戈、省力役等措施；军事上与吐蕃频繁交战，复安西四镇，一度使后突厥归降。但她任用酷吏，贬逐老臣，滥杀无辜，晚年豪奢专断，渐生弊政。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E6%AD%A6%E5%88%99%E5%A4%A9/61872；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.851Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "history-people",
+            "name": "历史与人物",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-12"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-040",
+          "type": "lyrics",
+          "categoryId": "rap",
+          "answer": "野狼disco",
+          "aliases": [],
+          "body": "歌名把一种野生动物和一种舞曲风格并置；东北、复古迪斯科和粤语副歌是特点。",
+          "artist": "宝石Gem",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "说唱"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "rap",
+            "name": "说唱",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-12"
+        }
+      }
+    },
+    {
       "date": "2026-12-11",
       "types": {
         "trivia": {
@@ -745,63 +802,6 @@
           },
           "isNew": false,
           "publishedDate": "2026-11-29"
-        }
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "types": {
-        "trivia": {
-          "id": "trivia-v4-009",
-          "type": "trivia",
-          "categoryId": "life-food",
-          "answer": "糖葫芦",
-          "aliases": [
-            "冰糖葫芦"
-          ],
-          "body": "北方冬天常见，把山楂去核串在竹签上，蘸一层熬好的麦芽糖，冷却后糖衣透明发亮。除了山楂，也有草莓、葡萄和橘瓣等变种。熬糖加水熬到能拉丝，裹好后放在抹油的板上冷却；山楂的酸和糖壳的脆形成对比，老北京庙会上还有山药豆和核桃仁版本。北方冬天常见的小吃，一般用山楂串成，糖稀冻硬，吃起来又酸又甜，还很冰。茶楼、戏院、大街小巷到处可见，现已成为中国传统小吃。",
-          "artist": "",
-          "status": "reviewed",
-          "version": 1,
-          "source": "https://wapbaike.baidu.com/item/%E5%86%B0%E7%B3%96%E8%91%AB%E8%8A%A6/5696?fromtitle=%E7%B3%96%E8%91%AB%E8%8A%A6&fromid=504754；百度百科；核验 2026-12-11",
-          "createdAt": "2026-12-11T11:14:05.851Z",
-          "updatedAt": "2026-12-11T11:14:30.949Z",
-          "reviewedAt": "2026-12-11T11:14:30.949Z",
-          "typeLabel": "猜百科",
-          "category": {
-            "id": "life-food",
-            "name": "生活与美食",
-            "type": "trivia"
-          },
-          "isNew": false,
-          "publishedDate": "2026-11-28"
-        },
-        "lyrics": {
-          "id": "lyrics-v4-004",
-          "type": "lyrics",
-          "categoryId": "pop",
-          "answer": "告白气球",
-          "aliases": [],
-          "body": "歌名包含庆典道具；巴黎、甜点和公开表白是画面。",
-          "artist": "周杰伦",
-          "status": "reviewed",
-          "version": 1,
-          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
-          "createdAt": "2026-12-11T11:14:10.854Z",
-          "updatedAt": "2026-12-11T11:14:30.949Z",
-          "reviewedAt": "2026-12-11T11:14:30.949Z",
-          "language": "zh-CN",
-          "tags": [
-            "流行"
-          ],
-          "typeLabel": "猜歌词",
-          "category": {
-            "id": "pop",
-            "name": "流行",
-            "type": "lyrics"
-          },
-          "isNew": false,
-          "publishedDate": "2026-11-28"
         }
       }
     }

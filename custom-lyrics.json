@@ -304,6 +304,42 @@
     },
     {
       "dimension": "artist",
+      "artist": "宝石Gem",
+      "categoryName": "歌手：宝石Gem",
+      "label": "歌手：宝石Gem",
+      "question": {
+        "id": "lyrics-v4-040",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "answer": "野狼disco",
+        "aliases": [],
+        "body": "歌名把一种野生动物和一种舞曲风格并置；东北、复古迪斯科和粤语副歌是特点。",
+        "artist": "宝石Gem",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-12-12"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
       "artist": "陈粒",
       "categoryName": "歌手：陈粒",
       "label": "歌手：陈粒",
@@ -1134,42 +1170,6 @@
         },
         "usedDates": [
           "2026-10-22"
-        ],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "孙燕姿",
-      "categoryName": "歌手：孙燕姿",
-      "label": "歌手：孙燕姿",
-      "question": {
-        "id": "lyrics-v4-010",
-        "type": "lyrics",
-        "categoryId": "pop",
-        "answer": "遇见",
-        "aliases": [],
-        "body": "歌名是相遇；地铁、航班和命运交叉是电影画面。",
-        "artist": "孙燕姿",
-        "status": "reviewed",
-        "version": 1,
-        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
-        "demo": false,
-        "createdAt": "2026-12-11T11:14:10.855Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "language": "zh-CN",
-        "tags": [
-          "流行"
-        ],
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "pop",
-          "name": "流行",
-          "type": "lyrics"
-        },
-        "usedDates": [
-          "2026-10-16"
         ],
         "isNew": false
       }

@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-11T14:49:56.499Z",
+  "generatedAt": "2026-12-11T17:45:04.757Z",
   "types": {
     "trivia": {
-      "id": "trivia-v4-010",
+      "id": "trivia-v4-030",
       "type": "trivia",
-      "categoryId": "life-food",
-      "answer": "臭豆腐",
+      "categoryId": "history-people",
+      "answer": "武则天",
       "aliases": [
-        "臭干子"
+        "武曌"
       ],
-      "body": "豆腐经过发酵后气味浓烈，下油锅炸到外壳金黄酥脆，内部仍柔软，常配辣酱和泡菜。长沙的黑色流派和绍兴的白色流派都很有名。卤水通常含苋菜梗、香菇和香料，炸好后戳洞灌入辣酱和蒜汁；南京、长沙和绍兴的口味各有拥趸，街头摊常配泡菜解腻。",
+      "body": "中国历史上唯一正统女皇帝，建立武周，晚年退位，与唐高宗合葬在乾陵，留下无字碑。她重视科举，开创殿试，提拔狄仁杰等官员。晚年被迫退位，唐朝复辟，乾陵无字碑任人评说，她曾出家为尼。永徽六年，在“废王立武”事件后被立为皇后。上元元年，加号“天后”，与高宗并称“二圣”，参预朝政。高宗去世后，她以皇太后身份于唐中宗、唐睿宗朝临朝称制。当朝期间，开创殿试、武举、自举、试官等制；经济上采取薄赋敛、息干戈、省力役等措施；军事上与吐蕃频繁交战，复安西四镇，一度使后突厥归降。但她任用酷吏，贬逐老臣，滥杀无辜，晚年豪奢专断，渐生弊政。",
       "artist": "",
       "status": "reviewed",
       "version": 1,
-      "source": "https://wapbaike.baidu.com/item/%E8%87%AD%E8%B1%86%E8%85%90/24468；百度百科；核验 2026-12-11",
+      "source": "https://wapbaike.baidu.com/item/%E6%AD%A6%E5%88%99%E5%A4%A9/61872；百度百科；核验 2026-12-11",
       "createdAt": "2026-12-11T11:14:05.851Z",
       "updatedAt": "2026-12-11T11:14:30.949Z",
       "reviewedAt": "2026-12-11T11:14:30.949Z",
       "typeLabel": "猜百科",
       "category": {
-        "id": "life-food",
-        "name": "生活与美食",
+        "id": "history-people",
+        "name": "历史与人物",
         "type": "trivia"
       },
       "isNew": false,
-      "publishedDate": "2026-12-11"
+      "publishedDate": "2026-12-12"
     },
     "lyrics": {
-      "id": "lyrics-v4-031",
+      "id": "lyrics-v4-040",
       "type": "lyrics",
-      "categoryId": "folk",
-      "answer": "一生有你",
+      "categoryId": "rap",
+      "answer": "野狼disco",
       "aliases": [],
-      "body": "歌名是一生的陪伴；校园恋情、时光和承诺是主题。",
-      "artist": "水木年华",
+      "body": "歌名把一种野生动物和一种舞曲风格并置；东北、复古迪斯科和粤语副歌是特点。",
+      "artist": "宝石Gem",
       "status": "reviewed",
       "version": 1,
       "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
       "createdAt": "2026-12-11T11:14:10.855Z",
-      "updatedAt": "2026-12-11T11:14:30.949Z",
-      "reviewedAt": "2026-12-11T11:14:30.949Z",
+      "updatedAt": "2026-12-11T11:14:30.950Z",
+      "reviewedAt": "2026-12-11T11:14:30.950Z",
       "language": "zh-CN",
       "tags": [
-        "民谣"
+        "说唱"
       ],
       "typeLabel": "猜歌词",
       "category": {
-        "id": "folk",
-        "name": "民谣",
+        "id": "rap",
+        "name": "说唱",
         "type": "lyrics"
       },
       "isNew": false,
-      "publishedDate": "2026-12-11"
+      "publishedDate": "2026-12-12"
     }
   },
   "missing": [],
   "categories": [
     {
       "type": "trivia",
-      "id": "life-food",
-      "name": "生活与美食"
+      "id": "history-people",
+      "name": "历史与人物"
     },
     {
       "type": "lyrics",
-      "id": "folk",
-      "name": "民谣"
+      "id": "rap",
+      "name": "说唱"
     }
   ]
 }
