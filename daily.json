@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-11T11:14:56.876Z",
+  "generatedAt": "2026-12-11T14:49:56.499Z",
   "types": {
     "trivia": {
-      "id": "trivia-v4-067",
+      "id": "trivia-v4-010",
       "type": "trivia",
-      "categoryId": "sports",
-      "answer": "围棋",
+      "categoryId": "life-food",
+      "answer": "臭豆腐",
       "aliases": [
-        "围棋"
+        "臭干子"
       ],
-      "body": "在十九乘十九的棋盘上黑白交替落子，围地多者获胜，起源于中国，AlphaGo 曾击败顶尖棋手。中日韩都有职业联赛，棋手按段位分级。布局、定式、官子构成完整理论，AI 改变了训练方式，让子棋用于教学。它是中华民族发明的迄今最久远、最复杂的智力博弈活动之一。南北朝时经朝鲜半岛传入日本，流传到欧美各国。因黑方有先手优势，故规定局终时黑方要贴目给白方。中日韩等不同国家制定的竞赛规则略有不同。",
+      "body": "豆腐经过发酵后气味浓烈，下油锅炸到外壳金黄酥脆，内部仍柔软，常配辣酱和泡菜。长沙的黑色流派和绍兴的白色流派都很有名。卤水通常含苋菜梗、香菇和香料，炸好后戳洞灌入辣酱和蒜汁；南京、长沙和绍兴的口味各有拥趸，街头摊常配泡菜解腻。",
       "artist": "",
       "status": "reviewed",
       "version": 1,
-      "source": "https://wapbaike.baidu.com/item/%E5%9B%B4%E6%A3%8B/111288；百度百科；核验 2026-12-11",
-      "createdAt": "2026-12-11T11:14:05.852Z",
+      "source": "https://wapbaike.baidu.com/item/%E8%87%AD%E8%B1%86%E8%85%90/24468；百度百科；核验 2026-12-11",
+      "createdAt": "2026-12-11T11:14:05.851Z",
       "updatedAt": "2026-12-11T11:14:30.949Z",
       "reviewedAt": "2026-12-11T11:14:30.949Z",
       "typeLabel": "猜百科",
       "category": {
-        "id": "sports",
-        "name": "体育与竞技",
+        "id": "life-food",
+        "name": "生活与美食",
         "type": "trivia"
       },
       "isNew": false,
-      "publishedDate": "2026-12-10"
+      "publishedDate": "2026-12-11"
     },
     "lyrics": {
-      "id": "lyrics-v4-030",
+      "id": "lyrics-v4-031",
       "type": "lyrics",
       "categoryId": "folk",
-      "answer": "同桌的你",
+      "answer": "一生有你",
       "aliases": [],
-      "body": "歌名是同桌；校园、毕业和青春暗恋是主题。",
-      "artist": "老狼",
+      "body": "歌名是一生的陪伴；校园恋情、时光和承诺是主题。",
+      "artist": "水木年华",
       "status": "reviewed",
       "version": 1,
       "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
@@ -53,15 +53,15 @@
         "type": "lyrics"
       },
       "isNew": false,
-      "publishedDate": "2026-12-10"
+      "publishedDate": "2026-12-11"
     }
   },
   "missing": [],
   "categories": [
     {
       "type": "trivia",
-      "id": "sports",
-      "name": "体育与竞技"
+      "id": "life-food",
+      "name": "生活与美食"
     },
     {
       "type": "lyrics",

@@ -1032,6 +1032,42 @@
     },
     {
       "dimension": "artist",
+      "artist": "水木年华",
+      "categoryName": "歌手：水木年华",
+      "label": "歌手：水木年华",
+      "question": {
+        "id": "lyrics-v4-031",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "一生有你",
+        "aliases": [],
+        "body": "歌名是一生的陪伴；校园恋情、时光和承诺是主题。",
+        "artist": "水木年华",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-12-11"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
       "artist": "宋冬野",
       "categoryName": "歌手：宋冬野",
       "label": "歌手：宋冬野",
@@ -1134,42 +1170,6 @@
         },
         "usedDates": [
           "2026-10-16"
-        ],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "逃跑计划",
-      "categoryName": "歌手：逃跑计划",
-      "label": "歌手：逃跑计划",
-      "question": {
-        "id": "lyrics-v4-018",
-        "type": "lyrics",
-        "categoryId": "rock",
-        "answer": "夜空中最亮的星",
-        "aliases": [],
-        "body": "歌名是夜空中的星；迷茫、希望和仰望是主题。",
-        "artist": "逃跑计划",
-        "status": "reviewed",
-        "version": 1,
-        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
-        "demo": false,
-        "createdAt": "2026-12-11T11:14:10.855Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "language": "zh-CN",
-        "tags": [
-          "摇滚"
-        ],
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rock",
-          "name": "摇滚",
-          "type": "lyrics"
-        },
-        "usedDates": [
-          "2026-11-18"
         ],
         "isNew": false
       }

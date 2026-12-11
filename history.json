@@ -3,6 +3,63 @@
   "days": 14,
   "history": [
     {
+      "date": "2026-12-11",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-010",
+          "type": "trivia",
+          "categoryId": "life-food",
+          "answer": "臭豆腐",
+          "aliases": [
+            "臭干子"
+          ],
+          "body": "豆腐经过发酵后气味浓烈，下油锅炸到外壳金黄酥脆，内部仍柔软，常配辣酱和泡菜。长沙的黑色流派和绍兴的白色流派都很有名。卤水通常含苋菜梗、香菇和香料，炸好后戳洞灌入辣酱和蒜汁；南京、长沙和绍兴的口味各有拥趸，街头摊常配泡菜解腻。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E8%87%AD%E8%B1%86%E8%85%90/24468；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.851Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "life-food",
+            "name": "生活与美食",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-11"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-031",
+          "type": "lyrics",
+          "categoryId": "folk",
+          "answer": "一生有你",
+          "aliases": [],
+          "body": "歌名是一生的陪伴；校园恋情、时光和承诺是主题。",
+          "artist": "水木年华",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "language": "zh-CN",
+          "tags": [
+            "民谣"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "folk",
+            "name": "民谣",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-11"
+        }
+      }
+    },
+    {
       "date": "2026-12-10",
       "types": {
         "trivia": {
@@ -745,64 +802,6 @@
           },
           "isNew": false,
           "publishedDate": "2026-11-28"
-        }
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "types": {
-        "trivia": {
-          "id": "trivia-spring-festival",
-          "type": "trivia",
-          "categoryId": "literature-folklore",
-          "answer": "春节",
-          "aliases": [
-            "农历新年",
-            "过年"
-          ],
-          "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
-          "artist": "",
-          "status": "reviewed",
-          "version": 1,
-          "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
-          "createdAt": "2026-12-07T13:16:29.994Z",
-          "updatedAt": "2026-12-11T11:14:30.949Z",
-          "reviewedAt": "2026-12-11T11:14:30.949Z",
-          "typeLabel": "猜百科",
-          "category": {
-            "id": "literature-folklore",
-            "name": "文学与民俗",
-            "type": "trivia"
-          },
-          "isNew": false,
-          "publishedDate": "2026-11-27"
-        },
-        "lyrics": {
-          "id": "lyrics-v4-056",
-          "type": "lyrics",
-          "categoryId": "other",
-          "answer": "心太软",
-          "aliases": [],
-          "body": "歌名是心软；爱情中的犹豫和成全，是九十年代街知巷闻的流行歌。",
-          "artist": "任贤齐",
-          "status": "reviewed",
-          "version": 1,
-          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
-          "createdAt": "2026-12-11T11:14:10.856Z",
-          "updatedAt": "2026-12-11T11:14:30.950Z",
-          "reviewedAt": "2026-12-11T11:14:30.950Z",
-          "language": "zh-CN",
-          "tags": [
-            "其他"
-          ],
-          "typeLabel": "猜歌词",
-          "category": {
-            "id": "other",
-            "name": "其他",
-            "type": "lyrics"
-          },
-          "isNew": false,
-          "publishedDate": "2026-11-27"
         }
       }
     }
