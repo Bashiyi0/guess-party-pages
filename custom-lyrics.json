@@ -1,60 +1,1177 @@
 {
   "type": "lyrics",
+  "dimensions": [
+    "genre",
+    "artist"
+  ],
   "questions": [
     {
-      "categoryWeekday": 1,
-      "categoryName": "周一",
+      "dimension": "genre",
+      "categoryId": "pop",
+      "categoryName": "流行",
+      "label": "类型：流行",
       "question": {
-        "id": "demo-lyrics-1",
+        "id": "lyrics-v4-001",
         "type": "lyrics",
-        "typeLabel": "猜歌词",
-        "categoryWeekday": 1,
-        "category": {
-          "weekday": 1,
-          "name": "周一"
-        },
-        "answer": "夜车",
+        "categoryId": "pop",
+        "answer": "晴天",
         "aliases": [],
-        "body": "星期1的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
-        "artist": "演示歌手",
+        "body": "歌名是一种天气；校园回忆、雨天和错过是核心意象，钢琴前奏很有辨识度。",
+        "artist": "周杰伦",
         "status": "reviewed",
         "version": 1,
-        "source": "seed-demo",
-        "isNew": false,
-        "usedDates": [
-          "2026-12-07"
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.853Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "流行"
         ],
-        "createdAt": "2026-12-06T17:08:36.783Z",
-        "updatedAt": "2026-12-06T17:08:36.783Z",
-        "reviewedAt": "2026-12-06T17:08:36.783Z"
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "pop",
+          "name": "流行",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-14"
+        ],
+        "isNew": false
       }
     },
     {
-      "categoryWeekday": 7,
-      "categoryName": "周日",
+      "dimension": "genre",
+      "categoryId": "rock",
+      "categoryName": "摇滚",
+      "label": "类型：摇滚",
       "question": {
-        "id": "demo-lyrics-7",
+        "id": "lyrics-v4-012",
         "type": "lyrics",
-        "typeLabel": "猜歌词",
-        "categoryWeekday": 7,
-        "category": {
-          "weekday": 7,
-          "name": "周日"
-        },
-        "answer": "旧站台",
+        "categoryId": "rock",
+        "answer": "海阔天空",
         "aliases": [],
-        "body": "星期7的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
-        "artist": "演示歌手",
+        "body": "歌名有辽阔海天；理想、自由和坚持是主题，是华语摇滚经典。",
+        "artist": "Beyond",
         "status": "reviewed",
         "version": 1,
-        "source": "seed-demo",
-        "isNew": false,
-        "usedDates": [
-          "2026-12-06"
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "yue",
+        "tags": [
+          "摇滚"
         ],
-        "createdAt": "2026-12-06T17:08:36.819Z",
-        "updatedAt": "2026-12-06T17:08:36.819Z",
-        "reviewedAt": "2026-12-06T17:08:36.819Z"
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rock",
+          "name": "摇滚",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-17"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "genre",
+      "categoryId": "folk",
+      "categoryName": "民谣",
+      "label": "类型：民谣",
+      "question": {
+        "id": "lyrics-mengjiangnv",
+        "type": "lyrics",
+        "answer": "孟姜女",
+        "aliases": [
+          "孟姜女哭长城"
+        ],
+        "body": "正月里来是新春，家家户户点红灯。人家丈夫团圆聚，孟姜女丈夫造长城。",
+        "artist": "传统民歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "传统民歌（作者不详，公有领域）；《中国民间歌曲集成》相关卷；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "folk",
+        "language": "zh-CN",
+        "tags": [
+          "民歌",
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-24"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "genre",
+      "categoryId": "rap",
+      "categoryName": "说唱",
+      "label": "类型：说唱",
+      "question": {
+        "id": "lyrics-v4-033",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "answer": "华夏",
+        "aliases": [],
+        "body": "歌名指中国；国风说唱、江湖气和民族元素是特点。",
+        "artist": "GAI",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-03"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "genre",
+      "categoryId": "guofeng",
+      "categoryName": "国风",
+      "label": "类型：国风",
+      "question": {
+        "id": "lyrics-fengyang-huagu",
+        "type": "lyrics",
+        "answer": "凤阳花鼓",
+        "aliases": [
+          "凤阳歌"
+        ],
+        "body": "说凤阳，道凤阳，凤阳本是好地方。自从出了朱皇帝，十年倒有九年荒。",
+        "artist": "安徽民歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "安徽民歌（传统，作者不详，公有领域）；《中国民间歌曲集成·安徽卷》；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "guofeng",
+        "language": "zh-CN",
+        "tags": [
+          "民歌",
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-12-01"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "genre",
+      "categoryId": "other",
+      "categoryName": "其他",
+      "label": "类型：其他",
+      "question": {
+        "id": "lyrics-baluobo",
+        "type": "lyrics",
+        "answer": "拔萝卜",
+        "aliases": [],
+        "body": "拔萝卜，拔萝卜，嘿哟嘿哟拔萝卜；嘿哟嘿哟拔不动，老太婆，快快来，快来帮我们拔萝卜。",
+        "artist": "传统儿歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "传统儿歌，作者不详；公有领域初判；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "other",
+        "language": "zh-CN",
+        "tags": [
+          "儿歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-13"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "艾热",
+      "categoryName": "歌手：艾热",
+      "label": "歌手：艾热",
+      "question": {
+        "id": "lyrics-v4-037",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "answer": "星球坠落",
+        "aliases": [],
+        "body": "歌名描述天体下坠；旋律说唱、爱情和失重感是主题。",
+        "artist": "艾热",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-17"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "安徽民歌",
+      "categoryName": "歌手：安徽民歌",
+      "label": "歌手：安徽民歌",
+      "question": {
+        "id": "lyrics-fengyang-huagu",
+        "type": "lyrics",
+        "answer": "凤阳花鼓",
+        "aliases": [
+          "凤阳歌"
+        ],
+        "body": "说凤阳，道凤阳，凤阳本是好地方。自从出了朱皇帝，十年倒有九年荒。",
+        "artist": "安徽民歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "安徽民歌（传统，作者不详，公有领域）；《中国民间歌曲集成·安徽卷》；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "guofeng",
+        "language": "zh-CN",
+        "tags": [
+          "民歌",
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-12-01"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "陈粒",
+      "categoryName": "歌手：陈粒",
+      "label": "歌手：陈粒",
+      "question": {
+        "id": "lyrics-v4-027",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "小半",
+        "aliases": [],
+        "body": "歌名是一小部分；暗恋、克制和心事是主题。",
+        "artist": "陈粒",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-28"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "传统儿歌",
+      "categoryName": "歌手：传统儿歌",
+      "label": "歌手：传统儿歌",
+      "question": {
+        "id": "lyrics-baluobo",
+        "type": "lyrics",
+        "answer": "拔萝卜",
+        "aliases": [],
+        "body": "拔萝卜，拔萝卜，嘿哟嘿哟拔萝卜；嘿哟嘿哟拔不动，老太婆，快快来，快来帮我们拔萝卜。",
+        "artist": "传统儿歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "传统儿歌，作者不详；公有领域初判；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "other",
+        "language": "zh-CN",
+        "tags": [
+          "儿歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-13"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "传统民歌",
+      "categoryName": "歌手：传统民歌",
+      "label": "歌手：传统民歌",
+      "question": {
+        "id": "lyrics-mengjiangnv",
+        "type": "lyrics",
+        "answer": "孟姜女",
+        "aliases": [
+          "孟姜女哭长城"
+        ],
+        "body": "正月里来是新春，家家户户点红灯。人家丈夫团圆聚，孟姜女丈夫造长城。",
+        "artist": "传统民歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "传统民歌（作者不详，公有领域）；《中国民间歌曲集成》相关卷；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "folk",
+        "language": "zh-CN",
+        "tags": [
+          "民歌",
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-24"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "邓丽君",
+      "categoryName": "歌手：邓丽君",
+      "label": "歌手：邓丽君",
+      "question": {
+        "id": "lyrics-v4-052",
+        "type": "lyrics",
+        "categoryId": "other",
+        "answer": "月亮代表我的心",
+        "aliases": [],
+        "body": "歌名用月亮表达心意；温柔、含蓄和经典情歌是特点。",
+        "artist": "邓丽君",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "其他"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-30"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "法老",
+      "categoryName": "歌手：法老",
+      "label": "歌手：法老",
+      "question": {
+        "id": "lyrics-v4-035",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "answer": "上学威龙",
+        "aliases": [],
+        "body": "歌名是学校里的威龙；校园、搞笑叙事和快嘴是特点。",
+        "artist": "法老",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-09"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "房东的猫",
+      "categoryName": "歌手：房东的猫",
+      "label": "歌手：房东的猫",
+      "question": {
+        "id": "lyrics-v4-028",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "云烟成雨",
+        "aliases": [],
+        "body": "歌名是云烟化雨；青春、离别和城市是主题。",
+        "artist": "房东的猫",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-11"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "好妹妹",
+      "categoryName": "歌手：好妹妹",
+      "label": "歌手：好妹妹",
+      "question": {
+        "id": "lyrics-v4-032",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "不说再见",
+        "aliases": [],
+        "body": "歌名是拒绝告别；毕业、青春和友情是主题。",
+        "artist": "好妹妹",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-08"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "江苏民歌",
+      "categoryName": "歌手：江苏民歌",
+      "label": "歌手：江苏民歌",
+      "question": {
+        "id": "lyrics-molihua",
+        "type": "lyrics",
+        "answer": "茉莉花",
+        "aliases": [
+          "好一朵茉莉花"
+        ],
+        "body": "好一朵美丽的茉莉花，好一朵美丽的茉莉花，芬芳美丽满枝桠，又香又白人人夸。让我来将你摘下，送给别人家，茉莉花呀茉莉花。",
+        "artist": "江苏民歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "江苏民歌（传统，作者不详，公有领域）；《中国民间歌曲集成·江苏卷》；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "guofeng",
+        "language": "zh-CN",
+        "tags": [
+          "民歌",
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-18"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "老狼",
+      "categoryName": "歌手：老狼",
+      "label": "歌手：老狼",
+      "question": {
+        "id": "lyrics-v4-030",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "同桌的你",
+        "aliases": [],
+        "body": "歌名是同桌；校园、毕业和青春暗恋是主题。",
+        "artist": "老狼",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-12-10"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "李健",
+      "categoryName": "歌手：李健",
+      "label": "歌手：李健",
+      "question": {
+        "id": "lyrics-v4-029",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "贝加尔湖畔",
+        "aliases": [],
+        "body": "歌名是一个著名的俄罗斯湖泊；湖水、月光和异国恋是画面。",
+        "artist": "李健",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-13"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "李叔同",
+      "categoryName": "歌手：李叔同",
+      "label": "歌手：李叔同",
+      "question": {
+        "id": "lyrics-songbie",
+        "type": "lyrics",
+        "answer": "送别",
+        "aliases": [
+          "长亭外"
+        ],
+        "body": "长亭外，古道边，芳草碧连天。晚风拂柳笛声残，夕阳山外山。天之涯，地之角，知交半零落。一壶浊酒尽余欢，今宵别梦寒。",
+        "artist": "李叔同",
+        "status": "reviewed",
+        "version": 1,
+        "source": "李叔同 1915 年词（1942 年去世，歌词已进入公有领域）；旋律 John P. Ordway 1851 年（公有领域）；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "other",
+        "language": "zh-CN",
+        "tags": [
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-11"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "李玉刚",
+      "categoryName": "歌手：李玉刚",
+      "label": "歌手：李玉刚",
+      "question": {
+        "id": "lyrics-v4-051",
+        "type": "lyrics",
+        "categoryId": "guofeng",
+        "answer": "新贵妃醉酒",
+        "aliases": [],
+        "body": "歌名与杨贵妃和醉酒有关；京剧唱腔、男女声转换是特点。",
+        "artist": "李玉刚",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "国风"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-24"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "林俊杰",
+      "categoryName": "歌手：林俊杰",
+      "label": "歌手：林俊杰",
+      "question": {
+        "id": "lyrics-v4-006",
+        "type": "lyrics",
+        "categoryId": "pop",
+        "answer": "江南",
+        "aliases": [],
+        "body": "歌名指长江以南地区；雨中等待、古典意象和 R&B 是主要元素。",
+        "artist": "林俊杰",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.854Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "流行"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "pop",
+          "name": "流行",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-19"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "林俊杰、蔡卓妍",
+      "categoryName": "歌手：林俊杰、蔡卓妍",
+      "label": "歌手：林俊杰、蔡卓妍",
+      "question": {
+        "id": "lyrics-v4-009",
+        "type": "lyrics",
+        "categoryId": "pop",
+        "answer": "小酒窝",
+        "aliases": [],
+        "body": "歌名指脸上的特征；男女对唱、甜蜜互动是特点。",
+        "artist": "林俊杰、蔡卓妍",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "流行"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "pop",
+          "name": "流行",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-14"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "刘柏辛",
+      "categoryName": "歌手：刘柏辛",
+      "label": "歌手：刘柏辛",
+      "question": {
+        "id": "lyrics-v4-039",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "answer": "Manta",
+        "aliases": [],
+        "body": "歌名是一种海洋动物；电子说唱、女性视角和国际化制作是特点。",
+        "artist": "刘柏辛",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-26"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "罗大佑",
+      "categoryName": "歌手：罗大佑",
+      "label": "歌手：罗大佑",
+      "question": {
+        "id": "lyrics-v4-054",
+        "type": "lyrics",
+        "categoryId": "other",
+        "answer": "童年",
+        "aliases": [],
+        "body": "歌名指人生早期阶段；池塘、知了、秋千和校园回忆是画面。",
+        "artist": "罗大佑",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "其他"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-20"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "马頔",
+      "categoryName": "歌手：马頔",
+      "label": "歌手：马頔",
+      "question": {
+        "id": "lyrics-v4-026",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "南山南",
+        "aliases": [],
+        "body": "歌名有南山；异地恋、四季和遗憾是主题。",
+        "artist": "马頔",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-21"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "马思唯",
+      "categoryName": "歌手：马思唯",
+      "label": "歌手：马思唯",
+      "question": {
+        "id": "lyrics-v4-034",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "answer": "崂山道士",
+        "aliases": [],
+        "body": "歌名是一位会法术的道士；成都说唱、奇幻叙事和 flow 是特点。",
+        "artist": "马思唯",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-23"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "朴树",
+      "categoryName": "歌手：朴树",
+      "label": "歌手：朴树",
+      "question": {
+        "id": "lyrics-v4-022",
+        "type": "lyrics",
+        "categoryId": "rock",
+        "answer": "平凡之路",
+        "aliases": [],
+        "body": "歌名是普通人的道路；漂泊、归来和接受平凡是电影主题。",
+        "artist": "朴树",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "摇滚"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rock",
+          "name": "摇滚",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-01"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "任贤齐",
+      "categoryName": "歌手：任贤齐",
+      "label": "歌手：任贤齐",
+      "question": {
+        "id": "lyrics-v4-056",
+        "type": "lyrics",
+        "categoryId": "other",
+        "answer": "心太软",
+        "aliases": [],
+        "body": "歌名是心软；爱情中的犹豫和成全，是九十年代街知巷闻的流行歌。",
+        "artist": "任贤齐",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "其他"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-27"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "宋冬野",
+      "categoryName": "歌手：宋冬野",
+      "label": "歌手：宋冬野",
+      "question": {
+        "id": "lyrics-v4-025",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "董小姐",
+        "aliases": [],
+        "body": "歌名是一位女性；民谣叙事、烟酒和无奈是主题。",
+        "artist": "宋冬野",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-16"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "苏打绿",
+      "categoryName": "歌手：苏打绿",
+      "label": "歌手：苏打绿",
+      "question": {
+        "id": "lyrics-v4-017",
+        "type": "lyrics",
+        "categoryId": "rock",
+        "answer": "小情歌",
+        "aliases": [],
+        "body": "歌名是小型情歌；青峰式词句、雨天和纯粹喜欢是特点。",
+        "artist": "苏打绿",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "摇滚"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rock",
+          "name": "摇滚",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-22"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "孙燕姿",
+      "categoryName": "歌手：孙燕姿",
+      "label": "歌手：孙燕姿",
+      "question": {
+        "id": "lyrics-v4-010",
+        "type": "lyrics",
+        "categoryId": "pop",
+        "answer": "遇见",
+        "aliases": [],
+        "body": "歌名是相遇；地铁、航班和命运交叉是电影画面。",
+        "artist": "孙燕姿",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "流行"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "pop",
+          "name": "流行",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-10-16"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "逃跑计划",
+      "categoryName": "歌手：逃跑计划",
+      "label": "歌手：逃跑计划",
+      "question": {
+        "id": "lyrics-v4-018",
+        "type": "lyrics",
+        "categoryId": "rock",
+        "answer": "夜空中最亮的星",
+        "aliases": [],
+        "body": "歌名是夜空中的星；迷茫、希望和仰望是主题。",
+        "artist": "逃跑计划",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "摇滚"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rock",
+          "name": "摇滚",
+          "type": "lyrics"
+        },
+        "usedDates": [
+          "2026-11-18"
+        ],
+        "isNew": false
       }
     }
   ]

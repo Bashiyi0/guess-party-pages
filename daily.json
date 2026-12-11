@@ -1,58 +1,72 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-10",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-07T08:47:40.715Z",
+  "generatedAt": "2026-12-11T11:14:56.876Z",
   "types": {
-    "lyrics": {
-      "id": "demo-lyrics-1",
-      "type": "lyrics",
-      "typeLabel": "猜歌词",
-      "categoryWeekday": 1,
-      "category": {
-        "weekday": 1,
-        "name": "周一"
-      },
-      "answer": "夜车",
-      "aliases": [],
-      "body": "星期1的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
-      "artist": "演示歌手",
-      "status": "reviewed",
-      "version": 1,
-      "source": "seed-demo",
-      "isNew": false,
-      "createdAt": "2026-12-06T17:08:36.783Z",
-      "updatedAt": "2026-12-06T17:08:36.783Z",
-      "reviewedAt": "2026-12-06T17:08:36.783Z",
-      "publishedDate": "2026-12-07"
-    },
     "trivia": {
-      "id": "demo-trivia-1",
+      "id": "trivia-v4-067",
       "type": "trivia",
-      "typeLabel": "猜百科",
-      "categoryWeekday": 1,
-      "category": {
-        "weekday": 1,
-        "name": "周一"
-      },
-      "answer": "雨巷",
-      "aliases": [],
-      "body": "这是星期1的演示百科正文，围绕「雨巷」展开，用于验证每日抽取和逐字遮罩。",
+      "categoryId": "sports",
+      "answer": "围棋",
+      "aliases": [
+        "围棋"
+      ],
+      "body": "在十九乘十九的棋盘上黑白交替落子，围地多者获胜，起源于中国，AlphaGo 曾击败顶尖棋手。中日韩都有职业联赛，棋手按段位分级。布局、定式、官子构成完整理论，AI 改变了训练方式，让子棋用于教学。它是中华民族发明的迄今最久远、最复杂的智力博弈活动之一。南北朝时经朝鲜半岛传入日本，流传到欧美各国。因黑方有先手优势，故规定局终时黑方要贴目给白方。中日韩等不同国家制定的竞赛规则略有不同。",
       "artist": "",
       "status": "reviewed",
       "version": 1,
-      "source": "seed-demo",
+      "source": "https://wapbaike.baidu.com/item/%E5%9B%B4%E6%A3%8B/111288；百度百科；核验 2026-12-11",
+      "createdAt": "2026-12-11T11:14:05.852Z",
+      "updatedAt": "2026-12-11T11:14:30.949Z",
+      "reviewedAt": "2026-12-11T11:14:30.949Z",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "sports",
+        "name": "体育与竞技",
+        "type": "trivia"
+      },
       "isNew": false,
-      "createdAt": "2026-12-06T17:08:36.777Z",
-      "updatedAt": "2026-12-06T17:08:36.777Z",
-      "reviewedAt": "2026-12-06T17:08:36.777Z",
-      "publishedDate": "2026-12-07"
+      "publishedDate": "2026-12-10"
+    },
+    "lyrics": {
+      "id": "lyrics-v4-030",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "同桌的你",
+      "aliases": [],
+      "body": "歌名是同桌；校园、毕业和青春暗恋是主题。",
+      "artist": "老狼",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+      "createdAt": "2026-12-11T11:14:10.855Z",
+      "updatedAt": "2026-12-11T11:14:30.949Z",
+      "reviewedAt": "2026-12-11T11:14:30.949Z",
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "isNew": false,
+      "publishedDate": "2026-12-10"
     }
   },
   "missing": [],
   "categories": [
     {
-      "weekday": 1,
-      "name": "周一"
+      "type": "trivia",
+      "id": "sports",
+      "name": "体育与竞技"
+    },
+    {
+      "type": "lyrics",
+      "id": "folk",
+      "name": "民谣"
     }
   ]
 }

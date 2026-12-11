@@ -1,60 +1,281 @@
 {
   "type": "trivia",
+  "dimensions": [
+    "category"
+  ],
   "questions": [
     {
-      "categoryWeekday": 1,
-      "categoryName": "周一",
+      "dimension": "category",
+      "categoryId": "life-food",
+      "categoryName": "生活与美食",
+      "label": "生活与美食",
       "question": {
-        "id": "demo-trivia-1",
+        "id": "trivia-dumpling",
         "type": "trivia",
-        "typeLabel": "猜百科",
-        "categoryWeekday": 1,
-        "category": {
-          "weekday": 1,
-          "name": "周一"
-        },
-        "answer": "雨巷",
-        "aliases": [],
-        "body": "这是星期1的演示百科正文，围绕「雨巷」展开，用于验证每日抽取和逐字遮罩。",
+        "categoryId": "life-food",
+        "answer": "饺子",
+        "aliases": [
+          "水饺"
+        ],
+        "body": "这种面食用薄面皮包住肉或菜馅，捏成半月形，北方年夜饭常见。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "seed-demo",
-        "isNew": false,
+        "source": "https://zh.wikipedia.org/wiki/饺子；中国传统面食；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T13:16:29.993Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "life-food",
+          "name": "生活与美食",
+          "type": "trivia"
+        },
         "usedDates": [
-          "2026-12-07"
+          "2026-11-04"
         ],
-        "createdAt": "2026-12-06T17:08:36.777Z",
-        "updatedAt": "2026-12-06T17:08:36.777Z",
-        "reviewedAt": "2026-12-06T17:08:36.777Z"
+        "isNew": false
       }
     },
     {
-      "categoryWeekday": 7,
-      "categoryName": "周日",
+      "dimension": "category",
+      "categoryId": "plants-animals",
+      "categoryName": "动植物",
+      "label": "动植物",
       "question": {
-        "id": "demo-trivia-7",
+        "id": "trivia-v4-011",
         "type": "trivia",
-        "typeLabel": "猜百科",
-        "categoryWeekday": 7,
-        "category": {
-          "weekday": 7,
-          "name": "周日"
-        },
-        "answer": "风铃",
-        "aliases": [],
-        "body": "这是星期7的演示百科正文，围绕「风铃」展开，用于验证每日抽取和逐字遮罩。",
+        "categoryId": "plants-animals",
+        "answer": "长颈鹿",
+        "aliases": [
+          "麒麟鹿"
+        ],
+        "body": "生活在非洲稀树草原，靠极长的脖子够到金合欢树冠，舌头呈蓝紫色，是现存最高的陆生动物。喝水时要大幅叉开前腿，脖子才能降到地面。睡眠时间很短，站着也能打盹，幼崽出生时就从近两米高处落地。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "seed-demo",
-        "isNew": false,
+        "source": "https://wapbaike.baidu.com/item/%E9%95%BF%E9%A2%88%E9%B9%BF/618417；百度百科；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:05.851Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "plants-animals",
+          "name": "动植物",
+          "type": "trivia"
+        },
         "usedDates": [
-          "2026-12-06"
+          "2026-10-20"
         ],
-        "createdAt": "2026-12-06T17:08:36.817Z",
-        "updatedAt": "2026-12-06T17:08:36.817Z",
-        "reviewedAt": "2026-12-06T17:08:36.817Z"
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "category",
+      "categoryId": "geo-landmarks",
+      "categoryName": "地理与地标",
+      "label": "地理与地标",
+      "question": {
+        "id": "trivia-everest",
+        "type": "trivia",
+        "answer": "珠穆朗玛峰",
+        "aliases": [
+          "珠峰",
+          "圣母峰"
+        ],
+        "body": "这座山峰位于中国与尼泊尔边界，是地球海拔最高峰；2020 年中尼联合公布其雪面高程为 8848.86 米。",
+        "artist": "",
+        "status": "reviewed",
+        "version": 1,
+        "source": "https://www.britannica.com/place/Mount-Everest；2020 中尼联合测量 8848.86 米；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-06T17:48:09.782Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "geo-landmarks",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "geo-landmarks",
+          "name": "地理与地标",
+          "type": "trivia"
+        },
+        "usedDates": [
+          "2026-11-10"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "category",
+      "categoryId": "history-people",
+      "categoryName": "历史与人物",
+      "label": "历史与人物",
+      "question": {
+        "id": "trivia-mozart",
+        "type": "trivia",
+        "answer": "莫扎特",
+        "aliases": [
+          "W.A.莫扎特"
+        ],
+        "body": "这位奥地利作曲家 1756 年生于萨尔茨堡，1791 年去世，代表作包括《费加罗的婚礼》《唐璜》和《安魂曲》。",
+        "artist": "",
+        "status": "reviewed",
+        "version": 1,
+        "source": "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart；1756–1791；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-06T17:48:10.518Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "history-people",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "history-people",
+          "name": "历史与人物",
+          "type": "trivia"
+        },
+        "usedDates": [
+          "2026-11-07"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "category",
+      "categoryId": "science-tech",
+      "categoryName": "科学与科技",
+      "label": "科学与科技",
+      "question": {
+        "id": "trivia-compass",
+        "type": "trivia",
+        "answer": "指南针",
+        "aliases": [
+          "指北针"
+        ],
+        "body": "这种利用磁针在地磁场中指示方向的工具，是中国古代四大发明之一，宋代文献已记载其用于航海。",
+        "artist": "",
+        "status": "reviewed",
+        "version": 1,
+        "source": "https://www.britannica.com/technology/compass；四大发明；宋代航海记载；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-06T17:48:11.941Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "science-tech",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "science-tech",
+          "name": "科学与科技",
+          "type": "trivia"
+        },
+        "usedDates": [
+          "2026-11-14"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "category",
+      "categoryId": "literature-folklore",
+      "categoryName": "文学与民俗",
+      "label": "文学与民俗",
+      "question": {
+        "id": "trivia-spring-festival",
+        "type": "trivia",
+        "categoryId": "literature-folklore",
+        "answer": "春节",
+        "aliases": [
+          "农历新年",
+          "过年"
+        ],
+        "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
+        "artist": "",
+        "status": "reviewed",
+        "version": 1,
+        "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T13:16:29.994Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "literature-folklore",
+          "name": "文学与民俗",
+          "type": "trivia"
+        },
+        "usedDates": [
+          "2026-11-27"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "category",
+      "categoryId": "screen-anime-games",
+      "categoryName": "影视、动漫与游戏",
+      "label": "影视、动漫与游戏",
+      "question": {
+        "id": "trivia-mickey",
+        "type": "trivia",
+        "categoryId": "screen-anime-games",
+        "answer": "米老鼠",
+        "aliases": [
+          "米奇"
+        ],
+        "body": "这个迪士尼角色有大耳朵、红裤子和白手套，1928 年在《汽船威利号》中登场。",
+        "artist": "",
+        "status": "reviewed",
+        "version": 1,
+        "source": "https://en.wikipedia.org/wiki/Mickey_Mouse；Disney 角色；1928 年首次登场；核验 2026-12-07",
+        "demo": false,
+        "createdAt": "2026-12-07T13:16:29.994Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "screen-anime-games",
+          "name": "影视、动漫与游戏",
+          "type": "trivia"
+        },
+        "usedDates": [
+          "2026-11-03"
+        ],
+        "isNew": false
+      }
+    },
+    {
+      "dimension": "category",
+      "categoryId": "sports",
+      "categoryName": "体育与竞技",
+      "label": "体育与竞技",
+      "question": {
+        "id": "trivia-v4-063",
+        "type": "trivia",
+        "categoryId": "sports",
+        "answer": "篮球",
+        "aliases": [
+          "篮球"
+        ],
+        "body": "每队五人，把球投进对方篮筐得分，三分线外命中得三分，运球、传球和防守都有规则。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大。国际比赛采用 FIBA 规则，三分线距离不同，篮板和助攻也统计。1891年12月21日，由美国马萨诸塞州斯普林菲尔德基督教青年会训练学校体育教师詹姆斯·奈史密斯发明。2002年，国际篮联将比赛时间改为4节，每节10min，中间休息2min，半场休息15min的形式。2008年，国际篮联首次在奥运会上启用3人裁判制度。2010年，24s规则被进一步改进，重新定义了14s规则：限制区重新设计为5.8mx4.9m的矩形区。",
+        "artist": "",
+        "status": "reviewed",
+        "version": 1,
+        "source": "https://wapbaike.baidu.com/item/%E7%AF%AE%E7%90%83/123564；百度百科；核验 2026-12-11",
+        "demo": false,
+        "createdAt": "2026-12-11T11:14:05.852Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "typeLabel": "猜百科",
+        "category": {
+          "id": "sports",
+          "name": "体育与竞技",
+          "type": "trivia"
+        },
+        "usedDates": [
+          "2026-11-06"
+        ],
+        "isNew": false
       }
     }
   ]

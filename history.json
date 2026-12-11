@@ -3,50 +3,230 @@
   "days": 14,
   "history": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-10",
       "types": {
-        "lyrics": {
-          "id": "demo-lyrics-1",
-          "type": "lyrics",
-          "typeLabel": "猜歌词",
-          "categoryWeekday": 1,
-          "category": {
-            "weekday": 1,
-            "name": "周一"
-          },
-          "answer": "夜车",
-          "aliases": [],
-          "body": "星期1的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
-          "artist": "演示歌手",
-          "status": "reviewed",
-          "version": 1,
-          "source": "seed-demo",
-          "isNew": false,
-          "createdAt": "2026-12-06T17:08:36.783Z",
-          "updatedAt": "2026-12-06T17:08:36.783Z",
-          "reviewedAt": "2026-12-06T17:08:36.783Z",
-          "publishedDate": "2026-12-07"
-        },
         "trivia": {
-          "id": "demo-trivia-1",
+          "id": "trivia-v4-067",
           "type": "trivia",
-          "typeLabel": "猜百科",
-          "categoryWeekday": 1,
-          "category": {
-            "weekday": 1,
-            "name": "周一"
-          },
-          "answer": "雨巷",
-          "aliases": [],
-          "body": "这是星期1的演示百科正文，围绕「雨巷」展开，用于验证每日抽取和逐字遮罩。",
+          "categoryId": "sports",
+          "answer": "围棋",
+          "aliases": [
+            "围棋"
+          ],
+          "body": "在十九乘十九的棋盘上黑白交替落子，围地多者获胜，起源于中国，AlphaGo 曾击败顶尖棋手。中日韩都有职业联赛，棋手按段位分级。布局、定式、官子构成完整理论，AI 改变了训练方式，让子棋用于教学。它是中华民族发明的迄今最久远、最复杂的智力博弈活动之一。南北朝时经朝鲜半岛传入日本，流传到欧美各国。因黑方有先手优势，故规定局终时黑方要贴目给白方。中日韩等不同国家制定的竞赛规则略有不同。",
           "artist": "",
           "status": "reviewed",
           "version": 1,
-          "source": "seed-demo",
+          "source": "https://wapbaike.baidu.com/item/%E5%9B%B4%E6%A3%8B/111288；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.852Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "sports",
+            "name": "体育与竞技",
+            "type": "trivia"
+          },
           "isNew": false,
-          "createdAt": "2026-12-06T17:08:36.777Z",
-          "updatedAt": "2026-12-06T17:08:36.777Z",
-          "reviewedAt": "2026-12-06T17:08:36.777Z",
+          "publishedDate": "2026-12-10"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-030",
+          "type": "lyrics",
+          "categoryId": "folk",
+          "answer": "同桌的你",
+          "aliases": [],
+          "body": "歌名是同桌；校园、毕业和青春暗恋是主题。",
+          "artist": "老狼",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "language": "zh-CN",
+          "tags": [
+            "民谣"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "folk",
+            "name": "民谣",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-10"
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-032",
+          "type": "trivia",
+          "categoryId": "history-people",
+          "answer": "岳飞",
+          "aliases": [
+            "岳鹏举"
+          ],
+          "body": "南宋抗金名将，率领岳家军多次北伐，民间流传背上刺字的故事，后来被以莫须有罪名处死。岳家军纪律严明，留下冻死不拆屋、饿死不掳掠的说法。他被召回后下狱，宋孝宗时平反，杭州有岳王庙。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E5%B2%B3%E9%A3%9E/127844；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.851Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "history-people",
+            "name": "历史与人物",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-09"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-055",
+          "type": "lyrics",
+          "categoryId": "other",
+          "answer": "朋友",
+          "aliases": [],
+          "body": "歌名指亲近的同伴；离别、聚会和友情是主题。",
+          "artist": "周华健",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.856Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "其他"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "other",
+            "name": "其他",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-09"
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-033",
+          "type": "trivia",
+          "categoryId": "history-people",
+          "answer": "郑和",
+          "aliases": [
+            "马三保"
+          ],
+          "body": "明代航海家，原姓马，率庞大船队七下西洋，最远到达非洲东海岸，比欧洲远航更早。船队带去丝绸和瓷器，带回香料、珍宝和长颈鹿。宝船尺寸和航线仍是研究热点，船队有翻译和医生，最远可能到东非。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E9%83%91%E5%92%8C/118869；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.851Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "history-people",
+            "name": "历史与人物",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-08"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-050",
+          "type": "lyrics",
+          "categoryId": "guofeng",
+          "answer": "红尘客栈",
+          "aliases": [],
+          "body": "歌名是红尘中的客栈；江湖、侠客和儿女情长是主题。",
+          "artist": "周杰伦",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "国风"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "guofeng",
+            "name": "国风",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-08"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-001",
+          "type": "trivia",
+          "categoryId": "life-food",
+          "answer": "火锅",
+          "aliases": [
+            "麻辣火锅",
+            "打边炉"
+          ],
+          "body": "起源于川渝地区的码头饮食，把毛肚、黄喉等食材放进桌中央的滚汤里边煮边吃，鸳鸯锅可同时容纳两种汤底。重庆老店至今仍用九宫格分格烫煮，不同格子火候不同。牛油锅底用豆瓣、花椒和干辣椒炒香，毛肚讲究七上八下，蘸料常用香油蒜泥，成都和重庆的味型也有差异。从造型可分为设烟筒和不设烟筒两类，规格分为大、中、小号等。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E7%81%AB%E9%94%85/274015；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.848Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "life-food",
+            "name": "生活与美食",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-07"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-053",
+          "type": "lyrics",
+          "categoryId": "other",
+          "answer": "甜蜜蜜",
+          "aliases": [],
+          "body": "歌名是甜蜜；南洋、爱情和甜美嗓音是特点。",
+          "artist": "邓丽君",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.856Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "其他"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "other",
+            "name": "其他",
+            "type": "lyrics"
+          },
+          "isNew": false,
           "publishedDate": "2026-12-07"
         }
       }
@@ -54,49 +234,575 @@
     {
       "date": "2026-12-06",
       "types": {
-        "lyrics": {
-          "id": "demo-lyrics-7",
-          "type": "lyrics",
-          "typeLabel": "猜歌词",
-          "categoryWeekday": 7,
-          "category": {
-            "weekday": 7,
-            "name": "周日"
-          },
-          "answer": "旧站台",
-          "aliases": [],
-          "body": "星期7的演示歌词第一行。\n第二行继续演示。\n第三行用于遮罩。",
-          "artist": "演示歌手",
-          "status": "reviewed",
-          "version": 1,
-          "source": "seed-demo",
-          "isNew": false,
-          "createdAt": "2026-12-06T17:08:36.819Z",
-          "updatedAt": "2026-12-06T17:08:36.819Z",
-          "reviewedAt": "2026-12-06T17:08:36.819Z",
-          "publishedDate": "2026-12-06"
-        },
         "trivia": {
-          "id": "demo-trivia-7",
+          "id": "trivia-v4-003",
           "type": "trivia",
-          "typeLabel": "猜百科",
-          "categoryWeekday": 7,
-          "category": {
-            "weekday": 7,
-            "name": "周日"
-          },
-          "answer": "风铃",
-          "aliases": [],
-          "body": "这是星期7的演示百科正文，围绕「风铃」展开，用于验证每日抽取和逐字遮罩。",
+          "categoryId": "life-food",
+          "answer": "粽子",
+          "aliases": [
+            "端午粽"
+          ],
+          "body": "端午前后，用箬叶或苇叶把糯米裹成三角或四角，再上锅蒸煮，南北馅料有甜咸之争。嘉兴鲜肉粽和北方蜜枣粽是常见的两种代表。北方多红枣豆沙，南方常见鲜肉蛋黄；嘉兴用酱油糯米，肇庆裹蒸粽个头更大，包裹的叶香也会进入米里。它为以糯米为主材，辅以豆沙、鲜肉等馅料，用粽叶包裹成三角、枕头形等特定形状，经水煮或蒸制而成的食品。不同地区因食材和工艺差异，形成了甜粽、咸粽等诸多品类。其较早的文字记载见于汉代《说文解字》，书中将“糉”解释为“芦叶裹米”。",
           "artist": "",
           "status": "reviewed",
           "version": 1,
-          "source": "seed-demo",
+          "source": "https://wapbaike.baidu.com/item/%E7%B2%BD%E5%AD%90/5999；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.849Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "life-food",
+            "name": "生活与美食",
+            "type": "trivia"
+          },
           "isNew": false,
-          "createdAt": "2026-12-06T17:08:36.817Z",
-          "updatedAt": "2026-12-06T17:08:36.817Z",
-          "reviewedAt": "2026-12-06T17:08:36.817Z",
           "publishedDate": "2026-12-06"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-002",
+          "type": "lyrics",
+          "categoryId": "pop",
+          "answer": "七里香",
+          "aliases": [],
+          "body": "歌名是一种花；夏天、香味、青春暗恋和诗化歌词是主要元素。",
+          "artist": "周杰伦",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.854Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "language": "zh-CN",
+          "tags": [
+            "流行"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "pop",
+            "name": "流行",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-06"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "types": {
+        "trivia": {
+          "id": "trivia-forbidden-city",
+          "type": "trivia",
+          "answer": "故宫",
+          "aliases": [
+            "紫禁城",
+            "北京故宫"
+          ],
+          "body": "它是明清两代皇宫，位于北京中轴线中心，始建于明永乐年间，1925 年成立博物院，1987 年列入世界文化遗产。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://whc.unesco.org/en/list/439/；UNESCO 世界遗产；明清皇宫；1925 年建院；核验 2026-12-07",
+          "createdAt": "2026-12-06T17:48:08.387Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "categoryId": "geo-landmarks",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "geo-landmarks",
+            "name": "地理与地标",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-05"
+        },
+        "lyrics": {
+          "id": "lyrics-zhaopengyou",
+          "type": "lyrics",
+          "answer": "找朋友",
+          "aliases": [],
+          "body": "找呀找呀找朋友，找到一个好朋友，敬个礼呀握握手，你是我的好朋友。",
+          "artist": "传统儿歌",
+          "status": "reviewed",
+          "version": 1,
+          "source": "传统儿歌，作者不详；公有领域初判；核验 2026-12-07",
+          "createdAt": "2026-12-07T12:32:52.269Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "categoryId": "other",
+          "language": "zh-CN",
+          "tags": [
+            "儿歌"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "other",
+            "name": "其他",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-05"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-054",
+          "type": "trivia",
+          "categoryId": "screen-anime-games",
+          "answer": "泰坦尼克号",
+          "aliases": [
+            "铁达尼号"
+          ],
+          "body": "1997 年电影，豪华邮轮处女航撞上冰山沉没，杰克和露丝在船上相爱，结尾留下海洋之心。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱。真实沉船 1985 年被发现，残骸正在被微生物侵蚀，杰克和露丝是虚构人物。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7/6162581；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.852Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "screen-anime-games",
+            "name": "影视、动漫与游戏",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-04"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-049",
+          "type": "lyrics",
+          "categoryId": "guofeng",
+          "answer": "烟花易冷",
+          "aliases": [],
+          "body": "歌名感叹烟花容易冷却；古寺、等待和战乱离散是主题。",
+          "artist": "周杰伦",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "国风"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "guofeng",
+            "name": "国风",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-04"
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-065",
+          "type": "trivia",
+          "categoryId": "sports",
+          "answer": "羽毛球",
+          "aliases": [
+            "羽毛球"
+          ],
+          "body": "隔着球网用球拍击打带羽毛的球，21 分制，落地或出界判分，奥运会正式项目。汤姆斯杯、尤伯杯和苏迪曼杯是重要团体赛事。球速可达每小时数百公里，风向影响很大，林丹和李宗伟是名将。当地时间2026年4月25日，世界羽联通过15分制改革，2027年1月启用。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E7%BE%BD%E6%AF%9B%E7%90%83/32511；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.852Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "sports",
+            "name": "体育与竞技",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-03"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-021",
+          "type": "lyrics",
+          "categoryId": "rock",
+          "answer": "蓝莲花",
+          "aliases": [],
+          "body": "歌名是一种蓝色花；自由、远方和心灵解脱是主题。",
+          "artist": "许巍",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "language": "zh-CN",
+          "tags": [
+            "摇滚"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "rock",
+            "name": "摇滚",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-03"
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-064",
+          "type": "trivia",
+          "categoryId": "sports",
+          "answer": "足球",
+          "aliases": [
+            "足球"
+          ],
+          "body": "十一人一队，用脚踢球射门，世界杯每四年举办一次，越位和点球是常见规则。全球观众最多的运动，梅西和 C 罗是当代代表。越位、任意球和点球规则复杂，VAR 用于辅助判罚，欧冠是俱乐部顶级赛事。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E8%B6%B3%E7%90%83/122380；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.852Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "sports",
+            "name": "体育与竞技",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-02"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-045",
+          "type": "lyrics",
+          "categoryId": "guofeng",
+          "answer": "发如雪",
+          "aliases": [],
+          "body": "歌名把白发比作雪；前世今生、离别和凄美是主题。",
+          "artist": "周杰伦",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "国风"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "guofeng",
+            "name": "国风",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-02"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-029",
+          "type": "trivia",
+          "categoryId": "history-people",
+          "answer": "秦始皇",
+          "aliases": [
+            "嬴政"
+          ],
+          "body": "战国末年的秦王，先后灭掉六国，建立中国第一个中央集权王朝，统一文字、货币和度量衡。他修驰道、筑长城，也因焚书坑儒和严刑峻法受批评。陵墓在骊山，兵马俑只是陪葬坑之一，统一后推行郡县制。是中国古代政治家、战略家、改革家，中国历史上第一个专制主义中央集权朝代——秦朝的建立者，中国第一个自称“皇帝”的君主。公元前221年，完成统一，自称“始皇帝”。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E7%A7%A6%E5%A7%8B%E7%9A%87/6164；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.851Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "history-people",
+            "name": "历史与人物",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-01"
+        },
+        "lyrics": {
+          "id": "lyrics-fengyang-huagu",
+          "type": "lyrics",
+          "answer": "凤阳花鼓",
+          "aliases": [
+            "凤阳歌"
+          ],
+          "body": "说凤阳，道凤阳，凤阳本是好地方。自从出了朱皇帝，十年倒有九年荒。",
+          "artist": "安徽民歌",
+          "status": "reviewed",
+          "version": 1,
+          "source": "安徽民歌（传统，作者不详，公有领域）；《中国民间歌曲集成·安徽卷》；核验 2026-12-07",
+          "createdAt": "2026-12-07T12:32:52.269Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "categoryId": "guofeng",
+          "language": "zh-CN",
+          "tags": [
+            "民歌",
+            "经典老歌"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "guofeng",
+            "name": "国风",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-01"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-041",
+          "type": "trivia",
+          "categoryId": "science-tech",
+          "answer": "黑洞",
+          "aliases": [
+            "黑洞"
+          ],
+          "body": "引力强到连光也无法逃逸的天体，边界叫事件视界，2019 年人类首次拍到它的照片。它周围的吸积盘会发光，引力波探测器也观测到天体合并。恒星级和超大质量类型成因不同，银河系中心有一颗超大质量天体。2026年2月9日，中国“天关”卫星在巡天中捕捉到一个异常X射线源",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E9%BB%91%E6%B4%9E/10952；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.851Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "science-tech",
+            "name": "科学与科技",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-30"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-052",
+          "type": "lyrics",
+          "categoryId": "other",
+          "answer": "月亮代表我的心",
+          "aliases": [],
+          "body": "歌名用月亮表达心意；温柔、含蓄和经典情歌是特点。",
+          "artist": "邓丽君",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.856Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "其他"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "other",
+            "name": "其他",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-30"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-050",
+          "type": "trivia",
+          "categoryId": "literature-folklore",
+          "answer": "嫦娥奔月",
+          "aliases": [
+            "嫦娥"
+          ],
+          "body": "神话故事，后羿射日后得到不死药，妻子吞药飞向月宫，中秋拜月和赏月都与它有关。月宫还有玉兔捣药和吴刚伐桂的传说。中秋赏月、吃月饼与这个故事相互交织，她形象在诗歌中常见，探月工程以她命名。该传说最早见于战国《归藏》残简及西汉《淮南子》等典籍，东汉时期形成完整叙事框架。1993年3月，湖北江陵王家台15号秦墓出土的秦代竹简《归藏》中，有“姮娥窃药奔月”的记载。相传尧之时十日并出，羿上射十日、下除诸害，万民皆喜。马王堆帛画描绘女子奔月场景，画中月亮上有体形硕大的蟾蜍，蟾蜍口中",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E5%AB%A6%E5%A8%A5%E5%A5%94%E6%9C%88/106；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.852Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "literature-folklore",
+            "name": "文学与民俗",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-29"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-036",
+          "type": "lyrics",
+          "categoryId": "rap",
+          "answer": "亲密爱人2017",
+          "aliases": [],
+          "body": "歌名是对爱人的称呼，带一个年份；说唱叙事、爱情和年代感是主题。",
+          "artist": "法老",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.855Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "说唱"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "rap",
+            "name": "说唱",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-29"
+        }
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-009",
+          "type": "trivia",
+          "categoryId": "life-food",
+          "answer": "糖葫芦",
+          "aliases": [
+            "冰糖葫芦"
+          ],
+          "body": "北方冬天常见，把山楂去核串在竹签上，蘸一层熬好的麦芽糖，冷却后糖衣透明发亮。除了山楂，也有草莓、葡萄和橘瓣等变种。熬糖加水熬到能拉丝，裹好后放在抹油的板上冷却；山楂的酸和糖壳的脆形成对比，老北京庙会上还有山药豆和核桃仁版本。北方冬天常见的小吃，一般用山楂串成，糖稀冻硬，吃起来又酸又甜，还很冰。茶楼、戏院、大街小巷到处可见，现已成为中国传统小吃。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E5%86%B0%E7%B3%96%E8%91%AB%E8%8A%A6/5696?fromtitle=%E7%B3%96%E8%91%AB%E8%8A%A6&fromid=504754；百度百科；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:05.851Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "life-food",
+            "name": "生活与美食",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-28"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-004",
+          "type": "lyrics",
+          "categoryId": "pop",
+          "answer": "告白气球",
+          "aliases": [],
+          "body": "歌名包含庆典道具；巴黎、甜点和公开表白是画面。",
+          "artist": "周杰伦",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.854Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "language": "zh-CN",
+          "tags": [
+            "流行"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "pop",
+            "name": "流行",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-28"
+        }
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "types": {
+        "trivia": {
+          "id": "trivia-spring-festival",
+          "type": "trivia",
+          "categoryId": "literature-folklore",
+          "answer": "春节",
+          "aliases": [
+            "农历新年",
+            "过年"
+          ],
+          "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
+          "createdAt": "2026-12-07T13:16:29.994Z",
+          "updatedAt": "2026-12-11T11:14:30.949Z",
+          "reviewedAt": "2026-12-11T11:14:30.949Z",
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "literature-folklore",
+            "name": "文学与民俗",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-27"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-056",
+          "type": "lyrics",
+          "categoryId": "other",
+          "answer": "心太软",
+          "aliases": [],
+          "body": "歌名是心软；爱情中的犹豫和成全，是九十年代街知巷闻的流行歌。",
+          "artist": "任贤齐",
+          "status": "reviewed",
+          "version": 1,
+          "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+          "createdAt": "2026-12-11T11:14:10.856Z",
+          "updatedAt": "2026-12-11T11:14:30.950Z",
+          "reviewedAt": "2026-12-11T11:14:30.950Z",
+          "language": "zh-CN",
+          "tags": [
+            "其他"
+          ],
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "other",
+            "name": "其他",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-11-27"
         }
       }
     }
