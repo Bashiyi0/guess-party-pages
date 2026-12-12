@@ -1,0 +1,1008 @@
+{
+  "type": "lyrics",
+  "typeLabel": "猜歌词",
+  "category": {
+    "id": "folk",
+    "name": "民谣",
+    "type": "lyrics"
+  },
+  "count": 32,
+  "questions": [
+    {
+      "id": "lyrics-v4-038",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "成都",
+      "aliases": [],
+      "body": "歌名是一座城市；小酒馆、玉林路和雨中漫步是画面。",
+      "artist": "赵雷",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-10"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-039",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "南方姑娘",
+      "aliases": [],
+      "body": "歌名是南方来的姑娘；北方生活、思念和温柔是主题。",
+      "artist": "赵雷",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-20",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-26"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-040",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "董小姐",
+      "aliases": [],
+      "body": "歌名是一位女性；民谣叙事、烟酒和无奈是主题。",
+      "artist": "宋冬野",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-16",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-12"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-041",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "南山南",
+      "aliases": [],
+      "body": "歌名有南山；异地恋、四季和遗憾是主题。",
+      "artist": "马頔",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-21",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-23"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-042",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "小半",
+      "aliases": [],
+      "body": "歌名是一小部分；暗恋、克制和心事是主题。",
+      "artist": "陈粒",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-28",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-31"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-043",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "云烟成雨",
+      "aliases": [],
+      "body": "歌名是云烟化雨；青春、离别和城市是主题。",
+      "artist": "房东的猫",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-11",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-05"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-044",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "贝加尔湖畔",
+      "aliases": [],
+      "body": "歌名是一个著名的俄罗斯湖泊；湖水、月光和异国恋是画面。",
+      "artist": "李健",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-13",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-25"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-045",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "同桌的你",
+      "aliases": [],
+      "body": "歌名是同桌；校园、毕业和青春暗恋是主题。",
+      "artist": "老狼",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-10",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-02"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-046",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "一生有你",
+      "aliases": [],
+      "body": "歌名是一生的陪伴；校园恋情、时光和承诺是主题。",
+      "artist": "水木年华",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-11",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-15"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-047",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "不说再见",
+      "aliases": [],
+      "body": "歌名是拒绝告别；毕业、青春和友情是主题。",
+      "artist": "好妹妹",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-08",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-19"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-048",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "理想三旬",
+      "aliases": [],
+      "body": "歌名与理想和三十岁有关；漂泊、青春消逝和低音男声是特点。",
+      "artist": "陈鸿宇",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-26"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-049",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "春风十里",
+      "aliases": [],
+      "body": "歌名是春风；暗恋、城市和温柔告白是主题。",
+      "artist": "鹿先森乐队",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-04"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-050",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "玫瑰",
+      "aliases": [],
+      "body": "歌名是一种花；民谣叙事、爱情和遗憾是主题。",
+      "artist": "贰佰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-08"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-051",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "北方女王",
+      "aliases": [],
+      "body": "歌名包含方位和女性称谓；方言民谣、爱情和卑微是主题。",
+      "artist": "尧十三",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-24"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-052",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "借我",
+      "aliases": [],
+      "body": "歌名是一个请求句式；青春、勇气和民谣吉他是主题。",
+      "artist": "谢春花",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-30"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-053",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "旅行的意义",
+      "aliases": [],
+      "body": "歌名追问一段旅程的价值；独自旅行、照片和感情追问是主题。",
+      "artist": "陈绮贞",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-07"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-054",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "宝贝",
+      "aliases": [],
+      "body": "歌名是对亲近之人的昵称；温柔哄睡、亲情和简单吉他是主题。",
+      "artist": "张悬",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-20"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-146",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "斑马,斑马",
+      "aliases": [],
+      "body": "歌名是一种条纹动物；流浪、爱情和民谣吉他是主题。",
+      "artist": "宋冬野",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-147",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "安和桥",
+      "aliases": [],
+      "body": "歌名是一座桥；北京、童年和奶奶是回忆。",
+      "artist": "宋冬野",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-148",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "莉莉安",
+      "aliases": [],
+      "body": "歌名是一位女性；海岛、等待和幻想是故事。",
+      "artist": "宋冬野",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-149",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "傲寒",
+      "aliases": [],
+      "body": "歌名是一种寒意；冬天、爱情和倔强是主题。",
+      "artist": "马頔",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-150",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "皆非",
+      "aliases": [],
+      "body": "歌名是都不是；人生、遗憾和自嘲是主题。",
+      "artist": "马頔",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-151",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "走马",
+      "aliases": [],
+      "body": "歌名是骑马前行；爱情、自由和江湖是意象。",
+      "artist": "陈粒",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-152",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "奇妙能力歌",
+      "aliases": [],
+      "body": "歌名是一种超能力；幻想、自然和爱情是主题。",
+      "artist": "陈粒",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-153",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "历历万乡",
+      "aliases": [],
+      "body": "歌名是走过许多地方；漂泊、故乡和成长是主题。",
+      "artist": "陈粒",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-154",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "儿时",
+      "aliases": [],
+      "body": "歌名是童年；胡同、游戏和回忆是画面。",
+      "artist": "刘昊霖",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-155",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "晚安",
+      "aliases": [],
+      "body": "歌名是睡前道别；城市、孤独和温柔是主题。",
+      "artist": "丢火车",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-156",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "白兰鸽巡游记",
+      "aliases": [],
+      "body": "歌名是一只白色鸽子；旅行、自由和远方是主题。",
+      "artist": "丢火车",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-157",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "郭源潮",
+      "aliases": [],
+      "body": "歌名是一个人名；江湖、文人与时代是叙事。",
+      "artist": "宋冬野",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-158",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "旧情人",
+      "aliases": [
+        "时间的新欢"
+      ],
+      "body": "歌名是一句对旧爱的宣告；时间、释怀和方言是特点。",
+      "artist": "尧十三",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.282Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-159",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "米店",
+      "aliases": [],
+      "body": "歌名是一家米铺；南方、爱情和民谣是主题。",
+      "artist": "张玮玮",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-160",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "黄河谣",
+      "aliases": [],
+      "body": "歌名是一条大河；西北、故乡和土地是主题。",
+      "artist": "野孩子",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    }
+  ]
+}

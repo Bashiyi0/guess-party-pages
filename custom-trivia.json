@@ -10,22 +10,25 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-dumpling",
+        "id": "trivia-v4-001",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "饺子",
+        "answer": "火锅",
         "aliases": [
-          "水饺"
+          "麻辣火锅",
+          "打边炉"
         ],
-        "body": "这种面食用薄面皮包住肉或菜馅，捏成半月形，北方年夜饭常见。",
+        "body": "起源于川渝地区的码头饮食，把毛肚、黄喉等食材放进桌中央的滚汤里边煮边吃，鸳鸯锅可同时容纳两种汤底。重庆老店至今仍用九宫格分格烫煮，不同格子火候不同。牛油锅底用豆瓣、花椒和干辣椒炒香，毛肚讲究七上八下，蘸料常用香油蒜泥，成都和重庆的味型也有差异。从造型可分为设烟筒和不设烟筒两类，规格分为大、中、小号等。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://zh.wikipedia.org/wiki/饺子；中国传统面食；核验 2026-12-07",
+        "source": "https://wapbaike.baidu.com/item/%E7%81%AB%E9%94%85/274015；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-07T13:16:29.993Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-07",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
@@ -33,7 +36,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-11-04"
+          "2026-12-07"
         ],
         "isNew": false
       }
@@ -44,22 +47,24 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-011",
+        "id": "trivia-v4-014",
         "type": "trivia",
         "categoryId": "plants-animals",
         "answer": "长颈鹿",
         "aliases": [
           "麒麟鹿"
         ],
-        "body": "生活在非洲稀树草原，靠极长的脖子够到金合欢树冠，舌头呈蓝紫色，是现存最高的陆生动物。喝水时要大幅叉开前腿，脖子才能降到地面。睡眠时间很短，站着也能打盹，幼崽出生时就从近两米高处落地。",
+        "body": "生活在非洲稀树草原，靠极长的脖子够到金合欢树冠，舌头呈蓝紫色，是现存最高的陆生动物。喝水时要大幅叉开前腿，脖子才能降到地面。喝水时要大幅叉开前腿，脖子才能降到地面；睡眠时间很短，站着也能打盹，幼崽出生时就从近两米高处落地。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%95%BF%E9%A2%88%E9%B9%BF/618417；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E9%95%BF%E9%A2%88%E9%B9%BF/618417；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-11T11:14:05.851Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-10-20",
         "typeLabel": "猜百科",
         "category": {
           "id": "plants-animals",
@@ -67,7 +72,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-10-20"
+          "2026-11-21"
         ],
         "isNew": false
       }
@@ -78,32 +83,31 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-everest",
+        "id": "trivia-v4-027",
         "type": "trivia",
-        "answer": "珠穆朗玛峰",
+        "categoryId": "geo-landmarks",
+        "answer": "金字塔",
         "aliases": [
-          "珠峰",
-          "圣母峰"
+          "埃及金字塔"
         ],
-        "body": "这座山峰位于中国与尼泊尔边界，是地球海拔最高峰；2020 年中尼联合公布其雪面高程为 8848.86 米。",
+        "body": "古埃及法老陵墓，用巨石垒成四面锥体，吉萨的胡夫那座最高，内部有甬道和墓室。巨型建筑内部温度相对稳定，石块之间贴合紧密。巨型建筑内部温度相对稳定，石块之间贴合紧密；塔身原本覆盖光滑石灰岩，后来多被取走，入口和通道设计精巧。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://www.britannica.com/place/Mount-Everest；2020 中尼联合测量 8848.86 米；核验 2026-12-07",
+        "source": "https://wapbaike.baidu.com/item/%E9%87%91%E5%AD%97%E5%A1%94/2608533；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-06T17:48:09.782Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "geo-landmarks",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-11-20",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
           "name": "地理与地标",
           "type": "trivia"
         },
-        "usedDates": [
-          "2026-11-10"
-        ],
+        "usedDates": [],
         "isNew": false
       }
     },
@@ -113,22 +117,25 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-mozart",
+        "id": "trivia-v4-040",
         "type": "trivia",
-        "answer": "莫扎特",
+        "categoryId": "history-people",
+        "answer": "孔子",
         "aliases": [
-          "W.A.莫扎特"
+          "孔丘",
+          "仲尼"
         ],
-        "body": "这位奥地利作曲家 1756 年生于萨尔茨堡，1791 年去世，代表作包括《费加罗的婚礼》《唐璜》和《安魂曲》。",
+        "body": "春秋时期的思想家和教育家，创立儒家学派，主张仁、礼和中庸，弟子把言论编成《论语》。他周游列国十四年，晚年整理诗书，教育上主张有教无类。他周游列国十四年，晚年整理诗书，教育上主张有教无类；弟子三千，贤者七十二，思想影响东亚两千多年。后因政见不合辞官，带领弟子周游列国十三年。六十八岁，返回鲁国授徒，整理《诗》《书》、删修《春秋》，直至离世。倡导仁义孝悌、克己由己，奉行中庸，重视教化学习。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart；1756–1791；核验 2026-12-07",
+        "source": "https://wapbaike.baidu.com/item/%E5%AD%94%E5%AD%90/1584；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-06T17:48:10.518Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "history-people",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-10-31",
         "typeLabel": "猜百科",
         "category": {
           "id": "history-people",
@@ -136,7 +143,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-11-07"
+          "2026-11-11"
         ],
         "isNew": false
       }
@@ -147,22 +154,24 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-compass",
+        "id": "trivia-v4-053",
         "type": "trivia",
-        "answer": "指南针",
+        "categoryId": "science-tech",
+        "answer": "电灯",
         "aliases": [
-          "指北针"
+          "白炽灯"
         ],
-        "body": "这种利用磁针在地磁场中指示方向的工具，是中国古代四大发明之一，宋代文献已记载其用于航海。",
+        "body": "把电能转成光的照明装置，爱迪生改良了实用这种灯，早期灯丝用过碳化竹丝，后来换成钨丝。这种灯发光效率低，后来逐渐被荧光灯和 LED 取代。这种灯发光效率低，后来逐渐被荧光灯和 LED 取代；早期灯丝寿命很短，抽真空和材料改进很关键，钨丝成为长期标准。20世纪经历多次技术革新：20世纪初钨丝取代碳丝成为主流灯丝材料，1959年开发体积更小的卤钨灯，1993年日本工程师中村修二研制出高亮度蓝光LED，开启半导体照明时代，2014年相关研究者因此获得诺贝尔物理学奖。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://www.britannica.com/technology/compass；四大发明；宋代航海记载；核验 2026-12-07",
+        "source": "https://wapbaike.baidu.com/item/%E7%81%AF%E6%B3%A1/978851?fromtitle=%E7%94%B5%E7%81%AF&fromid=161830；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-06T17:48:11.941Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "science-tech",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.374Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-10-27",
         "typeLabel": "猜百科",
         "category": {
           "id": "science-tech",
@@ -170,7 +179,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-11-14"
+          "2026-11-22"
         ],
         "isNew": false
       }
@@ -181,23 +190,24 @@
       "categoryName": "文学与民俗",
       "label": "文学与民俗",
       "question": {
-        "id": "trivia-spring-festival",
+        "id": "trivia-v4-066",
         "type": "trivia",
         "categoryId": "literature-folklore",
-        "answer": "春节",
+        "answer": "红楼梦",
         "aliases": [
-          "农历新年",
-          "过年"
+          "石头记"
         ],
-        "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
+        "body": "清代长篇小说，以贾宝玉、林黛玉和薛宝钗的感情纠葛为主线，写贾府由盛转衰，作者曹雪芹。书中诗词、饮食和服饰细节丰富，形成专门的红学。书中诗词、饮食和服饰细节丰富，形成专门的红学；后四十回作者和续书问题仍有争议，人物关系复杂，大观园是主要舞台。其通行本共120回，前80回为清代作家曹雪芹所著，后40回为无名氏续，整理者为程伟元、高鹗。角色介绍：贾宝玉，背离科举仕途，富有鲜明时代特征的贵族青年叛逆者。林黛玉，寄居贾府，集美质与不幸于一身的绝代佳人。作品特点：小说以家族日常叙事承载时代风貌，人物刻画立体鲜活，突破传统小说叙事范式，兼具思想深度与艺术表现力，被学界视为中国古典小说现实主义创作的代表性作品。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
+        "source": "https://wapbaike.baidu.com/item/%E7%BA%A2%E6%A5%BC%E6%A2%A6/15311；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-07T13:16:29.994Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-10-21",
         "typeLabel": "猜百科",
         "category": {
           "id": "literature-folklore",
@@ -205,7 +215,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-11-27"
+          "2026-10-25"
         ],
         "isNew": false
       }
@@ -216,31 +226,31 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-mickey",
+        "id": "trivia-v4-079",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "米老鼠",
+        "answer": "泰坦尼克号",
         "aliases": [
-          "米奇"
+          "铁达尼号"
         ],
-        "body": "这个迪士尼角色有大耳朵、红裤子和白手套，1928 年在《汽船威利号》中登场。",
+        "body": "1997 年电影，豪华邮轮处女航撞上冰山沉没，杰克和露丝在船上相爱，结尾留下海洋之心。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱；真实沉船 1985 年被发现，残骸正在被微生物侵蚀，杰克和露丝是虚构人物。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://en.wikipedia.org/wiki/Mickey_Mouse；Disney 角色；1928 年首次登场；核验 2026-12-07",
+        "source": "https://wapbaike.baidu.com/item/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7/6162581；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-07T13:16:29.994Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-04",
         "typeLabel": "猜百科",
         "category": {
           "id": "screen-anime-games",
           "name": "影视、动漫与游戏",
           "type": "trivia"
         },
-        "usedDates": [
-          "2026-11-03"
-        ],
+        "usedDates": [],
         "isNew": false
       }
     },
@@ -250,31 +260,29 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v4-063",
+        "id": "trivia-v4-091",
         "type": "trivia",
         "categoryId": "sports",
         "answer": "篮球",
-        "aliases": [
-          "篮球"
-        ],
-        "body": "每队五人，把球投进对方篮筐得分，三分线外命中得三分，运球、传球和防守都有规则。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大。国际比赛采用 FIBA 规则，三分线距离不同，篮板和助攻也统计。1891年12月21日，由美国马萨诸塞州斯普林菲尔德基督教青年会训练学校体育教师詹姆斯·奈史密斯发明。2002年，国际篮联将比赛时间改为4节，每节10min，中间休息2min，半场休息15min的形式。2008年，国际篮联首次在奥运会上启用3人裁判制度。2010年，24s规则被进一步改进，重新定义了14s规则：限制区重新设计为5.8mx4.9m的矩形区。",
+        "aliases": [],
+        "body": "每队五人，把球投进对方篮筐得分，三分线外命中得三分，运球、传球和防守都有规则。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大；国际比赛采用 FIBA 规则，三分线距离不同，篮板和助攻也统计。1891年12月21日，由美国马萨诸塞州斯普林菲尔德基督教青年会训练学校体育教师詹姆斯·奈史密斯发明。2002年，国际篮联将比赛时间改为4节，每节10min，中间休息2min，半场休息15min的形式。2008年，国际篮联首次在奥运会上启用3人裁判制度。2010年，24s规则被进一步改进，重新定义了14s规则：限制区重新设计为5.8mx4.9m的矩形区。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%AF%AE%E7%90%83/123564；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E7%AF%AE%E7%90%83/123564；百度百科；核验 2026-12-12",
         "demo": false,
-        "createdAt": "2026-12-11T11:14:05.852Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-11-06",
         "typeLabel": "猜百科",
         "category": {
           "id": "sports",
           "name": "体育与竞技",
           "type": "trivia"
         },
-        "usedDates": [
-          "2026-11-06"
-        ],
+        "usedDates": [],
         "isNew": false
       }
     }

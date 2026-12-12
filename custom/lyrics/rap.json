@@ -1,0 +1,858 @@
+{
+  "type": "lyrics",
+  "typeLabel": "猜歌词",
+  "category": {
+    "id": "rap",
+    "name": "说唱",
+    "type": "lyrics"
+  },
+  "count": 28,
+  "questions": [
+    {
+      "id": "lyrics-v4-055",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "华夏",
+      "aliases": [],
+      "body": "歌名指中国；国风说唱、江湖气和民族元素是特点。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-03",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-09"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-056",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "崂山道士",
+      "aliases": [],
+      "body": "歌名是一位会法术的道士；成都说唱、奇幻叙事和 flow 是特点。",
+      "artist": "马思唯",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-23",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-27"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-057",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "上学威龙",
+      "aliases": [],
+      "body": "歌名是学校里的威龙；校园、搞笑叙事和快嘴是特点。",
+      "artist": "法老",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-09",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-06"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-058",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "亲密爱人2017",
+      "aliases": [],
+      "body": "歌名是对爱人的称呼，带一个年份；说唱叙事、爱情和年代感是主题。",
+      "artist": "法老",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-29",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-059",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "星球坠落",
+      "aliases": [],
+      "body": "歌名描述天体下坠；旋律说唱、爱情和失重感是主题。",
+      "artist": "艾热",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-17",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-060",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "目不转睛",
+      "aliases": [],
+      "body": "歌名形容视线无法移开；心动、追求和旋律说唱是主题。",
+      "artist": "王以太",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-10",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-061",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "Manta",
+      "aliases": [],
+      "body": "歌名是一种海洋动物；电子说唱、女性视角和国际化制作是特点。",
+      "artist": "刘柏辛",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-26",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-062",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "野狼disco",
+      "aliases": [],
+      "body": "歌名把一种野生动物和一种舞曲风格并置；东北、复古迪斯科和粤语副歌是特点。",
+      "artist": "宝石Gem",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-12",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-063",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "天干物燥",
+      "aliases": [],
+      "body": "歌名是天气干燥；江湖、警示和川渝说唱是特点。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-23",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-064",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "空城计",
+      "aliases": [],
+      "body": "歌名是三国典故；诸葛亮、江湖和国风说唱是主题。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-31",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-065",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "烈火战马",
+      "aliases": [],
+      "body": "歌名是火中的战马；战场、兄弟和江湖气是主题。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-066",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "黑马",
+      "aliases": [],
+      "body": "歌名是一种出人意料的胜者；自信、突破和 trap 是主题。",
+      "artist": "马思唯",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-067",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "我的天空",
+      "aliases": [],
+      "body": "歌名是天空；青春、梦想和励志说唱是主题。",
+      "artist": "南征北战",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-068",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "明天不上班",
+      "aliases": [],
+      "body": "歌名是拒绝上班；成都方言、打工人和搞笑是特点。",
+      "artist": "谢帝",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-069",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "以下范上",
+      "aliases": [],
+      "body": "歌名表达下位者挑战上位者；长沙说唱、反抗和团队是主题。",
+      "artist": "C-BLOCK",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-070",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "Queendom",
+      "aliases": [],
+      "body": "歌名是女王领地；女性力量、自信和国际化是主题。",
+      "artist": "万妮达",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-161",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "火锅底料",
+      "aliases": [],
+      "body": "歌名是火锅的底料；川渝、江湖和说唱是特点。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-162",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "一百零八",
+      "aliases": [],
+      "body": "《水浒》里好汉的数量；兄弟、江湖和说唱是主题。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-163",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "长河",
+      "aliases": [],
+      "body": "一条很长的河流；历史、江湖和国风说唱是主题。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-164",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "虎山行",
+      "aliases": [],
+      "body": "歌名是去虎山；危险、勇气和江湖是主题。",
+      "artist": "GAI",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-165",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "危险派对",
+      "aliases": [],
+      "body": "歌名是一场危险聚会；暧昧、舞池和旋律说唱是主题。",
+      "artist": "王以太、刘至佳",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-166",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "阿司匹林",
+      "aliases": [],
+      "body": "歌名是一种解热镇痛药；失眠、爱情和依赖是比喻。",
+      "artist": "王以太",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-167",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "别怕变老",
+      "aliases": [],
+      "body": "歌名是安慰衰老；时间、爱人和陪伴是主题。",
+      "artist": "王以太",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-168",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "经济舱",
+      "aliases": [],
+      "body": "歌名是飞机低价座位；旅行、说唱和生活是主题。",
+      "artist": "Kafe.Hu",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-169",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "街头艺术家",
+      "aliases": [],
+      "body": "歌名是街头创作者；说唱、奋斗和城市是主题。",
+      "artist": "杨和苏",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-170",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "千里万里",
+      "aliases": [],
+      "body": "歌名是遥远距离；思念、家乡和旋律说唱是主题。",
+      "artist": "艾热",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-171",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "乌云中",
+      "aliases": [],
+      "body": "歌名是云层里；困境、希望和说唱是主题。",
+      "artist": "艾热",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-172",
+      "type": "lyrics",
+      "categoryId": "rap",
+      "answer": "不怪她",
+      "aliases": [],
+      "body": "歌名是不要责怪她；感情、分手和旋律是主题。",
+      "artist": "马思唯",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "说唱"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rap",
+        "name": "说唱",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    }
+  ]
+}

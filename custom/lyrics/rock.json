@@ -1,0 +1,1004 @@
+{
+  "type": "lyrics",
+  "typeLabel": "猜歌词",
+  "category": {
+    "id": "rock",
+    "name": "摇滚",
+    "type": "lyrics"
+  },
+  "count": 32,
+  "questions": [
+    {
+      "id": "lyrics-v4-021",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "海阔天空",
+      "aliases": [],
+      "body": "歌名有辽阔海天；理想、自由和坚持是主题，是华语摇滚经典。",
+      "artist": "Beyond",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-17",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-03"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-022",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "光辉岁月",
+      "aliases": [],
+      "body": "歌名有光辉和岁月；致敬曼德拉、种族平等和自由是主题。",
+      "artist": "Beyond",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-25",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-01"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-023",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "倔强",
+      "aliases": [],
+      "body": "歌名是一种性格；不服输、逆风和坚持是主题。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-07",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-024",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "突然好想你",
+      "aliases": [],
+      "body": "歌名是突然的思念；旧爱、回忆和街头偶遇是画面。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-21",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-20"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-025",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "温柔",
+      "aliases": [],
+      "body": "歌名是一种态度；放手、成全和不打扰是主题。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-30",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-16"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-026",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "小情歌",
+      "aliases": [],
+      "body": "歌名是小型情歌；青峰式词句、雨天和纯粹喜欢是特点。",
+      "artist": "苏打绿",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-22",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-21"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-027",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "夜空中最亮的星",
+      "aliases": [],
+      "body": "歌名是夜空中的星；迷茫、希望和仰望是主题。",
+      "artist": "逃跑计划",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-18",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-28"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-028",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "怒放的生命",
+      "aliases": [],
+      "body": "歌名有绽放的生命；挣脱束缚、追求自由和力量是主题。",
+      "artist": "汪峰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-02",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-11"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-029",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "飞得更高",
+      "aliases": [],
+      "body": "歌名是向上飞翔；理想、天空和突破是主题。",
+      "artist": "汪峰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-29",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-13"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-030",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "蓝莲花",
+      "aliases": [],
+      "body": "歌名是一种蓝色花；自由、远方和心灵解脱是主题。",
+      "artist": "许巍",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-03",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-10"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-031",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "平凡之路",
+      "aliases": [],
+      "body": "歌名是普通人的道路；漂泊、归来和接受平凡是电影主题。",
+      "artist": "朴树",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-01",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-11"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-032",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "那些花儿",
+      "aliases": [],
+      "body": "歌名是那些花；青春、离散和怀念是主题。",
+      "artist": "朴树",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-08"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-033",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "无地自容",
+      "aliases": [],
+      "body": "歌名是无处容身；摇滚、爱情中的羞愧和逃离是主题。",
+      "artist": "黑豹乐队",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-03"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-034",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "梦回唐朝",
+      "aliases": [],
+      "body": "歌名包含一个朝代名；盛唐气象、古典诗意和重金属是特点。",
+      "artist": "唐朝乐队",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-23"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-035",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "私奔",
+      "aliases": [],
+      "body": "歌名是为爱出走；逃离、自由和远方是主题。",
+      "artist": "郑钧",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-09"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-036",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "春天里",
+      "aliases": [],
+      "body": "歌名是春天；北漂、青春和一无所有是主题。",
+      "artist": "汪峰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-29"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-037",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "大风吹",
+      "aliases": [],
+      "body": "歌名是一种自然现象；世代虚无、讽刺和爆发式副歌是特点。",
+      "artist": "草东没有派对",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-17"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-131",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "挪威的森林",
+      "aliases": [],
+      "body": "歌名是一片北欧森林；孤独、爱情和村上春树小说是背景。",
+      "artist": "伍佰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-132",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "突然的自我",
+      "aliases": [],
+      "body": "一种突然涌上的自我意识；酒、友情和现场合唱是特点。",
+      "artist": "伍佰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-133",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "世界第一等",
+      "aliases": [],
+      "body": "歌名是最高等级；江湖、兄弟和台语摇滚是特点。",
+      "artist": "伍佰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-134",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "爱情万岁",
+      "aliases": [],
+      "body": "歌名是对爱的口号；青春、叛逆和现场是主题。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-135",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "拥抱",
+      "aliases": [],
+      "body": "歌名是一个身体动作；孤独、同性情感和温柔是主题。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-136",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "干杯",
+      "aliases": [],
+      "body": "歌名是举杯；友情、青春和告别是主题。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-137",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "知足",
+      "aliases": [],
+      "body": "歌名是一种心态；放下、感恩和遗憾是主题。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-138",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "离开地球表面",
+      "aliases": [],
+      "body": "歌名是逃离地面；跳跃、派对和摇滚现场是主题。",
+      "artist": "五月天",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-139",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "追梦赤子心",
+      "aliases": [],
+      "body": "一颗追梦的赤子之心；热血、失败和坚持是主题。",
+      "artist": "GALA",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-140",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "公路之歌",
+      "aliases": [],
+      "body": "歌名是一条公路；旅行、自由和摇滚是主题。",
+      "artist": "痛仰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-141",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "再见杰克",
+      "aliases": [],
+      "body": "歌名是向一个叫杰克的人告别；朋友、旅途和摇滚是主题。",
+      "artist": "痛仰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-142",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "没有理想的人不伤心",
+      "aliases": [],
+      "body": "歌名是一个反讽；理想、城市和失落是主题。",
+      "artist": "新裤子",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-143",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "你要跳舞吗",
+      "aliases": [],
+      "body": "歌名是一个邀请；迪斯科、派对和都市青年是主题。",
+      "artist": "新裤子",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-144",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "杀死那个石家庄人",
+      "aliases": [],
+      "body": "歌名包含一座华北城市；工厂、家庭和时代变迁是主题。",
+      "artist": "万能青年旅店",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-145",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "山海",
+      "aliases": [],
+      "body": "歌名是山与海；世代愤怒、虚无和爆发是主题。",
+      "artist": "草东没有派对",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    }
+  ]
+}

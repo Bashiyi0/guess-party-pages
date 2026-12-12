@@ -1,0 +1,1552 @@
+{
+  "type": "lyrics",
+  "typeLabel": "猜歌词",
+  "category": {
+    "id": "pop",
+    "name": "流行",
+    "type": "lyrics"
+  },
+  "count": 50,
+  "questions": [
+    {
+      "id": "lyrics-v4-001",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "晴天",
+      "aliases": [],
+      "body": "歌名是一种天气；校园回忆、雨天和错过是核心意象，钢琴前奏很有辨识度。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-14",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-14"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-002",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "七里香",
+      "aliases": [],
+      "body": "歌名是一种花；夏天、香味、青春暗恋和诗化歌词是主要元素。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-06",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-06"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-003",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "夜曲",
+      "aliases": [],
+      "body": "歌名与夜晚有关；钢琴前奏、失去爱人和怀念是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-04",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-04"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-004",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "告白气球",
+      "aliases": [],
+      "body": "歌名包含庆典道具；巴黎、甜点和公开表白是画面。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-28",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-28"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-005",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "简单爱",
+      "aliases": [],
+      "body": "歌名强调不复杂的恋爱；校园恋爱和轻快节奏是特点。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-22",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-22"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-006",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "江南",
+      "aliases": [],
+      "body": "歌名指长江以南地区；雨中等待、古典意象和 R&B 是主要元素。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-19",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-19"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-007",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "修炼爱情",
+      "aliases": [],
+      "body": "歌名把恋爱比作修行；遗憾、成长和无法挽回是主题。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-12",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-12"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-008",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "可惜没如果",
+      "aliases": [],
+      "body": "歌名是一个假设句；错过、后悔和重逢假设是核心。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-15",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-15"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-009",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "小酒窝",
+      "aliases": [],
+      "body": "歌名指脸上的特征；男女对唱、甜蜜互动是特点。",
+      "artist": "林俊杰、蔡卓妍",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-14",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-14"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-010",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "遇见",
+      "aliases": [],
+      "body": "歌名是相遇；地铁、航班和命运交叉是电影画面。",
+      "artist": "孙燕姿",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-16",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-16"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-011",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "红豆",
+      "aliases": [],
+      "body": "歌名是一种红色豆子；相思、等待和古典意象是主题。",
+      "artist": "王菲",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-27",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-27"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-012",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "十年",
+      "aliases": [],
+      "body": "歌名是一个时间跨度；分手后重逢和物是人非是核心。",
+      "artist": "陈奕迅",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-17"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-013",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "浮夸",
+      "aliases": [],
+      "body": "歌名指夸张表现；舞台小人物、渴望被看见和嘶吼式副歌是特点。",
+      "artist": "陈奕迅",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-25"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-014",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "泡沫",
+      "aliases": [],
+      "body": "歌名是一种易破的圆形物；美丽短暂和爱情幻灭是主题。",
+      "artist": "邓紫棋",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-07"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-015",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "光年之外",
+      "aliases": [],
+      "body": "歌名是距离单位；星际、守护和穿越宇宙是电影主题。",
+      "artist": "邓紫棋",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-21"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-016",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "听海",
+      "aliases": [],
+      "body": "歌名与海边的声音有关；失恋后给远方打电话和海边哭诉是画面。",
+      "artist": "张惠妹",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-30"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-017",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "记得",
+      "aliases": [],
+      "body": "歌名是记住；分手后仍无法忘记和回忆是主题。",
+      "artist": "张惠妹",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-22"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-018",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "李白",
+      "aliases": [],
+      "body": "歌名是一位唐代诗人；借古人表达洒脱和不想被定义是主题。",
+      "artist": "李荣浩",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-18"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-019",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "演员",
+      "aliases": [],
+      "body": "歌名是一种职业；感情里的表演、伪装和成全是核心。",
+      "artist": "薛之谦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-11-02"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-020",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "勇气",
+      "aliases": [],
+      "body": "歌名是一种心理品质；鼓起胆量表白和面对流言是主题。",
+      "artist": "梁静茹",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-10-29"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-101",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "稻香",
+      "aliases": [],
+      "body": "歌名是一种农作物；乡村、童年和知足是主题，副歌有蟋蟀声。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-102",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "搁浅",
+      "aliases": [],
+      "body": "歌名是船只困在浅水；失恋、无法挽回和海边是画面。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-103",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "一路向北",
+      "aliases": [],
+      "body": "歌名是朝北方行驶；飙车、分手和电影《头文字D》是背景。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-104",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "花海",
+      "aliases": [],
+      "body": "歌名是成片的花；思念、海岛和粉色画面是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-105",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "说好的幸福呢",
+      "aliases": [],
+      "body": "歌名是一个关于承诺的追问；失恋、雨天和钢琴是元素。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-106",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "给我一首歌的时间",
+      "aliases": [],
+      "body": "歌名请求一段歌曲的长度；挽留、共舞和最后拥抱是画面。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-107",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "明明就",
+      "aliases": [],
+      "body": "歌名是一种口是心非的辩解；暗恋、逞强和遗憾是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-108",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "等你下课",
+      "aliases": [],
+      "body": "歌名是校园里的等待；下课铃、暗恋和青春是画面。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-109",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "最长的电影",
+      "aliases": [],
+      "body": "歌名把感情比作一部电影；回忆、离别和放映厅是意象。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-110",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "美人鱼",
+      "aliases": [],
+      "body": "歌名是海中的人鱼；爱情、泡沫和无法上岸是主题。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-111",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "一千年以后",
+      "aliases": [],
+      "body": "歌名是一个漫长的时间；穿越、等待和末日是主题。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-112",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "曹操",
+      "aliases": [],
+      "body": "歌名是一位三国人物；野心、战场和 R&B 中国风是特点。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-113",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "背对背拥抱",
+      "aliases": [],
+      "body": "两个人反向贴近的动作；冷战、距离和不愿放手是主题。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-114",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "她说",
+      "aliases": [],
+      "body": "歌名是第三人称的转述；失恋、回忆和钢琴是元素。",
+      "artist": "林俊杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-115",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "岁月神偷",
+      "aliases": [],
+      "body": "歌名把时间比作小偷；成长、流失和珍惜是主题。",
+      "artist": "金玟岐",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-116",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "红色高跟鞋",
+      "aliases": [],
+      "body": "歌名是一件红色鞋履；都市、暧昧和女性视角是特点。",
+      "artist": "蔡健雅",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-117",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "达尔文",
+      "aliases": [],
+      "body": "歌名是一位生物学家；进化、爱情和适者生存是比喻。",
+      "artist": "蔡健雅",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-118",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "忽然之间",
+      "aliases": [],
+      "body": "歌名是突然的瞬间；灾难、珍惜和陪伴是主题。",
+      "artist": "莫文蔚",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-119",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "阴天",
+      "aliases": [],
+      "body": "歌名是一种天气；慵懒、失恋和都市是氛围。",
+      "artist": "莫文蔚",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-120",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "广岛之恋",
+      "aliases": [],
+      "body": "歌名是一座日本城市；异地、短暂爱情和电影是背景。",
+      "artist": "莫文蔚、张洪量",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-121",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "至少还有你",
+      "aliases": [],
+      "body": "歌名是一个最低限度的安慰；深情、陪伴和依赖是主题。",
+      "artist": "林忆莲",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-122",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "伤痕",
+      "aliases": [],
+      "body": "歌名是感情留下的伤；女性、失恋和自我修复是主题。",
+      "artist": "林忆莲",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-123",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "梦醒时分",
+      "aliases": [],
+      "body": "歌名是梦醒的时候；失恋、清醒和都市女性是主题。",
+      "artist": "陈淑桦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-124",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "漂洋过海来看你",
+      "aliases": [],
+      "body": "歌名是跨海探望；异地恋、积蓄和旅途是故事。",
+      "artist": "娃娃",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-125",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "很爱很爱你",
+      "aliases": [],
+      "body": "歌名是重复的深情；放手、祝福和成全是主题。",
+      "artist": "刘若英",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-126",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "为爱痴狂",
+      "aliases": [],
+      "body": "歌名是为爱疯狂；执着、青春和不顾一切是主题。",
+      "artist": "刘若英",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-127",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "原来你也在这里",
+      "aliases": [],
+      "body": "歌名是意外重逢；人海、缘分和张爱玲小说是灵感。",
+      "artist": "刘若英",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-128",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "开始懂了",
+      "aliases": [],
+      "body": "歌名是终于明白；失恋、成长和释怀是主题。",
+      "artist": "孙燕姿",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-129",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "绿光",
+      "aliases": [],
+      "body": "歌名是一种罕见的光；期待、奇迹和童话是主题。",
+      "artist": "孙燕姿",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-130",
+      "type": "lyrics",
+      "categoryId": "pop",
+      "answer": "我怀念的",
+      "aliases": [],
+      "body": "歌名是对过去的想念；旧爱、细节和无法回去是主题。",
+      "artist": "孙燕姿",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "流行"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "pop",
+        "name": "流行",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "type": "lyrics",
+  "typeLabel": "猜歌词",
+  "category": {
+    "id": "guofeng",
+    "name": "国风",
+    "type": "lyrics"
+  },
+  "count": 26,
+  "questions": [
+    {
+      "id": "lyrics-v4-071",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "青花瓷",
+      "aliases": [],
+      "body": "歌名是一种蓝白瓷器；江南、烟雨和含蓄爱情是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-05",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-072",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "东风破",
+      "aliases": [],
+      "body": "歌名有东风；古筝、离愁和旧地重游是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-25",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-073",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "发如雪",
+      "aliases": [],
+      "body": "歌名把白发比作雪；前世今生、离别和凄美是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-02",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-074",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "千里之外",
+      "aliases": [],
+      "body": "歌名是遥远距离；分离、等待和旧上海是画面。",
+      "artist": "周杰伦、费玉清",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-15",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-075",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "菊花台",
+      "aliases": [],
+      "body": "歌名包含一种秋季花卉和一处高台；宫廷、战争和悲剧爱情是电影主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-19",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-076",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "兰亭序",
+      "aliases": [],
+      "body": "歌名是王羲之书法名篇；墨香、思念和古典是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-10-26",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-077",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "烟花易冷",
+      "aliases": [],
+      "body": "歌名感叹烟花容易冷却；古寺、等待和战乱离散是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-04",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-078",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "红尘客栈",
+      "aliases": [],
+      "body": "歌名是红尘中的客栈；江湖、侠客和儿女情长是主题。",
+      "artist": "周杰伦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-08",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-079",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "新贵妃醉酒",
+      "aliases": [],
+      "body": "歌名与杨贵妃和醉酒有关；京剧唱腔、男女声转换是特点。",
+      "artist": "李玉刚",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-11-24",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-080",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "大鱼",
+      "aliases": [],
+      "body": "歌名是一种巨大的鱼；动画电影、海洋和守护是主题。",
+      "artist": "周深",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-081",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "左手指月",
+      "aliases": [],
+      "body": "歌名描述一个指向月亮的动作；仙侠、宿命和高音吟唱是特点。",
+      "artist": "萨顶顶",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-082",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "凉凉",
+      "aliases": [],
+      "body": "歌名是微凉；仙侠、三生三世和离别是主题。",
+      "artist": "杨宗纬、张碧晨",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-083",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "不染",
+      "aliases": [],
+      "body": "歌名是不被污染；仙侠、初心和宿命是主题。",
+      "artist": "毛不易",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-084",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "知否知否",
+      "aliases": [],
+      "body": "歌名来自李清照词句；宋代、闺阁和海棠是主题。",
+      "artist": "郁可唯、胡夏",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-085",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "芒种",
+      "aliases": [],
+      "body": "歌名是二十四节气之一；电子国风、农耕和思念是特点。",
+      "artist": "音阙诗听、赵方婧",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-086",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "红昭愿",
+      "aliases": [],
+      "body": "歌名有红妆和昭愿；古风、和亲与命运是主题。",
+      "artist": "音阙诗听",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-173",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "半壶纱",
+      "aliases": [],
+      "body": "歌名是半壶轻纱；禅意、古风和放下是主题。",
+      "artist": "刘珂矣",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-174",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "盗将行",
+      "aliases": [],
+      "body": "歌名是盗贼远行；江湖、爱情和戏腔是特点。",
+      "artist": "花粥、马雨阳",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-175",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "离人愁",
+      "aliases": [],
+      "body": "歌名是离别人的愁；古风、江湖和相思是主题。",
+      "artist": "李袁杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-176",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "广寒宫",
+      "aliases": [],
+      "body": "歌名是月宫；嫦娥、孤独和古风是主题。",
+      "artist": "丸子呦",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-177",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "牵丝戏",
+      "aliases": [],
+      "body": "歌名是提线木偶戏；傀儡、爱情和戏腔是主题。",
+      "artist": "银临、Aki阿杰",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-178",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "典狱司",
+      "aliases": [],
+      "body": "歌名是监狱官署；民国、囚徒和剧情是主题。",
+      "artist": "音频怪物",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-179",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "第三十八年夏至",
+      "aliases": [],
+      "body": "歌名是一个夏天；民国、戏班和等待是故事。",
+      "artist": "河图",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-180",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "悟空",
+      "aliases": [],
+      "body": "歌名是一位神话猴王；西游记、叛逆和戏腔是特点。",
+      "artist": "戴荃",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-181",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "女儿情",
+      "aliases": [],
+      "body": "歌名是女子的情感；西游记女儿国和唐僧是背景。",
+      "artist": "吴静",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-182",
+      "type": "lyrics",
+      "categoryId": "guofeng",
+      "answer": "九张机",
+      "aliases": [],
+      "body": "歌名是一种织锦词牌；古风、相思和宋词是主题。",
+      "artist": "叶炫清",
+      "status": "reviewed",
+      "version": 1,
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "国风"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "guofeng",
+        "name": "国风",
+        "type": "lyrics"
+      },
+      "usedDates": [],
+      "isNew": false
+    }
+  ]
+}
