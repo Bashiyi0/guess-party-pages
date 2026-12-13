@@ -1,55 +1,59 @@
 {
   "date": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-13T06:16:26.222Z",
+  "generatedAt": "2026-12-12T20:20:23.965Z",
   "types": {
     "trivia": {
-      "id": "trivia-v4-044",
+      "id": "trivia-v4-089",
       "type": "trivia",
-      "categoryId": "science-tech",
-      "answer": "机器人",
+      "categoryId": "screen-anime-games",
+      "answer": "我的世界",
       "aliases": [
-        "机器人"
+        "Minecraft"
       ],
-      "body": "能感知环境、做出决策并执行动作的可编程机器，工业机械臂、扫地机和无人机都是常见形态。工业机械臂常做焊接和装配，服务型机器则进入家庭和医院。传感器和算法决定它能否适应环境，人形平台仍具挑战。",
+      "body": "沙盒游戏，用方块搭建世界，玩家可生存、挖矿、合成，夜晚要提防会爆炸的苦力怕。游戏有生存和创造模式，红石系统可搭逻辑电路。游戏有生存和创造模式，红石系统可搭逻辑电路；模组和服务器让玩法持续扩展，下界和末地是不同维度，村民可交易。游戏由MojangStudios维护，现隶属于微软Xbox游戏工作室。游戏最初于2009年5月17日作为Classic版本发布，并于2011年11月18日发布Java正式版。Switch2版2026年10月27日发售。游戏平台囊括桌面设备、移动设备和游戏主机。中国版于2016年5月20日在中国大陆运营，由网易游戏代理。",
       "artist": "",
       "status": "reviewed",
       "version": 1,
-      "source": "https://wapbaike.baidu.com/item/%E6%9C%BA%E5%99%A8%E4%BA%BA/888；百度百科；核验 2026-12-11",
-      "createdAt": "2026-12-11T11:14:05.851Z",
-      "updatedAt": "2026-12-11T11:14:30.949Z",
-      "reviewedAt": "2026-12-11T11:14:30.949Z",
+      "source": "https://wapbaike.baidu.com/item/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C/6036091；百度百科；核验 2026-12-12",
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
       "typeLabel": "猜百科",
       "category": {
-        "id": "science-tech",
-        "name": "科学与科技",
+        "id": "screen-anime-games",
+        "name": "影视、动漫与游戏",
         "type": "trivia"
       },
       "isNew": false,
       "publishedDate": "2026-12-13"
     },
     "lyrics": {
-      "id": "lyrics-v4-023",
+      "id": "lyrics-v4-187",
       "type": "lyrics",
-      "categoryId": "folk",
-      "answer": "成都",
+      "categoryId": "other",
+      "answer": "千千阙歌",
       "aliases": [],
-      "body": "歌名是一座城市；小酒馆、玉林路和雨中漫步是画面。",
-      "artist": "赵雷",
+      "body": "徐徐回望\n曾属于彼此的晚上\n红红仍是你\n赠我的心中艳阳\n如流傻泪\n祈望可体恤兼见谅\n明晨离别你\n路也许孤单得漫长\n一瞬间 太多东西要讲\n可惜即将在各一方\n只好深深把这刻尽凝望\n来日纵是千千阙歌\n飘于远方我路上\n来日纵是千千晚星\n亮过今晚月亮\n都比不起这宵美丽\n亦绝不可使我更欣赏\nAh 因你今晚共我唱\n临行临别\n才顿感哀伤的漂亮\n原来全是你\n令我的思忆漫长\n何年何月\n才又可今宵一样\n停留凝望里\n让眼睛讲彼此立场\n当某天 雨点轻敲你窗\n当风声吹乱你构想\n可否抽空想这张旧模样\n来日纵是千千阙歌\n飘于远方我路上\n来日纵是千千晚星\n亮过今晚月亮\n都比不起这宵美丽\n亦绝不可使我更欣赏\nAh 因你今晚共我唱\nAh 怎都比不起这宵美丽\n亦绝不可使我更欣赏\n因今宵的我可共你唱\n来日纵是千千阙歌\n飘于远方我路上\n来日纵是千千晚星\n亮过今晚月亮\n都比不起这宵美丽\n亦绝不可使我更欣赏\nAh 因你今晚共我唱\n来日纵是千千阙歌\n飘于远方我路上\n来日纵是千千晚星\n亮过今晚月亮\n都比不起这宵美丽\n都洗不清今晚我所想\n因不知哪天再共你唱",
+      "artist": "陈慧娴",
       "status": "reviewed",
       "version": 1,
-      "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
-      "createdAt": "2026-12-11T11:14:10.855Z",
-      "updatedAt": "2026-12-11T11:14:30.949Z",
-      "reviewedAt": "2026-12-11T11:14:30.949Z",
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
       "language": "zh-CN",
       "tags": [
-        "民谣"
+        "其他"
       ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "new",
+      "usedDate": null,
       "typeLabel": "猜歌词",
       "category": {
-        "id": "folk",
-        "name": "民谣",
+        "id": "other",
+        "name": "其他",
         "type": "lyrics"
       },
       "isNew": false,
@@ -60,13 +64,13 @@
   "categories": [
     {
       "type": "trivia",
-      "id": "science-tech",
-      "name": "科学与科技"
+      "id": "screen-anime-games",
+      "name": "影视、动漫与游戏"
     },
     {
       "type": "lyrics",
-      "id": "folk",
-      "name": "民谣"
+      "id": "other",
+      "name": "其他"
     }
   ]
 }
