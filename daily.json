@@ -1,59 +1,55 @@
 {
   "date": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-12T20:20:23.965Z",
+  "generatedAt": "2026-12-13T06:16:26.222Z",
   "types": {
     "trivia": {
-      "id": "trivia-v4-089",
+      "id": "trivia-v4-044",
       "type": "trivia",
-      "categoryId": "screen-anime-games",
-      "answer": "我的世界",
+      "categoryId": "science-tech",
+      "answer": "机器人",
       "aliases": [
-        "Minecraft"
+        "机器人"
       ],
-      "body": "沙盒游戏，用方块搭建世界，玩家可生存、挖矿、合成，夜晚要提防会爆炸的苦力怕。游戏有生存和创造模式，红石系统可搭逻辑电路。游戏有生存和创造模式，红石系统可搭逻辑电路；模组和服务器让玩法持续扩展，下界和末地是不同维度，村民可交易。游戏由MojangStudios维护，现隶属于微软Xbox游戏工作室。游戏最初于2009年5月17日作为Classic版本发布，并于2011年11月18日发布Java正式版。Switch2版2026年10月27日发售。游戏平台囊括桌面设备、移动设备和游戏主机。中国版于2016年5月20日在中国大陆运营，由网易游戏代理。",
+      "body": "能感知环境、做出决策并执行动作的可编程机器，工业机械臂、扫地机和无人机都是常见形态。工业机械臂常做焊接和装配，服务型机器则进入家庭和医院。传感器和算法决定它能否适应环境，人形平台仍具挑战。",
       "artist": "",
       "status": "reviewed",
       "version": 1,
-      "source": "https://wapbaike.baidu.com/item/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C/6036091；百度百科；核验 2026-12-12",
-      "createdAt": "2026-12-11T19:55:57.175Z",
-      "updatedAt": "2026-12-11T19:55:57.175Z",
-      "reviewedAt": "2026-12-11T19:55:57.175Z",
-      "pool": "new",
-      "usedDate": null,
+      "source": "https://wapbaike.baidu.com/item/%E6%9C%BA%E5%99%A8%E4%BA%BA/888；百度百科；核验 2026-12-11",
+      "createdAt": "2026-12-11T11:14:05.851Z",
+      "updatedAt": "2026-12-11T11:14:30.949Z",
+      "reviewedAt": "2026-12-11T11:14:30.949Z",
       "typeLabel": "猜百科",
       "category": {
-        "id": "screen-anime-games",
-        "name": "影视、动漫与游戏",
+        "id": "science-tech",
+        "name": "科学与科技",
         "type": "trivia"
       },
       "isNew": false,
       "publishedDate": "2026-12-13"
     },
     "lyrics": {
-      "id": "lyrics-v4-187",
+      "id": "lyrics-v4-023",
       "type": "lyrics",
-      "categoryId": "other",
-      "answer": "千千阙歌",
+      "categoryId": "folk",
+      "answer": "成都",
       "aliases": [],
-      "body": "歌名是许多首歌；离别、舞台和粤语流行是主题。",
-      "artist": "陈慧娴",
+      "body": "歌名是一座城市；小酒馆、玉林路和雨中漫步是画面。",
+      "artist": "赵雷",
       "status": "reviewed",
       "version": 1,
-      "source": "歌曲公开资料；题面为原创线索，未引用原词；版权状态：原词未引用，授权待确认",
+      "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+      "createdAt": "2026-12-11T11:14:10.855Z",
+      "updatedAt": "2026-12-11T11:14:30.949Z",
+      "reviewedAt": "2026-12-11T11:14:30.949Z",
       "language": "zh-CN",
       "tags": [
-        "其他"
+        "民谣"
       ],
-      "createdAt": "2026-12-11T19:55:57.175Z",
-      "updatedAt": "2026-12-11T19:55:57.175Z",
-      "reviewedAt": "2026-12-11T19:55:57.175Z",
-      "pool": "new",
-      "usedDate": null,
       "typeLabel": "猜歌词",
       "category": {
-        "id": "other",
-        "name": "其他",
+        "id": "folk",
+        "name": "民谣",
         "type": "lyrics"
       },
       "isNew": false,
@@ -64,13 +60,13 @@
   "categories": [
     {
       "type": "trivia",
-      "id": "screen-anime-games",
-      "name": "影视、动漫与游戏"
+      "id": "science-tech",
+      "name": "科学与科技"
     },
     {
       "type": "lyrics",
-      "id": "other",
-      "name": "其他"
+      "id": "folk",
+      "name": "民谣"
     }
   ]
 }
