@@ -3207,17 +3207,19 @@
       "source": "https://wapbaike.baidu.com/item/%E4%BA%91%E5%86%88%E7%9F%B3%E7%AA%9F/1252；百度百科；核验 2026-12-12",
       "demo": false,
       "createdAt": "2026-12-11T19:55:57.175Z",
-      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-14T01:25:51.085Z",
       "reviewedAt": "2026-12-11T19:55:57.175Z",
-      "pool": "new",
-      "usedDate": null,
+      "pool": "old",
+      "usedDate": "2026-12-14",
       "typeLabel": "猜百科",
       "category": {
         "id": "geo-landmarks",
         "name": "地理与地标",
         "type": "trivia"
       },
-      "usedDates": [],
+      "usedDates": [
+        "2026-12-14"
+      ],
       "isNew": false
     },
     {
