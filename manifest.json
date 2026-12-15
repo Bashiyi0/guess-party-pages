@@ -1,18 +1,22 @@
 {
-  "schema": 2,
-  "generatedAt": "2026-12-15T11:13:39.311Z",
+  "schema": 3,
+  "generatedAt": "2026-12-15T11:13:39.265Z",
   "questionCount": 1400,
   "pool": {
-    "new": 1278,
-    "old": 122
+    "new": 1277,
+    "old": 122,
+    "scheduled": 180,
+    "archived": 1
   },
   "types": {
-    "trivia": 1200,
+    "trivia": 1199,
     "lyrics": 200
   },
   "historyDays": 66,
+  "scheduleDays": 90,
   "files": {
     "daily": "daily.json",
+    "schedule": "schedule.json",
     "historyIndex": "history-index.json",
     "history": "history/YYYY-MM.json",
     "customIndex": "custom-index.json",

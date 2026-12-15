@@ -3,49 +3,49 @@
     {
       "id": "life-food",
       "name": "生活与美食",
-      "count": 156,
+      "count": 10,
       "file": "custom/trivia/life-food.json"
     },
     {
       "id": "plants-animals",
       "name": "动植物",
-      "count": 120,
+      "count": 7,
       "file": "custom/trivia/plants-animals.json"
     },
     {
       "id": "geo-landmarks",
       "name": "地理与地标",
-      "count": 170,
+      "count": 8,
       "file": "custom/trivia/geo-landmarks.json"
     },
     {
       "id": "history-people",
       "name": "历史与人物",
-      "count": 161,
+      "count": 11,
       "file": "custom/trivia/history-people.json"
     },
     {
       "id": "science-tech",
       "name": "科学与科技",
-      "count": 178,
+      "count": 6,
       "file": "custom/trivia/science-tech.json"
     },
     {
       "id": "literature-folklore",
       "name": "文学与民俗",
-      "count": 153,
+      "count": 8,
       "file": "custom/trivia/literature-folklore.json"
     },
     {
       "id": "screen-anime-games",
       "name": "影视、动漫与游戏",
-      "count": 144,
+      "count": 9,
       "file": "custom/trivia/screen-anime-games.json"
     },
     {
       "id": "sports",
       "name": "体育与竞技",
-      "count": 118,
+      "count": 7,
       "file": "custom/trivia/sports.json"
     }
   ],
@@ -53,37 +53,37 @@
     {
       "id": "pop",
       "name": "流行",
-      "count": 50,
+      "count": 11,
       "file": "custom/lyrics/pop.json"
     },
     {
       "id": "rock",
       "name": "摇滚",
-      "count": 32,
+      "count": 13,
       "file": "custom/lyrics/rock.json"
     },
     {
       "id": "folk",
       "name": "民谣",
-      "count": 32,
+      "count": 10,
       "file": "custom/lyrics/folk.json"
     },
     {
       "id": "rap",
       "name": "说唱",
-      "count": 28,
+      "count": 10,
       "file": "custom/lyrics/rap.json"
     },
     {
       "id": "guofeng",
       "name": "国风",
-      "count": 26,
+      "count": 11,
       "file": "custom/lyrics/guofeng.json"
     },
     {
       "id": "other",
       "name": "其他",
-      "count": 32,
+      "count": 11,
       "file": "custom/lyrics/other.json"
     }
   ]

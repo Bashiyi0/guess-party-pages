@@ -47,34 +47,34 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-014",
+        "id": "trivia-v4-017",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "长颈鹿",
+        "answer": "鲸鲨",
         "aliases": [
-          "麒麟鹿"
+          "鲸鲨"
         ],
-        "body": "生活在非洲稀树草原，靠极长的脖子够到金合欢树冠，舌头呈蓝紫色，是现存最高的陆生动物。喝水时要大幅叉开前腿，脖子才能降到地面。喝水时要大幅叉开前腿，脖子才能降到地面；睡眠时间很短，站着也能打盹，幼崽出生时就从近两米高处落地。",
+        "body": "现存体型最大的鱼类，虽然名字里有鲸，却用鳃呼吸，以浮游生物和小鱼为食，身上布满斑点。性格温和，潜水员可在特定海域与它同游。滤食时张开大嘴，让浮游生物随海水进入鳃耙，体长可达十余米。别名豆腐鲨、大憨鲨、鲸鲛，它体表呈灰褐色或青褐色，具有许多黄色斑点和横纹。头平扁而宽，尾细小，每侧具2行纵行皮嵴。其通常体长为10米左右，最大可达20米，体重大于5000千克，是世界上最大的鱼类。它们的生长周期缓慢，在30岁左右达到性成熟，平均寿命为70~80岁。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%95%BF%E9%A2%88%E9%B9%BF/618417；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.175Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-10-20",
+        "source": "https://wapbaike.baidu.com/item/%E9%B2%B8%E9%B2%A8/8456；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "plants-animals",
           "name": "动植物",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-10-24",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-11-21"
-        ],
-        "isNew": false
+          "2026-10-24"
+        ]
       }
     },
     {
@@ -83,32 +83,34 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-v4-027",
+        "id": "trivia-v4-026",
         "type": "trivia",
         "categoryId": "geo-landmarks",
-        "answer": "金字塔",
+        "answer": "兵马俑",
         "aliases": [
-          "埃及金字塔"
+          "秦始皇兵马俑"
         ],
-        "body": "古埃及法老陵墓，用巨石垒成四面锥体，吉萨的胡夫那座最高，内部有甬道和墓室。巨型建筑内部温度相对稳定，石块之间贴合紧密。巨型建筑内部温度相对稳定，石块之间贴合紧密；塔身原本覆盖光滑石灰岩，后来多被取走，入口和通道设计精巧。",
+        "body": "陕西临潼的秦始皇陵陪葬坑，陶制士兵、战马和战车排成军阵，1974 年村民打井时发现。不同陶俑的发式、胡须和铠甲细节各不相同。出土时彩绘多已脱落，修复工作仍在继续，一号坑规模最大。1974年3月发现，三坑共出土陶俑、陶马约8000件。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%87%91%E5%AD%97%E5%A1%94/2608533；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.175Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-20",
+        "source": "https://wapbaike.baidu.com/item/%E5%85%B5%E9%A9%AC%E4%BF%91/60649；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
           "name": "地理与地标",
           "type": "trivia"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-11-19",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-19"
+        ]
       }
     },
     {
@@ -117,35 +119,34 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-v4-040",
+        "id": "trivia-v4-031",
         "type": "trivia",
         "categoryId": "history-people",
-        "answer": "孔子",
+        "answer": "李白",
         "aliases": [
-          "孔丘",
-          "仲尼"
+          "青莲居士"
         ],
-        "body": "春秋时期的思想家和教育家，创立儒家学派，主张仁、礼和中庸，弟子把言论编成《论语》。他周游列国十四年，晚年整理诗书，教育上主张有教无类。他周游列国十四年，晚年整理诗书，教育上主张有教无类；弟子三千，贤者七十二，思想影响东亚两千多年。后因政见不合辞官，带领弟子周游列国十三年。六十八岁，返回鲁国授徒，整理《诗》《书》、删修《春秋》，直至离世。倡导仁义孝悌、克己由己，奉行中庸，重视教化学习。",
+        "body": "唐代诗人，号自号居士，诗风豪放飘逸，写下《将进酒》《蜀道难》等名篇，被后人称为诗仙。他曾供奉翰林，后来漫游各地，晚年投靠族叔李阳冰。诗中有大量饮酒、月亮和山川意象，与杜甫并称李杜。其出生地有蜀郡绵州昌隆县、西域碎叶等说法，祖籍陇西成纪，也有山东人之说，一说为李暠九世孙。杜甫曾评价其“笔落惊风雨，诗成泣鬼神”，其不羁的人格特质与极高的文学造诣，成为中国古典文化中极具代表性的符号之一。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%AD%94%E5%AD%90/1584；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.175Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-10-31",
+        "source": "https://wapbaike.baidu.com/item/%E6%9D%8E%E7%99%BD/1043；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "history-people",
           "name": "历史与人物",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-11-13",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-11-11"
-        ],
-        "isNew": false
+          "2026-11-13"
+        ]
       }
     },
     {
@@ -154,34 +155,34 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-v4-053",
+        "id": "trivia-v4-040",
         "type": "trivia",
         "categoryId": "science-tech",
-        "answer": "电灯",
+        "answer": "疫苗",
         "aliases": [
-          "白炽灯"
+          "疫苗"
         ],
-        "body": "把电能转成光的照明装置，爱迪生改良了实用这种灯，早期灯丝用过碳化竹丝，后来换成钨丝。这种灯发光效率低，后来逐渐被荧光灯和 LED 取代。这种灯发光效率低，后来逐渐被荧光灯和 LED 取代；早期灯丝寿命很短，抽真空和材料改进很关键，钨丝成为长期标准。20世纪经历多次技术革新：20世纪初钨丝取代碳丝成为主流灯丝材料，1959年开发体积更小的卤钨灯，1993年日本工程师中村修二研制出高亮度蓝光LED，开启半导体照明时代，2014年相关研究者因此获得诺贝尔物理学奖。",
+        "body": "用减毒或灭活的病原体刺激免疫系统，让身体提前产生抗体，牛痘接种是早期成功例子，天花的消灭靠它。按工艺可分减毒、灭活和亚单位等类型，接种后可能有短暂反应。群体接种能形成免疫屏障，冷链运输影响效果，天花已在全球消灭。据估计，免疫接种每年能避免200万至300万例因白喉、破伤风、百日咳和麻疹导致的死亡。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%81%AF%E6%B3%A1/978851?fromtitle=%E7%94%B5%E7%81%AF&fromid=161830；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.374Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-10-27",
+        "source": "https://wapbaike.baidu.com/item/%E7%96%AB%E8%8B%97/784976；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "science-tech",
           "name": "科学与科技",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-11-11",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-11-22"
-        ],
-        "isNew": false
+          "2026-11-11"
+        ]
       }
     },
     {
@@ -190,34 +191,35 @@
       "categoryName": "文学与民俗",
       "label": "文学与民俗",
       "question": {
-        "id": "trivia-v4-066",
+        "id": "trivia-spring-festival",
         "type": "trivia",
         "categoryId": "literature-folklore",
-        "answer": "红楼梦",
+        "answer": "春节",
         "aliases": [
-          "石头记"
+          "农历新年",
+          "过年"
         ],
-        "body": "清代长篇小说，以贾宝玉、林黛玉和薛宝钗的感情纠葛为主线，写贾府由盛转衰，作者曹雪芹。书中诗词、饮食和服饰细节丰富，形成专门的红学。书中诗词、饮食和服饰细节丰富，形成专门的红学；后四十回作者和续书问题仍有争议，人物关系复杂，大观园是主要舞台。其通行本共120回，前80回为清代作家曹雪芹所著，后40回为无名氏续，整理者为程伟元、高鹗。角色介绍：贾宝玉，背离科举仕途，富有鲜明时代特征的贵族青年叛逆者。林黛玉，寄居贾府，集美质与不幸于一身的绝代佳人。作品特点：小说以家族日常叙事承载时代风貌，人物刻画立体鲜活，突破传统小说叙事范式，兼具思想深度与艺术表现力，被学界视为中国古典小说现实主义创作的代表性作品。",
+        "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%BA%A2%E6%A5%BC%E6%A2%A6/15311；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.175Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-10-21",
+        "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
+        "createdAt": "2026-12-07T13:16:29.994Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "literature-folklore",
           "name": "文学与民俗",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-11-27",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-10-25"
-        ],
-        "isNew": false
+          "2026-11-27"
+        ]
       }
     },
     {
@@ -226,32 +228,35 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-079",
+        "id": "trivia-v4-060",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "泰坦尼克号",
+        "answer": "哆啦A梦",
         "aliases": [
-          "铁达尼号"
+          "机器猫",
+          "叮当猫"
         ],
-        "body": "1997 年电影，豪华邮轮处女航撞上冰山沉没，杰克和露丝在船上相爱，结尾留下海洋之心。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱；真实沉船 1985 年被发现，残骸正在被微生物侵蚀，杰克和露丝是虚构人物。",
+        "body": "日本动漫角色，来自未来的蓝色猫型机器人，四次元口袋里有竹蜻蜓、任意门和翻译魔芋。作者藤子·F·不二雄，动画主题曲传唱度很高。大雄、静香、胖虎和小夫是固定伙伴，道具多来自未来，剧场版每年上映。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7/6162581；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.175Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-12-04",
+        "source": "https://wapbaike.baidu.com/item/%E5%93%86%E5%95%A6A%E6%A2%A6/185384；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.852Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "screen-anime-games",
           "name": "影视、动漫与游戏",
           "type": "trivia"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-10-17",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-10-17"
+        ]
       }
     },
     {
@@ -260,30 +265,34 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v4-091",
+        "id": "trivia-v4-067",
         "type": "trivia",
         "categoryId": "sports",
-        "answer": "篮球",
-        "aliases": [],
-        "body": "每队五人，把球投进对方篮筐得分，三分线外命中得三分，运球、传球和防守都有规则。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大；国际比赛采用 FIBA 规则，三分线距离不同，篮板和助攻也统计。1891年12月21日，由美国马萨诸塞州斯普林菲尔德基督教青年会训练学校体育教师詹姆斯·奈史密斯发明。2002年，国际篮联将比赛时间改为4节，每节10min，中间休息2min，半场休息15min的形式。2008年，国际篮联首次在奥运会上启用3人裁判制度。2010年，24s规则被进一步改进，重新定义了14s规则：限制区重新设计为5.8mx4.9m的矩形区。",
+        "answer": "围棋",
+        "aliases": [
+          "围棋"
+        ],
+        "body": "在十九乘十九的棋盘上黑白交替落子，围地多者获胜，起源于中国，AlphaGo 曾击败顶尖棋手。中日韩都有职业联赛，棋手按段位分级。布局、定式、官子构成完整理论，AI 改变了训练方式，让子棋用于教学。它是中华民族发明的迄今最久远、最复杂的智力博弈活动之一。南北朝时经朝鲜半岛传入日本，流传到欧美各国。因黑方有先手优势，故规定局终时黑方要贴目给白方。中日韩等不同国家制定的竞赛规则略有不同。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%AF%AE%E7%90%83/123564；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.175Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-06",
+        "source": "https://wapbaike.baidu.com/item/%E5%9B%B4%E6%A3%8B/111288；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.852Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "sports",
           "name": "体育与竞技",
           "type": "trivia"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-12-10",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-12-10"
+        ]
       }
     }
   ]

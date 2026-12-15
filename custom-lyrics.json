@@ -11,12 +11,12 @@
       "categoryName": "流行",
       "label": "类型：流行",
       "question": {
-        "id": "lyrics-v4-001",
+        "id": "lyrics-v4-005",
         "type": "lyrics",
         "categoryId": "pop",
-        "answer": "晴天",
+        "answer": "简单爱",
         "aliases": [],
-        "body": "故事的小黄花\n从出生那年就飘着\n童年的荡秋千\n随记忆一直晃到现在\nRe So So Si Do Si La\nSo La Si Si Si Si La Si La So\n吹着前奏望着天空\n我想起花瓣试着掉落\n为你翘课的那一天\n花落的那一天\n教室的那一间\n我怎么看不见\n消失的下雨天\n我好想再淋一遍\n没想到失去的勇气我还留着\n好想再问一遍\n你会等待还是离开\n刮风这天我试过握着你手\n但偏偏雨渐渐大到我看你不见\n还要多久我才能在你身边\n等到放晴的那天也许我会比较好一点\n从前从前有个人爱你很久\n但偏偏风渐渐把距离吹得好远\n好不容易又能再多爱一天\n但故事的最后你好像还是说了拜拜\n为你翘课的那一天\n花落的那一天\n教室的那一间\n我怎么看不见\n消失的下雨天\n我好想再淋一遍\n没想到失去的勇气我还留着\n好想再问一遍\n你会等待还是离开\n刮风这天我试过握着你手\n但偏偏雨渐渐大到我看你不见\n还要多久我才能在你身边\n等到放晴的那天也许我会比较好一点\n从前从前有个人爱你很久\n偏偏风渐渐把距离吹得好远\n好不容易又能再多爱一天\n但故事的最后你好像还是说了拜拜\n刮风这天我试过握着你手\n但偏偏雨渐渐大到我看你不见\n还要多久我才能够在你身边\n等到放晴那天也许我会比较好一点\n从前从前有个人爱你很久\n但偏偏雨渐渐把距离吹得好远\n好不容易又能再多爱一天\n但故事的最后你好像还是说了拜",
+        "body": "说不上为什么 我变得很主动\n若爱上一个人 什么都会值得去做\n我想大声宣布 对你依依不舍\n连隔壁邻居都猜到我现在的感受\n河边的风 在吹着头发 飘动\n牵着你的手 一阵莫名感动\n我想带你 回我的外婆家\n一起看着日落 一直到我们都睡着\n我想就这样牵着你的手不放开\n爱能不能够永远单纯没有悲哀\n我 想带你骑单车\n我 想和你看棒球\n想这样没担忧\n唱着歌 一直走\n我想就这样牵着你的手不放开\n爱可不可以简简单单没有伤害\n你 靠着我的肩膀\n你 在我胸口睡着\n像这样的生活\n我爱你 你爱我\n想 简简单单 爱\n想 简简单单 爱\n我想大声宣布 对你依依不舍\n连隔壁邻居都猜到我现在的感受\n河边的风 在吹着头发 飘动\n牵着你的手 一阵莫名感动\n我想带你 回我的外婆家\n一起看着日落 一直到我们都睡着\n我想就这样牵着你的手不放开\n爱能不能够永远单纯没有悲哀\n我 想带你骑单车\n我 想和你看棒球\n想这样没担忧\n唱着歌 一直走\n我想就这样牵着你的手不放开\n爱可不可以简简单单没有伤害\n你 靠着我的肩膀\n你 在我胸口睡着\n像这样的生活\n我爱你 你爱我\n想 简简单单 爱\n想 简简单单 爱\n我想就这样牵着你的手不放开\n爱能不能够永远单纯没有悲哀\n我 想带你骑单车\n我 想和你看棒球\n想这样没担忧\n唱着歌 一直走\n我想就这样牵着你的手不放开\n爱可不可以简简单单没有伤害\n你 靠着我的肩膀\n你 在我胸口睡着\n像这样的生活\n我爱你 你爱我",
         "artist": "周杰伦",
         "status": "reviewed",
         "version": 2,
@@ -30,7 +30,7 @@
         "updatedAt": "2026-12-13T07:39:37Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-11-14",
+        "usedDate": "2026-11-22",
         "typeLabel": "猜歌词",
         "category": {
           "id": "pop",
@@ -38,7 +38,7 @@
           "type": "lyrics"
         },
         "usedDates": [
-          "2026-11-14"
+          "2026-11-22"
         ],
         "isNew": false
       }
@@ -49,36 +49,36 @@
       "categoryName": "摇滚",
       "label": "类型：摇滚",
       "question": {
-        "id": "lyrics-v4-021",
+        "id": "lyrics-v4-014",
         "type": "lyrics",
         "categoryId": "rock",
-        "answer": "海阔天空",
+        "answer": "倔强",
         "aliases": [],
-        "body": "今天我\n寒夜里看雪飘过\n怀着冷却了的心窝飘远方\n风雨里追赶\n雾里分不清影踪\n天空海阔你与我\n可会变\n谁没在变\n多少次\n迎着冷眼与嘲笑\n从没有放弃过心中的理想\n一刹那恍惚\n若有所失的感觉\n不知不觉已变淡\n心里爱\n谁明白我\n原谅我这一生不羁放纵爱自由\n也会怕有一天会跌倒oh no\n背弃了理想谁人都可以\n哪会怕有一天只你共我\n今天我\n寒夜里看雪飘过\n怀着冷却了的心窝飘远方\n风雨里追赶\n雾里分不清影踪\n天空海阔你与我\n可会变\n谁没在变\n原谅我这一生不羁放纵爱自由\n也会怕有一天会跌倒oh no\n背弃了理想谁人都可以\n哪会怕有一天只你共我oh yeah\n仍然自由自我\n永远高唱我歌\n走遍千里\n原谅我这一生不羁放纵爱自由\n也会怕有一天会跌倒oh no\n背弃了理想谁人都可以\n哪会怕有一天只你共我\n背弃了理想谁人都可以\n哪会怕有一天只你共我oh yeah\n原谅我这一生不羁放纵爱自由\nOh yeah\n也会怕有一天会跌倒\n背弃了理想谁人都可以\n哪会怕有一天只你共我",
-        "artist": "Beyond",
+        "body": "阳光下的泡沫 是彩色的\n就像被骗的我 是幸福的\n追究什么对错 你的谎言\n基于你还爱我\n美丽的泡沫 虽然一刹花火\n你所有承诺 虽然都太脆弱\n但爱像泡沫 如果能够看破\n有什么难过\n早该知道泡沫 一触就破\n就像已伤的心 不胜折磨\n也不是谁的错 谎言再多\n基于你还爱我\n美丽的泡沫 虽然一刹花火\n你所有承诺 虽然都太脆弱\n爱本是泡沫 如果能够看破\n有什么难过\n再美的花朵 盛开过就凋落\n再亮眼的星 一闪过就坠落\n爱本是泡沫 如果能够看破\n有什么难过\n为什么难过 有什么难过\n为什么难过\n全都是泡沫 只一刹的花火\n你所有承诺 全部都太脆弱\n而你的轮廓 怪我没有看破\n才如此难过\n相爱的把握 要如何再搜索\n相拥着寂寞 难道就不寂寞\n爱本是泡沫 怪我没有看破\n才如此难过\n在雨下的泡沫 一触就破\n当初炽热的心 早已沉没\n说什么你爱我 如果骗我\n我宁愿你沉默",
+        "artist": "五月天",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "language": "zh-CN",
         "tags": [
           "摇滚"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-17",
         "typeLabel": "猜歌词",
         "category": {
           "id": "rock",
           "name": "摇滚",
           "type": "lyrics"
         },
+        "isNew": false,
+        "publishedDate": "2026-11-07",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-12-03"
-        ],
-        "isNew": false
+          "2026-11-07"
+        ]
       }
     },
     {
@@ -87,36 +87,36 @@
       "categoryName": "民谣",
       "label": "类型：民谣",
       "question": {
-        "id": "lyrics-v4-038",
+        "id": "lyrics-v4-028",
         "type": "lyrics",
         "categoryId": "folk",
-        "answer": "成都",
+        "answer": "云烟成雨",
         "aliases": [],
-        "body": "箱琴：赵雷/喜子\n笛子：祝子\n童声：朵朵/天天\n让我掉下眼泪的\n不止昨夜的酒\n让我依依不舍的\n不止你的温柔\n余路还要走多久\n你攥着我的手\n让我感到为难的\n是挣扎的自由\n分别总是在九月\n回忆是思念的愁\n深秋嫩绿的垂柳\n亲吻着我额头\n在那座阴雨的小城里\n我从未忘记你\n成都 带不走的 只有你\n和我在成都的街头走一走\n直到所有的灯都熄灭了也不停留\n你会挽着我的衣袖\n我会把手揣进裤兜\n走到玉林路的尽头\n坐在小酒馆的门口\n分别总是在九月\n回忆是思念的愁\n深秋嫩绿的垂柳\n亲吻着我额头\n在那座阴雨的小城里\n我从未忘记你\n成都 带不走的 只有你\n和我在成都的街头走一走\n直到所有的灯都熄灭了也不停留\n你会挽着我的衣袖\n我会把手揣进裤兜\n走到玉林路的尽头\n坐在小酒馆的门口\n和我在成都的街头走一走\n直到所有的灯都熄灭了也不停留\n和我在成都的街头走一走\n直到所有的灯都熄灭了也不停留\n你会挽着我的衣袖\n我会把手揣进裤兜\n走到玉林路的尽头\n走过小酒馆的门口\n和我在成都的街头走一走\n直到所有的灯都熄灭了也不停留",
-        "artist": "赵雷",
+        "body": "曾经多少次跌倒在路上\n曾经多少次折断过翅膀\n如今我已不再感到彷徨\n我想超越这平凡的生活\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n曾经多少次失去了方向\n曾经多少次破灭了梦想\n如今我已不再感到迷茫\n我要我的生命得到解放\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n我想要怒放的生命\n就像矗立在彩虹之巅\n就像穿行在璀璨的星河\n拥有超越平凡的力量\n曾经多少次失去了方向\n曾经多少次破灭了梦想\n如今我已不再感到迷茫\n我要我的生命得到解放\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n我想要怒放的生命\n就像矗立在彩虹之巅\n就像穿行在璀璨的星河\n拥有超越平凡的力量\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n我想要怒放的生命\n就像矗立在彩虹之巅\n就像穿行在璀璨的星河\n拥有超越平凡的力量",
+        "artist": "房东的猫",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "language": "zh-CN",
         "tags": [
           "民谣"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
         "typeLabel": "猜歌词",
         "category": {
           "id": "folk",
           "name": "民谣",
           "type": "lyrics"
         },
+        "isNew": false,
+        "publishedDate": "2026-11-11",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-11-10"
-        ],
-        "isNew": false
+          "2026-11-11"
+        ]
       }
     },
     {
@@ -125,36 +125,36 @@
       "categoryName": "说唱",
       "label": "类型：说唱",
       "question": {
-        "id": "lyrics-v4-055",
+        "id": "lyrics-v4-035",
         "type": "lyrics",
         "categoryId": "rap",
-        "answer": "华夏",
+        "answer": "上学威龙",
         "aliases": [],
-        "body": "古筝：丁雪儿\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n风云 它从未停止更替\n沧海 盖不住勃勃生机\n过往 教会我们要珍惜\n向前 谱写出新的诗句\n应该要怎么赞美\n劳动人民的汗水\n创造出更多奇迹\n青花瓷般的宝贵\n欢迎来我的国家\n带你看山水如画\n怀抱着三山五岳\n武当少林有古刹\n从边疆到海岸 这九百六十万\n每一处都是传奇\n黄皮肤龙的胆 乘着风扬起帆\n天佑我神州大地\n历史它不会被掩埋\n辉煌更不用谁编排\n描绘出东方的神韵\n来迎接这全新的时代\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n英雄儿女声音如此高亢\n勤劳勇敢从贫穷到富强\n九州大地拱手四面八方\n风景独好东方一轮骄阳\n我站在世界的中央\n挺起我骄傲的胸膛\n年少独自行远方\n四海由我闯 得志不忘家乡\n领略四书和五经\n我用汉语唱你听\n不管我走到哪里\n永远都怀抱赤子心\n欲纵快马过天山\n又揽长弓南海畔\n日照金銮峨眉顶\n月映丝路过楼兰\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏",
-        "artist": "GAI",
+        "body": "把青春献给身后那座辉煌的都市\n为了这个美梦我们付出着代价\n把爱情留给我身边最真心的姑娘\n你陪我歌唱你陪我流浪\n陪我两败俱伤\n一直到现在\n才突然明白我梦寐以求\n是真爱和自由\n想带上你私奔\n奔向最遥远城镇\n想带上你私奔\n去做最幸福的人\n在熟悉的异乡\n我将自己一年年流放\n穿过鲜花走过荆棘只为自由之地\n在欲望的城市\n你就是我最后的信仰\n洁白如一道喜乐的光芒\n将我心照亮\n不要再悲伤\n我看到了希望\n你是否还有勇气 随着我离去\n想带上你私奔\n奔向最遥远城镇\n想带上你私奔\n去做最幸福的人\n不要再悲伤 我看到了希望\n你是否还有勇气 随着我离去\n想带上你私奔\n奔向最遥远城镇\n想带上你私奔\n去做最幸福的人\n带上你私奔\n带上你私奔",
+        "artist": "法老",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
         "language": "zh-CN",
         "tags": [
           "说唱"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-03",
         "typeLabel": "猜歌词",
         "category": {
           "id": "rap",
           "name": "说唱",
           "type": "lyrics"
         },
+        "isNew": false,
+        "publishedDate": "2026-11-09",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-12-09"
-        ],
-        "isNew": false
+          "2026-11-09"
+        ]
       }
     },
     {
@@ -163,34 +163,36 @@
       "categoryName": "国风",
       "label": "类型：国风",
       "question": {
-        "id": "lyrics-v4-071",
+        "id": "lyrics-v4-044",
         "type": "lyrics",
         "categoryId": "guofeng",
-        "answer": "青花瓷",
+        "answer": "东风破",
         "aliases": [],
-        "body": "素胚勾勒出青花笔锋浓转淡\n瓶身描绘的牡丹一如你初妆\n冉冉檀香透过窗心事我了然\n宣纸上走笔至此搁一半\n釉色渲染仕女图韵味被私藏\n而你嫣然的一笑如含苞待放\n你的美一缕飘散\n去到我去不了的地方\n天青色等烟雨 而我在等你\n炊烟袅袅升起 隔江千万里\n在瓶底书汉隶仿前朝的飘逸\n就当我为遇见你伏笔\n天青色等烟雨 而我在等你\n月色被打捞起 晕开了结局\n如传世的青花瓷自顾自美丽\n你眼带笑意\n色白花青的锦鲤跃然于碗底\n临摹宋体落款时却惦记着你\n你隐藏在窑烧里千年的秘密\n极细腻犹如绣花针落地\n帘外芭蕉惹骤雨门环惹铜绿\n而我路过那江南小镇惹了你\n在泼墨山水画里\n你从墨色深处被隐去\n天青色等烟雨 而我在等你\n炊烟袅袅升起 隔江千万里\n在瓶底书汉隶仿前朝的飘逸\n就当我为遇见你伏笔\n天青色等烟雨 而我在等你\n月色被打捞起 晕开了结局\n如传世的青花瓷自顾自美丽\n你眼带笑意\n天青色等烟雨 而我在等你\n炊烟袅袅升起 隔江千万里\n在瓶底书汉隶仿前朝的飘逸\n就当我为遇见你伏笔\n天青色等烟雨 而我在等你\n月色被打捞起 晕开了结局\n如传世的青花瓷自顾自美丽\n你眼带笑意",
+        "body": "在我的怀里\n在你的眼里\n那里春风沉醉\n那里绿草如茵\n月光把爱恋\n洒满了湖面\n两个人的篝火\n照亮整个夜晚\n多少年以后\n如云般游走\n那变换的脚步\n让我们难牵手\n这一生一世\n有多少你我\n被吞没在月光如水的夜里\n多想某一天\n往日又重现\n我们流连忘返\n在贝加尔湖畔\n多少年以后\n往事随云走\n那纷飞的冰雪容不下那温柔\n这一生一世\n这时间太少\n不够证明融化冰雪的深情\n就在某一天\n你忽然出现\n你清澈又神秘\n在贝加尔湖畔\n你清澈又神秘\n像贝加尔湖畔",
         "artist": "周杰伦",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
         "language": "zh-CN",
         "tags": [
           "国风"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-05",
         "typeLabel": "猜歌词",
         "category": {
           "id": "guofeng",
           "name": "国风",
           "type": "lyrics"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-10-25",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-10-25"
+        ]
       }
     },
     {
@@ -199,34 +201,36 @@
       "categoryName": "其他",
       "label": "类型：其他",
       "question": {
-        "id": "lyrics-v4-087",
+        "id": "lyrics-v4-057",
         "type": "lyrics",
         "categoryId": "other",
-        "answer": "月亮代表我的心",
+        "answer": "爱如潮水",
         "aliases": [],
-        "body": "你问我爱你有多深\n我爱你有几分\n我的情也真\n我的爱也真\n月亮代表我的心\n你问我爱你有多深\n我爱你有几分\n我的情不移\n我的爱不变\n月亮代表我的心\n轻轻的一个吻\n已经打动我的心\n深深的一段情\n叫我思念到如今\n你问我爱你有多深\n我爱你有几分\n你去想一想\n你去看一看\n月亮代表我的心\n轻轻的一个吻\n已经打动我的心\n深深的一段情\n叫我思念到如今\n你问我爱你有多深\n我爱你有几分\n你去想一想\n你去看一看\n月亮代表我的心\n你去想一想\n你去看一看\n月亮代表我的心",
-        "artist": "邓丽君",
+        "body": "上学 上学\n我是上 学 威 龙 上学 威 龙\n除了上学 都 没 空 什么都没空\n我是上 学 威 龙 上学 威 龙",
+        "artist": "张信哲",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
         "language": "zh-CN",
         "tags": [
           "其他"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-30",
         "typeLabel": "猜歌词",
         "category": {
           "id": "other",
           "name": "其他",
           "type": "lyrics"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-11-06",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-06"
+        ]
       }
     },
     {
@@ -235,72 +239,36 @@
       "categoryName": "歌手：Beyond",
       "label": "歌手：Beyond",
       "question": {
-        "id": "lyrics-v4-021",
+        "id": "lyrics-v4-012",
         "type": "lyrics",
         "categoryId": "rock",
         "answer": "海阔天空",
         "aliases": [],
-        "body": "今天我\n寒夜里看雪飘过\n怀着冷却了的心窝飘远方\n风雨里追赶\n雾里分不清影踪\n天空海阔你与我\n可会变\n谁没在变\n多少次\n迎着冷眼与嘲笑\n从没有放弃过心中的理想\n一刹那恍惚\n若有所失的感觉\n不知不觉已变淡\n心里爱\n谁明白我\n原谅我这一生不羁放纵爱自由\n也会怕有一天会跌倒oh no\n背弃了理想谁人都可以\n哪会怕有一天只你共我\n今天我\n寒夜里看雪飘过\n怀着冷却了的心窝飘远方\n风雨里追赶\n雾里分不清影踪\n天空海阔你与我\n可会变\n谁没在变\n原谅我这一生不羁放纵爱自由\n也会怕有一天会跌倒oh no\n背弃了理想谁人都可以\n哪会怕有一天只你共我oh yeah\n仍然自由自我\n永远高唱我歌\n走遍千里\n原谅我这一生不羁放纵爱自由\n也会怕有一天会跌倒oh no\n背弃了理想谁人都可以\n哪会怕有一天只你共我\n背弃了理想谁人都可以\n哪会怕有一天只你共我oh yeah\n原谅我这一生不羁放纵爱自由\nOh yeah\n也会怕有一天会跌倒\n背弃了理想谁人都可以\n哪会怕有一天只你共我",
+        "body": "如果那两个字没有颤抖\n我不会发现 我难受\n怎么说出口\n也不过是分手\n如果对于明天没有要求\n牵牵手就像旅游\n成千上万个门口\n总有一个人要先走\n怀抱既然不能逗留\n何不在离开的时候\n一边享受 一边泪流\n十年之前\n我不认识你\n你不属于我\n我们还是一样\n陪在一个陌生人左右\n走过渐渐熟悉的街头\n十年之后\n我们是朋友\n还可以问候\n只是那种温柔\n再也找不到拥抱的理由\n情人最后难免沦为朋友\n怀抱既然不能逗留\n何不在离开的时候\n一边享受 一边泪流\n十年之前\n我不认识你\n你不属于我\n我们还是一样\n陪在一个陌生人左右\n走过渐渐熟悉的街头\n十年之后 我们是朋友\n还可以问候 只是那种温柔\n再也找不到拥抱的理由\n情人最后难免沦为朋友\n直到和你做了多年朋友\n才明白我的眼泪\n不是为你而流\n也为别人而流",
         "artist": "Beyond",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "yue",
         "tags": [
           "摇滚"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-17",
         "typeLabel": "猜歌词",
         "category": {
           "id": "rock",
           "name": "摇滚",
           "type": "lyrics"
         },
-        "usedDates": [
-          "2026-12-03"
-        ],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "C-BLOCK",
-      "categoryName": "歌手：C-BLOCK",
-      "label": "歌手：C-BLOCK",
-      "question": {
-        "id": "lyrics-v4-069",
-        "type": "lyrics",
-        "categoryId": "rap",
-        "answer": "以下范上",
-        "aliases": [],
-        "body": "施逸凡Kungfu-Pen：\n耶耶耶\n以下范上\n以flow代枪\n做个地下党追梦\n有多少同党\n就有多少拳头在挥动\n为了自由和尊重\n越来越多人\n越来越多心脏被击中\n做个地下党追梦\n有多少同党\n就有多少拳头在挥动\n为了freedom\n我的自由和尊重\n施逸凡Kungfu-Pen：\n每当无知的人们\n又想劝着你放弃\n我就不自觉产生\n反击他的抵抗力\n他发自内心的嫉妒\n把我变成弹簧\n反还彗星般力度\n把你们送回南洋\n和兄弟住地底下\n一起燥一起骂\n音乐全天轰炸\n你像是住利比亚\n但是说心里话\n只想再多晕几下\n描写出 眼里\n现实中的波西米亚\n就算赤着那脚丫\n在碎玻璃踏\n也不愿意原地踏步\n还要坐地起价\n别管地上地下\n不是故意比划\n只是随便一个MC\nTM不比你差\n可以拿我们临摹\n偷歌词做范本\n可无数眼的现场\n你永远无法站稳\n燃烧弹投出\n就注定了战争\n预示新的时代\n新的英雄诞生\n一个新的英雄诞生\n更多新的英雄诞生\nThe southside is rising man\n盛宇DamnShine：\n做个地下党hero\n面对强权tm绝对不低头\n想把地下党批斗\n我举起拳头\nFight for my people\n作为地下党hero\n面对强权tm绝对不低头\n想把地下党批斗\n我代表我的\nGang fight for my people\n盛宇DamnShine：\n依旧hustle n flow\n哪怕在受伤之后\n依旧drop some dopeshit\n再喝酒吃肉\n多少MC都想说realshit\n但从没real过\n我继续站在他的对立面\n说我的real talk\n根扎得深\n要扛起崛起的重任\n让麻木的灵魂\n跟随音乐的共振\n对强权的痛恨\n在地下建城堡\n汗水流过我的脸上\n那磨不平的棱角\n不想掩饰锋芒\n而变得神色匆忙\n逼我自己变得刚强\n来面对伤亡\n被千夫所指骂的我\n名利牵挂的我\n只想回到那个夜晚\n满天繁星下的我\n当你也被说中\n心隐隐作痛\n在这贫瘠土地播种\n起警醒作用\n就是不信\n王侯将相宁有种乎\n为无价的自由发声\n必有勇夫\n必有勇夫\n为了活得坦荡\n而敢想敢唱\n就从这个晚上开始反抗\n刘聪Key.L：\nEi 做个地下党的喽喽\n源自街头的抵抗\nF**k'em POPO\nEi 要当个地下党的头头\n得耐心等待\n胜利的果实熟透\nEi 做个地下党的喽喽\n源自街头的抵抗\nF**k'em POPO\nEi 要当个地下党的头头\n耐心等待\n胜利的果实熟透\n刘聪Key.L：\n握着权力的手掌\n到底谁能得天下\n谁先挂 别奸诈\n我一身了无牵挂\n一路上遇很多高手\n不断交手\n生活在刀口\n但希望在前方招手\n倘若意志随时间飘走\n断了你的信\n耳边魔鬼的诱惑就会\n要了你的命\n是虚惊一场\n你不用拼了命想\n要摆明立场\n不靠下三滥的伎俩\n向下扎根智慧\n做掘地的工人\n我和我的Team\n有着绝对的忠诚\n继续追着风筝\n敲响新时代的钟声\n旭日东升\n让世界的hiphop\n历史开始记载中文\n打开定胜负的门\n解救被困住的人\n男孩长大成人\n如今众志成城\n当更多更多的火把点燃\n在这街头巷尾\n像龙灯\n封印的灵魂浴火重生\nC-BLOCK：\nGet ur handz up for\n以下范上\n带着兄弟从底下站上\n现实是你脑袋里面的幻象\n一直up down up down\nGet ur handz up for 以下范上\n带着兄弟从底下站上\n现实是你脑袋里面的幻象\n一直up down up down\nGet ur handz up for\n以下范上",
-        "artist": "C-BLOCK",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+        "isNew": false,
+        "publishedDate": "2026-11-17",
+        "pool": "old",
         "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "说唱"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rap",
-          "name": "说唱",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
+        "usedDates": [
+          "2026-11-17"
+        ]
       }
     },
     {
@@ -309,144 +277,36 @@
       "categoryName": "歌手：GAI",
       "label": "歌手：GAI",
       "question": {
-        "id": "lyrics-v4-055",
+        "id": "lyrics-v4-042",
         "type": "lyrics",
         "categoryId": "rap",
-        "answer": "华夏",
+        "answer": "空城计",
         "aliases": [],
-        "body": "古筝：丁雪儿\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n风云 它从未停止更替\n沧海 盖不住勃勃生机\n过往 教会我们要珍惜\n向前 谱写出新的诗句\n应该要怎么赞美\n劳动人民的汗水\n创造出更多奇迹\n青花瓷般的宝贵\n欢迎来我的国家\n带你看山水如画\n怀抱着三山五岳\n武当少林有古刹\n从边疆到海岸 这九百六十万\n每一处都是传奇\n黄皮肤龙的胆 乘着风扬起帆\n天佑我神州大地\n历史它不会被掩埋\n辉煌更不用谁编排\n描绘出东方的神韵\n来迎接这全新的时代\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n英雄儿女声音如此高亢\n勤劳勇敢从贫穷到富强\n九州大地拱手四面八方\n风景独好东方一轮骄阳\n我站在世界的中央\n挺起我骄傲的胸膛\n年少独自行远方\n四海由我闯 得志不忘家乡\n领略四书和五经\n我用汉语唱你听\n不管我走到哪里\n永远都怀抱赤子心\n欲纵快马过天山\n又揽长弓南海畔\n日照金銮峨眉顶\n月映丝路过楼兰\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏",
+        "body": "不敢回看\n左顾右盼不自然的暗自喜欢\n偷偷搭讪总没完地坐立难安\n试探说晚安\n多空泛又心酸\n低头呢喃\n对你的偏爱太过于明目张胆\n在原地打转的小丑伤心不断\n空空留遗憾\n多难堪又为难\n释然 慵懒 尽欢\n时间风干后你与我再无关\n没答案 怎么办\n看不惯自我欺瞒\n纵容着 喜欢的 讨厌的\n宠溺的 厌倦的\n一个个慢慢黯淡\n纵容着 任性的 随意的\n放肆的 轻易的\n将所有欢脱倾翻\n不应该 太心软 不大胆\n太死板 不果断\n玩弄着肆无忌惮\n不应该 舍弃了 死心了\n放手了 断念了\n无可奈何不耐烦\n不算\n灯火阑珊\n我的心借了你的光是明是暗\n笑自己情绪太泛滥形只影单\n自嘲成习惯\n多敏感又难缠\n低头呢喃\n对你的偏爱太过于明目张胆\n在原地打转的小丑伤心不断\n空空留遗憾\n多难堪又为难\n释然 慵懒 尽欢\n时间风干后你与我再无关\n没答案 怎么办\n看不惯自我欺瞒\n纵容着 喜欢的 讨厌的\n宠溺的 厌倦的\n一个个慢慢黯淡\n纵容着 任性的 随意的\n放肆的 轻易的\n将所有欢脱倾翻\n不应该 太心软 不大胆\n太死板 不果断\n玩弄着肆无忌惮\n不应该 舍弃了 死心了\n放手了 断念了\n无可奈何不耐烦\n任由着 你躲闪 我追赶\n你走散 我呼喊\n是谁在泛泛而谈\n任由着 你来了 你笑了\n你走了 不看我\n与理所当然分摊\n不明白 残存的 没用的\n多余的 不必的\n破烂也在手紧攥\n不明白 谁赧然 谁无端\n谁古板 谁极端\n无辜不知所以然\n不管\n纵容着 喜欢的 讨厌的\n宠溺的 厌倦的\n一个个慢慢黯淡\n纵容着 任性的 随意的\n放肆的 轻易的\n将所有欢脱倾翻\n不应该 太心软 不大胆\n太死板 不果断\n玩弄着肆无忌惮\n不应该 舍弃了 死心了\n放手了 断念了\n无可奈何不耐烦",
         "artist": "GAI",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
         "language": "zh-CN",
         "tags": [
           "说唱"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-10-31",
         "pool": "old",
-        "usedDate": "2026-11-03",
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rap",
-          "name": "说唱",
-          "type": "lyrics"
-        },
+        "demo": false,
         "usedDates": [
-          "2026-12-09"
-        ],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "GALA",
-      "categoryName": "歌手：GALA",
-      "label": "歌手：GALA",
-      "question": {
-        "id": "lyrics-v4-139",
-        "type": "lyrics",
-        "categoryId": "rock",
-        "answer": "追梦赤子心",
-        "aliases": [],
-        "body": "充满鲜花的世界到底在哪里\n如果它真的存在那么我一定会去\n我想在那里最高的山峰矗立\n不在乎它是不是悬崖峭壁\n用力活着用力爱哪怕肝脑涂地\n不求任何人满意只要对得起自己\n关于理想我从来没选择放弃\n即使在灰头土脸的日子里\n也许我没有天分\n但我有梦的天真\n我将会去证明用我的一生\n也许我手比较笨\n但我愿不停探寻\n付出所有的青春不留遗憾\n向前跑 迎着冷眼和嘲笑\n生命的广阔不历经磨难怎能感到\n命运它无法让我们跪地求饶\n就算鲜血洒满了怀抱\n继续跑 带着赤子的骄傲\n生命的闪耀不坚持到底怎能看到\n与其苟延残喘不如纵情燃烧吧\n有一天会再发芽\n未来迷人绚烂总在向我召唤\n哪怕只有痛苦作伴也要勇往直前\n我想在那里最蓝的大海扬帆\n绝不管自己能不能回还\n失败后郁郁寡欢\n那是懦夫的表现\n只要一息尚存请握紧双拳\n在天色破晓之前\n我们要更加勇敢\n等待日出时最耀眼的瞬间\n向前跑 迎着冷眼和嘲笑\n生命的广阔不历经磨难怎能感到\n命运它无法让我们跪地求饶\n就算鲜血洒满了怀抱\n继续跑 带着赤子的骄傲\n生命的闪耀不坚持到底怎能看到\n与其苟延残喘不如纵情燃烧吧\n为了心中的美好\n不妥协直到变老",
-        "artist": "GALA",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "摇滚"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rock",
-          "name": "摇滚",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "Kafe.Hu",
-      "categoryName": "歌手：Kafe.Hu",
-      "label": "歌手：Kafe.Hu",
-      "question": {
-        "id": "lyrics-v4-168",
-        "type": "lyrics",
-        "categoryId": "rap",
-        "answer": "经济舱",
-        "aliases": [],
-        "body": "kafe.hu：\n拨不通的电话\n遍布星辰的晚上\n拨不通的电话\n信号丢失云层上\n广播通知航班起飞留下回声\n走之前和freeman 再抱一抱\n机场通道熄灭又亮的车灯\n安保员说先生请戴好口罩\n抱歉忘了摘耳机\n习惯性地认为音乐藏在我身体\n私人情绪检测不到\n从客厅沙发跳进机舱的喧闹\n我的行李箱没有锂电池\n除了衣物之外只剩梦想和偏执\n板着脸的值机小姐给我点面子\n为它贴张易碎以免碰撞到现实\n一股忧郁和心情通了电\n类似情况很有趣像黑色幽默片\n进舱门的瞬间 明星朋友见了面\n但不好意思我的座位还在那后边\nKEY.L刘聪：\n穿过云层云朵之中\n你的身影错乱时空\n万家灯火我的理想\n生活奔波背井离乡\n感谢你的祝福\n可我需要独处\n我坐在经济舱\n颠簸的情绪让我反反复复\n走孤独的路途\n你看星星无数\n思念在星星上\n流星雨淋一场\nHey baby 不哭\n拨不通的电话\n遍布星辰的晚上\n跟我轻轻唱\n就算你在经济舱\n拨不通的电话\n信号丢失云层上\n孩子别紧张\n生活不是竞技场\nkafe.hu：\n平常心最怕平常中病变\n像块冰忘了be water 的经验\nHomie 说你这么拼\n当然需要信心\n鹰不可以留恋地平线\n这舱位毕竟看不见窗外的神有求必应\n种子发芽前和泥土比拼\n直到足以和天空比邻\n不可思议的韧性来自经历你别不信\n一律千篇的夜那些足印涉过艰险\n帮我灭却骄傲惰性\n当被压抑沮丧逼到临界\n了解champion 的翻译是冠军\nYeah let's begin\n心心相印的人别停止想念\n伤口清清创并着风再次凛冽\n身在经济舱可我心在天边\n和我轻轻唱在经济舱\nKEY.L刘聪：\n拨不通的电话\n遍布星辰的晚上\n看到山外山\n虽然坐在经济舱\n拨不通的电话\n信号丢失云层上\n要做人上人\n虽然你在经济舱\n拨不通的电话\n遍布星辰的晚上\n跟我轻轻唱\n就算你在经济舱\n拨不通的电话\n信号丢失云层上\n孩子别紧张\n生活不是竞技场\nkafe.hu：\n心心相印的人别停止想念\n清清创并着风再次凛冽\n身在经济舱可我心在天边\n和我轻轻唱在经济舱\n心心相印的人别停止想念\n清清创并着风再次凛冽\n身在经济舱可我心在天边\n和我轻轻唱在经济舱\n广播通知航班到达留下回声\n旅途中没有闭眼睛睡一觉\n黑夜中像在海上的信号灯\n空姐说再见先生很有礼貌\n耳机用光了电池\n没了音乐我又回到了现实\n某种情绪再忘不掉\n从经济舱跳上舞台的喧闹",
-        "artist": "Kafe.Hu",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "说唱"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rap",
-          "name": "说唱",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "万妮达",
-      "categoryName": "歌手：万妮达",
-      "label": "歌手：万妮达",
-      "question": {
-        "id": "lyrics-v4-070",
-        "type": "lyrics",
-        "categoryId": "rap",
-        "answer": "Queendom",
-        "aliases": [],
-        "body": "Trick or treat\nIf I ain't lie\n那条延续的线\n插在目中的耀眼的剑\nIf I ain't lie\n看那是光还是电\n那你信不信我随你的便\n我随时都能弓起我受伤的背\n看世界总是布满着邪恶的罪\n有几个永远窥视着伊甸的贼\n只想得到繁华却怕落尽的胚\n你不是沉默就是胡说\n又要快活又要解脱\n你生下来就是为了取悦\n如果你不行动就不会得到收获\nBoy just come and kiss me please\n我的房间贴满金色的壁纸\n这气质把骄横的玫瑰都溺死\n这必是我写下的故事变历史\n纸牌做的桥 玻璃做的鸟\n自大或自卑 伟大或渺小\n云涌再风起 什么是真理\n海市蜃楼也就仅此而已\n世间一切 就像南柯一梦\n没有永恒 像刺入的针\n像刺入的根 是刺下的人\n比你刺中的深\nForever faster\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby\n童心未泯埋于大火之中\n在深秋寒冬感受热烈的风\n你们总是分不清什么所需什么所求\n什么是爱什么是依靠\n最后只能被摆布才有了感触\n现在跟着我\nWake up\n堆满瓦砾的城堡\n只有使用武器才能对得起称号\n星辰下我好苦恼\n什么时候才能听不见看不见\n穿过针眼躲尘嚣\nHold up\n而我什么都没有\nNothing can lost\n那时才敢\nBe tough\n作为孤独的猎手是我留下的线索\n为有更多的时间\n为了更大的权利\n让我更不能停歇\n能做更大的决定\n不止为了我自己\n不能停留在这里\n人生一次就过瘾\n我用胭脂沾墨笔\n书下女人的话语\n我是下一个话题\n我是下一个话题\nGirls be taking over son\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby",
-        "artist": "万妮达",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "说唱"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rap",
-          "name": "说唱",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
+          "2026-10-31"
+        ]
       }
     },
     {
@@ -489,110 +349,40 @@
     },
     {
       "dimension": "artist",
-      "artist": "丢火车",
-      "categoryName": "歌手：丢火车",
-      "label": "歌手：丢火车",
-      "question": {
-        "id": "lyrics-v4-155",
-        "type": "lyrics",
-        "categoryId": "folk",
-        "answer": "晚安",
-        "aliases": [],
-        "body": "晚安 愿长夜无梦\n在所有夜晚安眠\n晚安 望路途遥远\n都有人陪伴身边\n想说的话都没有说完\n还是会有些遗憾\n这一生 有些短\n晚安\n晚安 在醒来之前\n我才会说出再见\n晚安 在天亮之后\n那事非与你无关\n我们离开荒芜的绿洲\n回到没有阳光的白昼\n你醒了 尽管我\n所有的美梦都没做完\n你会不会突然地想起我\n在某个没有睡意的清醒时刻\n想把身上所有枷锁 全部挣脱\n只为自己做了选择\n你会不会突然地忘记了\n就这样等待到底是为了什么\n不安的心 渐渐干涸 失去了颜色\n再也不会想起我\n晚安\n晚安 愿长夜无梦\n在所有夜晚安眠\n晚安 望路途遥远\n都有人陪伴身边\n我们离开荒芜的绿洲\n回到没有阳光的白昼\n你醒了 尽管我\n所有的美梦都没做完\n晚安 晚安\n晚安 晚安\n晚安 晚安\n晚安向沉睡自己告别\n你会不会突然地想起我\n在某个没有睡意的清醒时刻\n想把身上所有枷锁 全部挣脱\n只为自己做了选择\n你会不会突然地忘记了\n就这样等待到底是为了什么\n不安的心 渐渐干涸 失去了颜色\n再也不会想起我\n晚安 愿长夜无梦\n在所有夜晚安眠\n晚安 望路途遥远\n都有人陪伴身边",
-        "artist": "丢火车",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "民谣"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "folk",
-          "name": "民谣",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "丸子呦",
-      "categoryName": "歌手：丸子呦",
-      "label": "歌手：丸子呦",
-      "question": {
-        "id": "lyrics-v4-176",
-        "type": "lyrics",
-        "categoryId": "guofeng",
-        "answer": "广寒宫",
-        "aliases": [],
-        "body": "午夜时分月上枝头谁为谁心疼\n一杯浊酒浇在心头谁让谁心冷\n置身混沌唯唯诺诺还诚惶诚恐\n阴差阳错天地分别谁成了英雄\n广寒宫阙之中\n锁着她的寂寞\n桂树花印霓虹\n管他雕梁画栋\n只愿晨鼓暮钟\n化作一丝温柔\n云涛翻涌苍穹\n是她遗恨相思愁\n云母屏风花烛映影深\n幻影成茧奈何奴身不由己几分\n长河渐落破晓陨星沉\n玉兔金蟾助我药成再伴吾君身\n午夜时分月上枝头谁为谁心疼\n一杯浊酒浇在心头谁让谁心冷\n置身混沌唯唯诺诺还诚惶诚恐\n阴差阳错天地分别谁成了英雄\n广寒宫阙之中\n锁着她的寂寞\n桂树花印霓虹\n管他雕梁画栋\n只愿晨鼓暮钟\n化作一丝温柔\n云涛翻涌苍穹\n是她遗恨相思愁\n云母屏风花烛映影深\n幻影成茧奈何奴身不由己几分\n长河渐落破晓陨星沉\n玉兔金蟾助我药成再伴吾君身\n云母屏风花烛映影深\n幻影成茧奈何奴身不由己几分\n长河渐落破晓陨星沉\n玉兔金蟾助我药成再伴吾君身",
-        "artist": "丸子呦",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "国风"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "guofeng",
-          "name": "国风",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
       "artist": "五月天",
       "categoryName": "歌手：五月天",
       "label": "歌手：五月天",
       "question": {
-        "id": "lyrics-v4-023",
+        "id": "lyrics-v4-015",
         "type": "lyrics",
         "categoryId": "rock",
-        "answer": "倔强",
+        "answer": "突然好想你",
         "aliases": [],
-        "body": "歌曲制作人：五月天\n当 我和世界不一样\n那就让我不一样\n坚持对我来说\n就是以刚克刚\n我 如果对自己妥协\n如果对自己说谎\n即使别人原谅\n我也不能原谅\n最美的愿望 一定最疯狂\n我就是我自己的神\n在我活的地方\n我和我最后的倔强\n握紧双手绝对不放\n下一站是不是天堂\n就算失望不能绝望\n我和我骄傲的倔强\n我在风中大声的唱\n这一次为自己疯狂\n就这一次 我和我的倔强\n对 爱我的人别紧张\n我的固执很善良\n我的手越肮脏\n眼神越是发光\n你 不在乎我的过往\n看到了我的翅膀\n你说被火烧过\n才能出现凤凰\n逆风的方向 更适合飞翔\n我不怕千万人阻挡\n只怕自己投降\n我和我最后的倔强\n握紧双手绝对不放\n下一站是不是天堂\n就算失望不能绝望\n我和我骄傲的倔强\n我在风中大声的唱\n这一次为自己疯狂\n就这一次 我和我的倔强\n我和我最后的倔强\n握紧双手绝对不放\n下一站是不是天堂\n就算失望不能绝望\n我和我骄傲的倔强\n我在风中大声的唱\n这一次为自己疯狂\n就这一次 我和我的倔强\n就这一次 让我大声唱\n啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦\n就算失望 不能绝望\n啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦\n就这一次 我和我的倔强",
+        "body": "感受停在我发端的指尖\n如何瞬间冻结时间\n记住望着我坚定的双眼\n也许已经没有明天\n面对浩瀚的星海\n我们微小得像尘埃\n漂浮在一片无奈\n缘分让我们相遇乱世以外\n命运却要我们危难中相爱\n也许未来遥远在光年之外\n我愿守候未知里为你等待\n我没想到为了你我能疯狂到\n山崩海啸没有你根本不想逃\n我的大脑为了你已经疯狂到\n脉搏心跳没有你根本不重要\n一双围在我胸口的臂弯\n足够抵挡天旋地转\n一种执迷不放手的倔强\n足以点燃所有希望\n宇宙磅礴而冷漠\n我们的爱微小却闪烁\n颠簸却如此忘我\n缘分让我们相遇乱世以外\n命运却要我们危难中相爱\n也许未来遥远在光年之外\n我愿守候未知里为你等待\n我没想到为了你我能疯狂到\n山崩海啸没有你根本不想逃\n我的大脑为了你已经疯狂到\n脉搏心跳没有你根本不重要\n也许航道以外是醒不来的梦\n乱世以外是纯粹的相拥\n我没想到为了你我能疯狂到\n山崩海啸没有你根本不想逃\n我的大脑为了你已经疯狂到\n脉搏心跳没有你根本不重要\n相遇乱世以外危难中相爱\n相遇乱世以外危难中相爱\n我没想到",
         "artist": "五月天",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "language": "zh-CN",
         "tags": [
           "摇滚"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-07",
         "typeLabel": "猜歌词",
         "category": {
           "id": "rock",
           "name": "摇滚",
           "type": "lyrics"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-11-21",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-21"
+        ]
       }
     },
     {
@@ -601,34 +391,36 @@
       "categoryName": "歌手：任贤齐",
       "label": "歌手：任贤齐",
       "question": {
-        "id": "lyrics-v4-091",
+        "id": "lyrics-v4-056",
         "type": "lyrics",
         "categoryId": "other",
         "answer": "心太软",
         "aliases": [],
-        "body": "你总是心太软 心太软\n独自一个人流泪到天亮\n你无怨无悔的爱着那个人\n我知道你根本没那么坚强\n你总是心太软 心太软\n把所有问题都自己扛\n相爱总是简单\n相处太难\n不是你的就别再勉强\n夜深了你还不想睡\n你还在想着他吗\n你这样痴情到底累不累\n明知他不会回来安慰\n只不过想好好爱一个人\n可惜他无法给你满分\n多余的牺牲他不懂心疼\n你应该不会只想做个好人\n喔 算了吧\n就这样忘了吧\n该放就放\n再想也没有用\n傻傻等待\n他也不会回来\n你总该为自己想想未来\n你总是心太软 心太软\n独自一个人流泪到天亮\n你无怨无悔的爱着那个人\n我知道你根本没那么坚强\n你总是心太软 心太软\n把所有问题都自己扛\n相爱总是简单\n相处太难\n不是你的就别再勉强\n夜深了你还不想睡\n你还在想着他吗\n你这样痴情到底累不累\n明知他不会回来安慰\n只不过想好好爱一个人\n可惜他无法给你满分\n多余的牺牲他不懂心疼\n你应该不会只想做个好人\n喔 算了吧\n就这样忘了吧\n该放就放\n再想也没有用\n傻傻等待\n他也不会回来\n你总该为自己想想未来\n你总是心太软 心太软\n独自一个人流泪到天亮\n你无怨无悔的爱着那个人\n我知道你根本没那么坚强\n你总是心太软 心太软\n把所有问题都自己扛\n相爱总是简单\n相处太难\n不是你的就别再勉强\n不是你的就别再勉强\n不是你的就别再勉强\n不是你的就别再勉强",
+        "body": "想学功夫修炼仙术先征服这条山路\n我在三清观里录歌旋律和韵脚兼顾\n看我点石成金把黑的说成白\n用身体穿过墙壁想抓我的随便来\n从嘴里吐出字句\n流动着滑入你的耳朵\n这感觉刺激整个身体像被异性抚摸\n找回你自己来把最真实的声音捕捉",
         "artist": "任贤齐",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
         "language": "zh-CN",
         "tags": [
           "其他"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-11-27",
         "typeLabel": "猜歌词",
         "category": {
           "id": "other",
           "name": "其他",
           "type": "lyrics"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-11-27",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-27"
+        ]
       }
     },
     {
@@ -671,74 +463,81 @@
     },
     {
       "dimension": "artist",
-      "artist": "凤凰传奇",
-      "categoryName": "歌手：凤凰传奇",
-      "label": "歌手：凤凰传奇",
+      "artist": "传统儿歌",
+      "categoryName": "歌手：传统儿歌",
+      "label": "歌手：传统儿歌",
       "question": {
-        "id": "lyrics-v4-100",
+        "id": "lyrics-baluobo",
         "type": "lyrics",
-        "categoryId": "other",
-        "answer": "最炫民族风",
+        "answer": "拔萝卜",
         "aliases": [],
-        "body": "苍茫的天涯是我的爱\n绵绵的青山脚下花正开\n什么样的节奏是最呀最摇摆\n什么样的歌声才是最开怀\n弯弯的河水从天上来\n流向那万紫千红一片海\n火辣辣的歌谣是我们的期待\n一路边走边唱才是最自在\n我们要唱就要唱得最痛快\n你是我天边最美的云彩\n让我用心把你留下来 留下来\n悠悠的唱着最炫的民族风\n让爱卷走所有的尘埃 我知道\n你是我心中最美的云彩\n斟满美酒让你留下来 留下来\n永远都唱着最炫的民族风\n是整片天空最美的姿态 留下来\n哟啦啦啦呵啦呗\n伊啦嗦啦呵啦呗啦\n我听见你心中动人的天籁\n登上天外云霄的舞台\n苍茫的天涯是我的爱\n绵绵的青山脚下花正开\n什么样的节奏是最呀最摇摆\n什么样的歌声才是最开怀\n弯弯的河水从天上来\n流向那万紫千红一片海\n火辣辣的歌谣是我们的期待\n一路边走边唱才是最自在\n我们要唱就要唱得最痛快\n你是我天边最美的云彩\n让我用心把你留下来 留下来\n悠悠的唱着最炫的民族风\n让爱卷走所有的尘埃 我知道\n你是我心中最美的云彩\n斟满美酒让你留下来 留下来\n永远都唱着最炫的民族风\n是整片天空最美的姿态\n你是我天边最美的云彩\n让我用心把你留下来 留下来\n悠悠的唱着最炫的民族风\n让爱卷走所有的尘埃 我知道\n你是我心中最美的云彩\n斟满美酒让你留下来 留下来\n永远都唱着最炫的民族风\n是整片天空最美的姿态\n我听见你心中那动人的天籁\n就忽如一夜春风袭来满面桃花开\n我忍不住去采我忍不住去摘\n我敞开胸怀为你等待\n你是我天边最美的云彩\n让我用心把你留下来\n悠悠的唱着最炫的民族风\n让爱卷走所有的尘埃 我知道\n你是我心中最美的云彩\n斟满美酒让你留下来 留下来\n永远都唱着最炫的民族风\n是整片天空最美的姿态",
-        "artist": "凤凰传奇",
+        "body": "拔萝卜，拔萝卜，嘿哟嘿哟拔萝卜；嘿哟嘿哟拔不动，老太婆，快快来，快来帮我们拔萝卜。",
+        "artist": "传统儿歌",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "传统儿歌，作者不详；公有领域初判；核验 2026-12-07",
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "other",
         "language": "zh-CN",
         "tags": [
-          "其他"
+          "儿歌"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
         "typeLabel": "猜歌词",
         "category": {
           "id": "other",
           "name": "其他",
           "type": "lyrics"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-11-13",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-13"
+        ]
       }
     },
     {
       "dimension": "artist",
-      "artist": "刘昊霖",
-      "categoryName": "歌手：刘昊霖",
-      "label": "歌手：刘昊霖",
+      "artist": "传统民歌",
+      "categoryName": "歌手：传统民歌",
+      "label": "歌手：传统民歌",
       "question": {
-        "id": "lyrics-v4-154",
+        "id": "lyrics-mengjiangnv",
         "type": "lyrics",
-        "categoryId": "folk",
-        "answer": "儿时",
-        "aliases": [],
-        "body": "合唱：刘昊霖\n平面美术设计 Art cover：kidult.\n铁道旁赤脚追晚霞\n玻璃珠铁盒英雄卡\n玩皮筋迷藏石桥下\n姥姥又纳鞋坐院坝\n铁门前篮框银杏花\n茅草屋可有住人家\n放学路打闹嘻嘻哈\n田埂间流水哗啦啦\n我们就一天天长大\n甜梦中大白兔黏牙\n也幻想神仙科学家\n白墙上泥渍简笔画\n我们就一天天长大\n四季过老梧桐发芽\n沙堆里有宝藏和塔\n长板凳搭起一个家\n日子总慢得不像话\n叶落满池塘搬新家\n二十寸彩电皮沙发\n五点半大风车动画\n晚饭后纳凉星夜下\n萤火虫微风弯月牙\n大人聊听不懂的话\n鬼怪都躲在床底下\n我们就一天天长大\n记忆里有雨不停下\n蝉鸣中闷完了暑假\n新学年又该剪头发\n我们就一天天长大\n也开始憧憬和变化\n曾以为自己多伟大\n写了诗不敢递给她\n我们就一天天长大\n听磁带偶遇榕树下\n白衬衫黄昏木吉他\n年少不经事的脸颊\n还以为自己多伟大\n写了诗不敢递给她\n小小诗不敢递给她",
-        "artist": "刘昊霖",
+        "answer": "孟姜女",
+        "aliases": [
+          "孟姜女哭长城"
+        ],
+        "body": "正月里来是新春，家家户户点红灯。人家丈夫团圆聚，孟姜女丈夫造长城。",
+        "artist": "传统民歌",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "传统民歌（作者不详，公有领域）；《中国民间歌曲集成》相关卷；核验 2026-12-07",
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "folk",
         "language": "zh-CN",
         "tags": [
-          "民谣"
+          "民歌",
+          "经典老歌"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
         "typeLabel": "猜歌词",
         "category": {
           "id": "folk",
           "name": "民谣",
           "type": "lyrics"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-10-24",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-10-24"
+        ]
       }
     },
     {
@@ -747,286 +546,36 @@
       "categoryName": "歌手：刘柏辛",
       "label": "歌手：刘柏辛",
       "question": {
-        "id": "lyrics-v4-061",
+        "id": "lyrics-v4-039",
         "type": "lyrics",
         "categoryId": "rap",
         "answer": "Manta",
         "aliases": [],
-        "body": "音乐总监：Kenn Wu\n版权公司：刘柏辛工作室/泥鞋文化\nNot a swimming pool it's an ocean\nDive in that cash like l'm chosen\nThat my 24 karat got you frozen ya\n活在不一样世界又怎样\nHe'll be on the surface Lur lurkin'\nOverheated up that gon' make me nervous\n水里呼吸着 扇动不属于我的翅膀\nLucifer\n别慌这不是我的名字呢\nNow he can start the fishing buy me another-round\nDiamonds on me like I'm fresh outta water\nA Mariner\nReelin' reelin' me in with that thin line\nFly underwater\nI don't need no manner\n绝不会干涸的\n我为海洋染色\nFly underwater\nI don't need no manner\n绝不会干涸的\n我为海洋染色\nManta\nI fly in water lil Manta\nDevilfish Manta\nCall on me I don't need no romancer\nI fly like a Manta\nI fly in water lil Manta\nDevilfish Manta\nCall on me I don't need no romancer\nGlitter on my skin I'm a shiner\nGot a flight to catch tomorrow back to China\n我的行踪 难以捉摸在哪\nBut when I bust it open boy you better swim\n那么危险怎么还要追\n但我没有时间可以浪费\n我从未试过在陆地上飞起来\nI'll be ridin'on a wave drippin' water tonight\nManta\nI fly in water lil Manta\nDevilfish Manta\nCall on me I don't need no romancer\nI fly like a Manta\nI fly in water lil Manta\nDevilfish Manta\nCall on me I don't need no romancer\nDevilfish devilfish devilfish devilfish devilfish devilfish\nFly underwater\nI don't need no manner\n绝不会干涸的\n我为海洋染色\nFly underwater\nI don't need no manner\n绝不会干涸的\n我为海洋染色\nManta\nI fly in water lil Manta\nDevilfish Manta\nCall on me I don't need no romancer\nI fly like a Manta\nI fly in water lil Manta\nDevilfish Manta\nCall on me I don't need no romancer",
+        "body": "北方的村庄\n住着一个南方的姑娘\n她总是喜欢穿着带花的裙子\n站在路旁\n她的话不多\n但笑起来是那么平静优雅\n她柔弱的眼神里装的是什么\n是思念的忧伤\n南方的小镇\n阴雨的冬天没有北方冷\n她不需要臃肿的棉衣\n去遮盖她似水的面容\n她在来去的街头留下影子芳香\n在回眸人的心头\n眨眼的时间 芳香已飘散\n影子已不见\n南方姑娘\n你是否习惯北方的秋凉\n南方姑娘\n你是否喜欢北方人的直爽\n日子过得就像那些不眠的晚上\n她嚼着口香糖\n对墙漫谈着理想 哎哎\n南方姑娘\n我们都在忍受着漫长\n南方姑娘\n是不是高楼遮住了你的希望\n哎嗨\n昨日的雨曾淋漓过她瘦弱的肩膀\n夜空的北斗\n也没有让她找到迷途的方向\n阳光里她在院子中央晾晒着衣裳\n在四季的风中\n她散着头发安慰着时光\n南方姑娘\n你是否爱上了北方\n南方姑娘\n你说今年你就要回到你的家乡\n思念让人心伤\n它呼唤着你的泪光\n南方的果子已熟\n那是最简单的理想\nNa na\n南方 南方 南方 南方 南方",
         "artist": "刘柏辛",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
         "language": "zh-CN",
         "tags": [
           "说唱"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-11-26",
         "pool": "old",
-        "usedDate": "2026-11-26",
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rap",
-          "name": "说唱",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "刘珂矣",
-      "categoryName": "歌手：刘珂矣",
-      "label": "歌手：刘珂矣",
-      "question": {
-        "id": "lyrics-v4-173",
-        "type": "lyrics",
-        "categoryId": "guofeng",
-        "answer": "半壶纱",
-        "aliases": [],
-        "body": "墨已入水渡一池青花\n揽五分红霞采竹回家\n悠悠风来 埋一地桑麻\n一身袈裟  把相思放下\n十里桃花待嫁的年华\n凤冠的珍珠 挽进头发\n檀香拂过玉镯弄轻纱\n空留一盏 芽色的清茶\n倘若我心中的山水\n你眼中都看到\n我便一步一莲花祈祷\n怎知那浮生一片草\n岁月催人老\n风月花鸟 一笑尘缘了\n十里桃花待嫁的年华\n凤冠的珍珠 挽进头发\n檀香拂过玉镯弄轻纱\n空留一盏 芽色的清茶\n倘若我心中的山水\n你眼中都看到\n我便一步一莲花祈祷\n怎知那浮生一片草\n岁月催人老\n风月花鸟 一笑尘缘了\n倘若我心中的山水 你眼中都看到\n我便一步一莲花祈祷\n怎知那浮生一片草 岁月催人老\n风月花鸟 一笑尘缘了\n怎知那浮生一片草 岁月催人老\n风月花鸟 一笑尘缘了",
-        "artist": "刘珂矣",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
         "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "国风"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "guofeng",
-          "name": "国风",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "刘若英",
-      "categoryName": "歌手：刘若英",
-      "label": "歌手：刘若英",
-      "question": {
-        "id": "lyrics-v4-099",
-        "type": "lyrics",
-        "categoryId": "other",
-        "answer": "后来",
-        "aliases": [],
-        "body": "我总算学会了\n如何去爱\n可惜你 早已远去\n消失在人海\n后来终于在眼泪中明白\n有些人 一旦错过就不再\n栀子花 白花瓣\n落在我蓝色百褶裙上\n爱你 你轻声说\n我低下头\n闻见一阵芬芳\n那个永恒的夜晚\n十七岁仲夏\n你吻我的那个夜晚\n让我往后的时光\n每当有感叹\n总想起 当天的星光\n那时候的爱情\n为什么就能那样简单\n而又是为什么\n人年少时\n一定要让深爱的人受伤\n在这相似的深夜里\n你是否一样\n也在静静追悔感伤\n如果当时我们能\n不那么倔强\n现在也 不那么遗憾\n你都如何回忆我\n带着笑或是很沉默\n这些年来\n有没有人能让你不寂寞\n后来 我总算学会了\n如何去爱\n可惜你 早已远去\n消失在人海\n后来 终于在眼泪中明白\n有些人\n一旦错过就不再\n你都如何回忆我\n带着笑或是很沉默\n这些年来\n有没有人能让你不寂寞\n后来\n我总算学会了\n如何去爱\n可惜你 早已远去\n消失在人海\n后来终于在眼泪中明白\n有些人\n一旦错过就不再\n后来 我总算学会了\n如何去爱\n可惜你 早已远去\n消失在人海\n后来 终于在眼泪中明白\n有些人 一旦错过就不再\n永远不会再重来\n有一个男孩\n爱着那个女孩",
-        "artist": "刘若英",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "其他"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "other",
-          "name": "其他",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "南征北战",
-      "categoryName": "歌手：南征北战",
-      "label": "歌手：南征北战",
-      "question": {
-        "id": "lyrics-v4-067",
-        "type": "lyrics",
-        "categoryId": "rap",
-        "answer": "我的天空",
-        "aliases": [],
-        "body": "再见我的爱\nI Wanna Say Goodbye\n再见我的过去\nI Want a New Life\n再见我的眼泪跌倒和失败\n再见那个年少轻狂的时代\n再见我的烦恼 不再孤单\n再见我的懦弱 不再哭喊\nNow I wanna say\nHello hello 我的未来\nHello hello\n在无尽的黑夜\n所有都快要毁灭\n至少我还有梦\n也为你而感动\n原来黎明的起点\n就在我的心里面\n只要我还有梦\n就会看到彩虹\n在我的天空\n挫折和离别不过是生命中的点缀\n过了多年我才读懂了家人的眼泪\n发现原来自己没有说再见的勇气\n离别的伤感感染了满城的空气\n失去后才知道那些有多么的珍贵\n亲爱的朋友们是否已经展翅纷飞\n不飞到高处怎么开阔自己的视野\n你已经长大了 快告诉全世界\n外面的世界散发着强大的磁场\n诱惑着每一双即将展开的翅膀\n热恋的火在懵懂中凶猛地燃烧\n美丽的火花在恋人的周围环绕\n这过程很美 尽管有无奈和失落\n刻骨铭心地爱过 尽管爱的并不是我\n如果没有离别如何学会承受打击\n如果没有跌倒如何能够学会爬起\n在无尽的黑夜\n所有都快要毁灭\n至少我还有梦\n也为你而感动\n原来黎明的起点\n就在我的心里面\n只要我还有梦\n就会看到彩虹\n在我的天空\nHello hello是谁在为我等待\nHello hello在那神秘的未来\nHello hello找到属于我的爱\nHello hello\nThis is my new life\n是谁在为我等待\n在那神秘的未来\n找到属于我的爱\n在无尽的黑夜\n所有都快要毁灭\n至少我还有梦\n也为你而感动\n原来黎明的起点\n就在我的心里面\n只要我还有梦\n就会看到彩虹\n在无尽的黑夜\n所有都快要毁灭\n至少我还有梦\n也为你而感动\n原来黎明的起点\n就在我的心里面\n只要我还有梦\n就会看到彩虹\n在我的天空",
-        "artist": "南征北战",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "说唱"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "rap",
-          "name": "说唱",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "卢冠廷",
-      "categoryName": "歌手：卢冠廷",
-      "label": "歌手：卢冠廷",
-      "question": {
-        "id": "lyrics-v4-191",
-        "type": "lyrics",
-        "categoryId": "other",
-        "answer": "一生所爱",
-        "aliases": [],
-        "body": "男：从前 现在 过去了再不来\n红红 落叶 长埋尘土 内\n开始终结总是 没变改\n天边的你飘泊 白云外\n苦海 翻起爱恨\n在世间 难逃避命运\n相亲 竟不可 接近\n或我应该 相信 是缘分\n情人 别后 永远再不来\n女：消散的情缘\n男：无言独坐放眼尘世 外\n女：愿来日再续\n男：鲜花虽会凋谢\n女：只愿\n男：但会再开\n女：为你\n男：一生所爱隐约\n女：守候\n男：在白云外\n合：苦海 翻起爱恨\n在世间 难逃避命运\n男：相亲 竟不可 接近\n或我应该 相信 是缘分\n合：苦海 翻起爱恨\n在世间 难逃避命运\n男：相亲 竟不可 接近\n或我应该 相信 是缘分",
-        "artist": "卢冠廷",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "其他"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "other",
-          "name": "其他",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "叶丽仪",
-      "categoryName": "歌手：叶丽仪",
-      "label": "歌手：叶丽仪",
-      "question": {
-        "id": "lyrics-v4-183",
-        "type": "lyrics",
-        "categoryId": "other",
-        "answer": "上海滩",
-        "aliases": [],
-        "body": "浪奔 浪流\n万里滔滔江水永不休\n淘尽了 世间事\n混作滔滔一片潮流\n是喜 是愁\n浪里分不清欢笑悲忧\n成功 失败\n浪里看不出有未有\n爱你恨你 问君知否\n似大江一发不收\n转千弯 转千滩\n亦未平复此中争斗\n又有喜 又有愁\n就算分不清欢笑悲忧\n仍愿翻 百千浪\n在我心中起伏够\n爱你恨你 问君知否\n似大江一发不收\n转千弯 转千滩\n亦未平复此中争斗\n又有喜 又有愁\n就算分不清欢笑悲忧\n仍愿翻 百千浪\n在我心中起伏够\n仍愿翻 百千浪\n在我心中起伏够",
-        "artist": "叶丽仪",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "其他"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "other",
-          "name": "其他",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "叶炫清",
-      "categoryName": "歌手：叶炫清",
-      "label": "歌手：叶炫清",
-      "question": {
-        "id": "lyrics-v4-182",
-        "type": "lyrics",
-        "categoryId": "guofeng",
-        "answer": "九张机",
-        "aliases": [],
-        "body": "缩混：王路遥\n笛子：叶炫清\n光阴如梭\n一梭才去一梭痴\n情丝百转\n丝丝缠乱犹不知\n织一段 锦绣纹饰\n并连理双枝\n难寄托 这相思\n兜兜转转\n朝花夕拾却已迟\n寻寻觅觅\n醉生梦死又一世\n还记得 前生盟誓\n欲言竟无词\n恨对面 不相识\n我愿化作 望断天涯\n那一方青石\n篆刻心头 是你的名字\n轮回彩蝶 化茧自缚\n织就春蚕丝\n剪不断 共缠绵\n生生世世\n兜兜转转\n朝花夕拾却已迟\n寻寻觅觅\n醉生梦死又一世\n还记得 前生盟誓\n欲言竟无词\n恨对面 不相识\n我愿化作 望断天涯\n那一方青石\n篆刻心头 是你的名字\n轮回彩蝶 化茧自缚\n织就春蚕丝\n剪不断 共缠绵\n生生世世\n我愿化作 望断天涯\n那一方青石\n篆刻心头 是你的名字\n轮回彩蝶 化茧自缚\n织就春蚕丝\n剪不断 共缠绵\n生生世世\n剪不断 共缠绵\n生生世世",
-        "artist": "叶炫清",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "国风"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "guofeng",
-          "name": "国风",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
-      }
-    },
-    {
-      "dimension": "artist",
-      "artist": "吴静",
-      "categoryName": "歌手：吴静",
-      "label": "歌手：吴静",
-      "question": {
-        "id": "lyrics-v4-181",
-        "type": "lyrics",
-        "categoryId": "guofeng",
-        "answer": "女儿情",
-        "aliases": [],
-        "body": "鸳鸯双栖蝶双飞\n满园春色惹人醉\n悄悄问圣僧\n女儿美不美\n女儿美不美\n说什么王权富贵\n怕什么戒律清规\n只愿天长地久\n与我意中人儿紧相随\n爱恋伊 爱恋伊\n愿今生常相随\n愿今生常相随\n常相随",
-        "artist": "吴静",
-        "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
-        "language": "zh-CN",
-        "tags": [
-          "国风"
-        ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
-        "typeLabel": "猜歌词",
-        "category": {
-          "id": "guofeng",
-          "name": "国风",
-          "type": "lyrics"
-        },
-        "usedDates": [],
-        "isNew": false
+        "usedDates": [
+          "2026-11-26"
+        ]
       }
     },
     {
@@ -1035,34 +584,36 @@
       "categoryName": "歌手：周华健",
       "label": "歌手：周华健",
       "question": {
-        "id": "lyrics-v4-090",
+        "id": "lyrics-v4-055",
         "type": "lyrics",
         "categoryId": "other",
         "answer": "朋友",
         "aliases": [],
-        "body": "这些年 一个人\n风也过 雨也走\n有过泪 有过错\n还记得坚持什么\n真爱过 才会懂\n会寂寞 会回首\n终有梦 终有你 在心中\n朋友 一生一起走\n那些日子 不再有\n一句话 一辈子\n一生情 一杯酒\n朋友 不曾孤单过\n一声朋友 你会懂\n还有伤 还有痛\n还要走 还有我\n这些年 一个人\n风也过 雨也走\n有过泪 有过错\n还记得坚持什么\n真爱过 才会懂\n会寂寞 会回首\n终有梦 终有你 在心中\n朋友 一生一起走\n那些日子 不再有\n一句话 一辈子\n一生情 一杯酒\n朋友 不曾孤单过\n一声朋友 你会懂\n还有伤 还有痛\n还要走 还有我\n朋友 一生一起走\n那些日子 不再有\n一句话 一辈子\n一生情 一杯酒\n朋友 不曾孤单过\n一声朋友 你会懂\n还有伤 还有痛\n还要走 还有我\n朋友 一生一起走\n那些日子 不再有\n一句话 一辈子\n一生情 一杯酒\n朋友 不曾孤单过\n一声朋友 你会懂\n还有伤 还有痛\n还要走 还有我\n一句话 一辈子\n一生情 一杯酒",
+        "body": "古筝：丁雪儿\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n风云 它从未停止更替\n沧海 盖不住勃勃生机\n过往 教会我们要珍惜\n向前 谱写出新的诗句\n应该要怎么赞美\n劳动人民的汗水\n创造出更多奇迹\n青花瓷般的宝贵\n欢迎来我的国家\n带你看山水如画\n怀抱着三山五岳\n武当少林有古刹\n从边疆到海岸 这九百六十万\n每一处都是传奇\n黄皮肤龙的胆 乘着风扬起帆\n天佑我神州大地\n历史它不会被掩埋\n辉煌更不用谁编排\n描绘出东方的神韵\n来迎接这全新的时代\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n英雄儿女声音如此高亢\n勤劳勇敢从贫穷到富强\n九州大地拱手四面八方\n风景独好东方一轮骄阳\n我站在世界的中央\n挺起我骄傲的胸膛\n年少独自行远方\n四海由我闯 得志不忘家乡\n领略四书和五经\n我用汉语唱你听\n不管我走到哪里\n永远都怀抱赤子心\n欲纵快马过天山\n又揽长弓南海畔\n日照金銮峨眉顶\n月映丝路过楼兰\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏\n尘埃岂能掩芳华\n炎黄浩瀚沐苍霞\n上下五千岁月似流沙\n不枉魂魄入华夏",
         "artist": "周华健",
         "status": "reviewed",
-        "version": 2,
-        "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
-        "demo": false,
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
         "language": "zh-CN",
         "tags": [
           "其他"
         ],
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-13T07:39:37Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-12-09",
         "typeLabel": "猜歌词",
         "category": {
           "id": "other",
           "name": "其他",
           "type": "lyrics"
         },
-        "usedDates": [],
-        "isNew": false
+        "isNew": false,
+        "publishedDate": "2026-12-09",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-12-09"
+        ]
       }
     },
     {
@@ -1071,13 +622,127 @@
       "categoryName": "歌手：周杰伦",
       "label": "歌手：周杰伦",
       "question": {
-        "id": "lyrics-v4-001",
+        "id": "lyrics-v4-050",
+        "type": "lyrics",
+        "categoryId": "guofeng",
+        "answer": "红尘客栈",
+        "aliases": [],
+        "body": "你说你想在海边买一所房子\n和你可爱的松狮一起住在那里\n你会当一个心情杂货铺的老板娘\n随着心情卖着自己喜欢的东西\n生活越来越压抑\n你变得越来越不像自己\n一个人站在悲催的风里\n玫瑰你在哪里\n你说你爱过的人都已经离去\n不要欺骗自己\n你只是隐藏的比较深而已\n玫瑰你在哪里\n你总是喜欢抓不住的东西\n请你不要哭泣\n我们都只剩下一堆\n用青春编织成的回忆\n转眼两年时间已过去\n该忘记的你有没有忘记\n你说你最近爱上了旅行\n我知道你也只是想逃避\n逃避现实和过去\n逃避一个最不真实的你\n一个人的路上只是在找寻\n玫瑰你在哪里\n你说你爱过的人都已经离去\n不要欺骗自己\n你只是隐藏的比较深而已\n玫瑰你在哪里\n你总是喜欢抓不住的东西\n请你不要哭泣\n我们都只剩下一堆\n用青春编织成的回忆\n用青春编织成的回忆",
+        "artist": "周杰伦",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "国风"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-12-08",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-12-08"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "周杰伦、费玉清",
+      "categoryName": "歌手：周杰伦、费玉清",
+      "label": "歌手：周杰伦、费玉清",
+      "question": {
+        "id": "lyrics-v4-046",
+        "type": "lyrics",
+        "categoryId": "guofeng",
+        "answer": "千里之外",
+        "aliases": [],
+        "body": "因为梦见你离开\n我从哭泣中醒来\n看夜风吹过窗台\n你能否感受我的爱\n等到老去那一天\n你是否还在我身边\n看那些誓言谎言\n随往事慢慢飘散\n多少人曾爱慕你年轻时的容颜\n可知谁愿承受岁月无情的变迁\n多少人曾在你生命中来了又还\n可知一生有你我都陪在你身边\n因为梦见你离开\n我从哭泣中醒来\n看夜风吹过窗台\n你能否感受我的爱\n等到老去那一天\n你是否还在我身边\n看那些誓言谎言\n随往事慢慢飘散\n多少人曾爱慕你年轻时的容颜\n可知谁愿承受岁月无情的变迁\n多少人曾在你生命中来了又还\n可知一生有你我都陪在你身边\n当所有一切都已看平淡\n是否有一种坚持还留在心间\n多少人曾爱慕你年轻时的容颜\n可知谁愿承受岁月无情的变迁\n多少人曾在你生命中来了又还\n可知一生有你我都陪在你身边\n多少人曾爱慕你年轻时的容颜\n可知谁愿承受岁月无情的变迁\n多少人曾在你生命中来了又还\n可知一生有你我都陪在你身边\n可知一生有你我都陪在你身边",
+        "artist": "周杰伦、费玉清",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "国风"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-10-15",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-10-15"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "好妹妹",
+      "categoryName": "歌手：好妹妹",
+      "label": "歌手：好妹妹",
+      "question": {
+        "id": "lyrics-v4-032",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "不说再见",
+        "aliases": [],
+        "body": "那片笑声让我想起我的那些花儿\n在我生命每个角落静静为我开着\n我曾以为我会永远守在她身旁\n今天我们已经离去在人海茫茫\n她们都老了吧\n她们在哪里呀\n幸运的是\n我曾陪她们开放\n啦啦啦啦啦啦啦啦啦啦啦\n想她\n啦啦啦啦啦啦啦啦\n她还在开吗\n啦啦啦啦啦啦啦啦啦啦啦\n去呀\n她们已经被风吹走\n散落在天涯\n有些故事还没讲完那就算了吧\n那些心情在岁月中已经难辨真假\n如今这里荒草丛生没有了鲜花\n好在曾经拥有你们的春秋和冬夏\n她们都老了吧\n她们在哪里呀\n幸运的是\n我曾陪她们开放\n啦啦啦啦啦啦啦啦啦啦啦\n想她\n啦啦啦啦啦啦啦啦\n她还在开吗\n啦啦啦啦啦啦啦啦啦啦啦\n去呀\n她们已经被风带走\n散落在天涯\n人们就像被风吹走\n插在了天涯\n她们都老了吧\n她们还在开吗\n我们就这样\n各自奔天涯",
+        "artist": "好妹妹",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-11-08",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-08"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "孙燕姿",
+      "categoryName": "歌手：孙燕姿",
+      "label": "歌手：孙燕姿",
+      "question": {
+        "id": "lyrics-v4-010",
         "type": "lyrics",
         "categoryId": "pop",
-        "answer": "晴天",
+        "answer": "遇见",
         "aliases": [],
-        "body": "故事的小黄花\n从出生那年就飘着\n童年的荡秋千\n随记忆一直晃到现在\nRe So So Si Do Si La\nSo La Si Si Si Si La Si La So\n吹着前奏望着天空\n我想起花瓣试着掉落\n为你翘课的那一天\n花落的那一天\n教室的那一间\n我怎么看不见\n消失的下雨天\n我好想再淋一遍\n没想到失去的勇气我还留着\n好想再问一遍\n你会等待还是离开\n刮风这天我试过握着你手\n但偏偏雨渐渐大到我看你不见\n还要多久我才能在你身边\n等到放晴的那天也许我会比较好一点\n从前从前有个人爱你很久\n但偏偏风渐渐把距离吹得好远\n好不容易又能再多爱一天\n但故事的最后你好像还是说了拜拜\n为你翘课的那一天\n花落的那一天\n教室的那一间\n我怎么看不见\n消失的下雨天\n我好想再淋一遍\n没想到失去的勇气我还留着\n好想再问一遍\n你会等待还是离开\n刮风这天我试过握着你手\n但偏偏雨渐渐大到我看你不见\n还要多久我才能在你身边\n等到放晴的那天也许我会比较好一点\n从前从前有个人爱你很久\n偏偏风渐渐把距离吹得好远\n好不容易又能再多爱一天\n但故事的最后你好像还是说了拜拜\n刮风这天我试过握着你手\n但偏偏雨渐渐大到我看你不见\n还要多久我才能够在你身边\n等到放晴那天也许我会比较好一点\n从前从前有个人爱你很久\n但偏偏雨渐渐把距离吹得好远\n好不容易又能再多爱一天\n但故事的最后你好像还是说了拜",
-        "artist": "周杰伦",
+        "body": "听见 冬天的离开\n我在某年某月 醒过来\n我想 我等 我期待\n未来却不能因此安排\n阴天 傍晚 车窗外\n未来有一个人在等待\n向左向右向前看\n爱要拐几个弯才来\n我遇见谁 会有怎样的对白\n我等的人 他在多远的未来\n我听见风来自地铁和人海\n我排着队 拿着爱的号码牌\n阴天 傍晚 车窗外\n未来有一个人在等待\n向左向右向前看\n爱要拐几个弯才来\n我遇见谁 会有怎样的对白\n我等的人 他在多远的未来\n我听见风来自地铁和人海\n我排着队 拿着爱的号码牌\n我往前飞 飞过一片时间海\n我们也曾在爱情里受伤害\n我看着路 梦的入口有点窄\n我遇见你是最美丽的意外\n总有一天 我的谜底会揭开",
+        "artist": "孙燕姿",
         "status": "reviewed",
         "version": 2,
         "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
@@ -1090,7 +755,7 @@
         "updatedAt": "2026-12-13T07:39:37Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-11-14",
+        "usedDate": "2026-10-16",
         "typeLabel": "猜歌词",
         "category": {
           "id": "pop",
@@ -1098,81 +763,470 @@
           "type": "lyrics"
         },
         "usedDates": [
-          "2026-11-14"
+          "2026-10-16"
         ],
         "isNew": false
       }
     },
     {
       "dimension": "artist",
-      "artist": "周杰伦、费玉清",
-      "categoryName": "歌手：周杰伦、费玉清",
-      "label": "歌手：周杰伦、费玉清",
+      "artist": "安徽民歌",
+      "categoryName": "歌手：安徽民歌",
+      "label": "歌手：安徽民歌",
       "question": {
-        "id": "lyrics-v4-074",
+        "id": "lyrics-fengyang-huagu",
+        "type": "lyrics",
+        "answer": "凤阳花鼓",
+        "aliases": [
+          "凤阳歌"
+        ],
+        "body": "说凤阳，道凤阳，凤阳本是好地方。自从出了朱皇帝，十年倒有九年荒。",
+        "artist": "安徽民歌",
+        "status": "reviewed",
+        "version": 1,
+        "source": "安徽民歌（传统，作者不详，公有领域）；《中国民间歌曲集成·安徽卷》；核验 2026-12-07",
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "guofeng",
+        "language": "zh-CN",
+        "tags": [
+          "民歌",
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-12-01",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-12-01"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "宋冬野",
+      "categoryName": "歌手：宋冬野",
+      "label": "歌手：宋冬野",
+      "question": {
+        "id": "lyrics-v4-025",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "董小姐",
+        "aliases": [],
+        "body": "走在风中今天阳光\n突然好温柔\n天的温柔\n地的温柔\n像你抱着我\n然后发现你的改变\n孤单的今后\n如果冷\n该怎么度过\n天边风光身边的我\n都不在你眼中\n你的眼中藏着什么\n我从来都不懂\n没有关系你的世界\n就让你拥有\n不打扰\n是我的温柔\n不知道不明了不想要\n为什么我的心\n明明是想靠近\n却孤单到黎明\n不知道不明了不想要\n为什么我的心\n那爱情的绮丽\n总是在孤单里\n再把我的最好的爱给你\n不知不觉不情不愿\n又到巷子口\n我没有哭也没有笑\n因为这是梦\n没有预兆没有理由\n你真的有说过\n如果有\n就让你自由\n不知道不明了不想要\n为什么我的心\n明明是想靠近\n却孤单到黎明\n不知道不明了不想要\n为什么我的心\n那爱情的绮丽\n总是在孤单里\n再把我的最好的爱给你\n不知不觉不情不愿\n又到巷子口\n我没有哭也没有笑\n因为这是梦\n没有预兆没有理由\n你真的有说过\n如果有\n就让你自由\n自由\n这是我的温柔\n这是我的温柔\n这是我的温柔\n这是我的温柔\n让你自由",
+        "artist": "宋冬野",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-11-16",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-16"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "宝石Gem",
+      "categoryName": "歌手：宝石Gem",
+      "label": "歌手：宝石Gem",
+      "question": {
+        "id": "lyrics-v4-040",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "answer": "野狼disco",
+        "aliases": [],
+        "body": "你从没忘记你的微笑\n就算你和我一样\n渴望着衰老\n董小姐\n你嘴角向下的时候很美\n就像安和桥下\n清澈的水\n董小姐\n我也是个复杂的动物\n嘴上一句带过\n心里却一直重复\n董小姐\n陌生的人\n请给我一支兰州\n所以那些可能都不是真的\n董小姐\n你才不是一个没有故事的女同学\n爱上一匹野马\n可我的家里没有草原\n这让我感到绝望\n董小姐\n董小姐\n你熄灭了烟\n说起从前\n你说前半生就这样吧\n还有明天\n董小姐\n你可知道我说够了再见\n在五月的早晨\n终于丢失了睡眠\n所以那些可能都不是真的\n董小姐\n你才不是一个没有故事的女同学\n爱上一匹野马\n可我的家里没有草原\n这让我感到绝望\n董小姐\n所以那些可能都会是真的\n董小姐\n谁会不厌其烦的安慰那无知的少年\n我想和你一样\n不顾那些所以\n跟我走吧\n董小姐\n躁起来吧\n董小姐",
+        "artist": "宝石Gem",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-12-12",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-12-12"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "张信哲",
+      "categoryName": "歌手：张信哲",
+      "label": "歌手：张信哲",
+      "question": {
+        "id": "lyrics-v4-057",
+        "type": "lyrics",
+        "categoryId": "other",
+        "answer": "爱如潮水",
+        "aliases": [],
+        "body": "上学 上学\n我是上 学 威 龙 上学 威 龙\n除了上学 都 没 空 什么都没空\n我是上 学 威 龙 上学 威 龙",
+        "artist": "张信哲",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "其他"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-11-06",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-06"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "房东的猫",
+      "categoryName": "歌手：房东的猫",
+      "label": "歌手：房东的猫",
+      "question": {
+        "id": "lyrics-v4-028",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "云烟成雨",
+        "aliases": [],
+        "body": "曾经多少次跌倒在路上\n曾经多少次折断过翅膀\n如今我已不再感到彷徨\n我想超越这平凡的生活\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n曾经多少次失去了方向\n曾经多少次破灭了梦想\n如今我已不再感到迷茫\n我要我的生命得到解放\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n我想要怒放的生命\n就像矗立在彩虹之巅\n就像穿行在璀璨的星河\n拥有超越平凡的力量\n曾经多少次失去了方向\n曾经多少次破灭了梦想\n如今我已不再感到迷茫\n我要我的生命得到解放\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n我想要怒放的生命\n就像矗立在彩虹之巅\n就像穿行在璀璨的星河\n拥有超越平凡的力量\n我想要怒放的生命\n就像飞翔在辽阔天空\n就像穿行在无边的旷野\n拥有挣脱一切的力量\n我想要怒放的生命\n就像矗立在彩虹之巅\n就像穿行在璀璨的星河\n拥有超越平凡的力量",
+        "artist": "房东的猫",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-11-11",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-11"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "朴树",
+      "categoryName": "歌手：朴树",
+      "label": "歌手：朴树",
+      "question": {
+        "id": "lyrics-v4-022",
+        "type": "lyrics",
+        "categoryId": "rock",
+        "answer": "平凡之路",
+        "aliases": [],
+        "body": "钟声响起归家的讯号\n在他生命里 仿佛带点唏嘘\n黑色肌肤给他的意义\n是一生奉献 肤色斗争中\n年月把拥有变作失去\n疲倦的双眼带着期望\n今天只有残留的躯壳\n迎接光辉岁月\n风雨中抱紧自由\n一生经过彷徨的挣扎\n自信可改变未来\n问谁又能做到\n可否不分肤色的界限\n愿这土地里 不分你我高低\n缤纷色彩闪出的美丽\n是因它没有 分开每种色彩\n年月把拥有变作失去\n疲倦的双眼带着期望\n今天只有残留的躯壳\n迎接光辉岁月\n风雨中抱紧自由\n一生经过彷徨的挣扎\n自信可改变未来\n问谁又能做到\n今天只有残留的躯壳\n迎接光辉岁月\n风雨中抱紧自由\n一生经过彷徨的挣扎\n自信可改变未来\n问谁又能做到\n今天只有残留的躯壳\n迎接光辉岁月\n风雨中抱紧自由\n一生经过彷徨的挣扎\n自信可改变未来\n问谁又能做到\n今天只有残留的躯壳\n迎接光辉岁月\n风雨中抱紧自由\n一生经过彷徨的挣扎\n自信可改变未来",
+        "artist": "朴树",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "摇滚"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "rock",
+          "name": "摇滚",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-11-01",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-01"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "李健",
+      "categoryName": "歌手：李健",
+      "label": "歌手：李健",
+      "question": {
+        "id": "lyrics-v4-029",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "贝加尔湖畔",
+        "aliases": [],
+        "body": "生命就像一条大河\n时而宁静时而疯狂\n现实就像一把枷锁\n把我捆住无法挣脱\n这谜一样的生活锋利如刀\n一次次将我重伤\n我知道我要的那种幸福\n就在那片更高的天空\n我要飞得更高 飞得更高\n狂风一样舞蹈 挣脱怀抱\n我要飞得更高 飞得更高\n翅膀卷起风暴 心生呼啸\n飞得更高\n一直在飞一直在找\n可我发现无法找到\n若真想要是一次解放\n要先剪碎这诱惑的网\n我要的一种生命更灿烂\n我要的一片天空更蔚蓝\n我知道我要的那种幸福\n就在那片更高的天空\n我要飞得更高 飞得更高\n狂风一样舞蹈 挣脱怀抱\n我要飞得更高 飞得更高\n翅膀卷起风暴 心生呼啸\n我要飞得更高 飞得更高\n狂风一样舞蹈 挣脱怀抱\n我要飞得更高 飞得更高\n狂风一样舞蹈 挣脱怀抱\n我要飞得更高 飞得更高\n翅膀卷起风暴 心生呼啸\n飞得更高\n飞得更高\n飞得更高\n飞得更高\n飞得更高",
+        "artist": "李健",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-10-13",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-10-13"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "李叔同",
+      "categoryName": "歌手：李叔同",
+      "label": "歌手：李叔同",
+      "question": {
+        "id": "lyrics-songbie",
+        "type": "lyrics",
+        "answer": "送别",
+        "aliases": [
+          "长亭外"
+        ],
+        "body": "长亭外，古道边，芳草碧连天。晚风拂柳笛声残，夕阳山外山。天之涯，地之角，知交半零落。一壶浊酒尽余欢，今宵别梦寒。",
+        "artist": "李叔同",
+        "status": "reviewed",
+        "version": 1,
+        "source": "李叔同 1915 年词（1942 年去世，歌词已进入公有领域）；旋律 John P. Ordway 1851 年（公有领域）；核验 2026-12-07",
+        "createdAt": "2026-12-07T12:32:52.269Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "other",
+        "language": "zh-CN",
+        "tags": [
+          "经典老歌"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "other",
+          "name": "其他",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-10-11",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-10-11"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "李玉刚",
+      "categoryName": "歌手：李玉刚",
+      "label": "歌手：李玉刚",
+      "question": {
+        "id": "lyrics-v4-051",
         "type": "lyrics",
         "categoryId": "guofeng",
-        "answer": "千里之外",
+        "answer": "新贵妃醉酒",
         "aliases": [],
-        "body": "周：\n屋檐如悬崖\n风铃如沧海\n我等燕归来\n时间被安排\n演一场意外\n你悄然走开\n故事在城外\n浓雾散不开\n看不清对白\n你听不出来\n风声不存在\n是我在感慨\n梦醒来是谁在窗台\n把结局打开\n那薄如蝉翼的未来经不起谁来拆\n费：\n我送你离开千里之外你无声黑白\n沉默年代或许不该太遥远的相爱\n我送你离开天涯之外你是否还在\n琴声何来生死难猜用一生去等待\n周：\n闻泪声入林寻梨花白只得一行青苔\n天在山之外雨落花台我两鬓斑白\n闻泪声入林寻梨花白只得一行青苔\n天在山之外雨落花台我等你来\n费：\n一身琉璃白透明着尘埃你无瑕的爱\n你从雨中来诗化了悲哀我淋湿现在\n周：\n芙蓉水面采船行影犹在你却不回来\n被岁月覆盖你说的花开过去成空白\n费：\n梦醒来是谁在窗台把结局打开\n周：\n那薄如蝉翼的未来经不起谁来拆\n费：\n我送你离开千里之外你无声黑白\n沉默年代或许不该太遥远的相爱\n周：\n我送你离开天涯之外你是否还在\n琴声何来生死难猜\n用一生\n费：\n我送你离开千里之外你无声黑白\n沉默年代或许不该太遥远的相爱\n周：\n我送你离开天涯之外你是否还在\n琴声何来\n费：\n生死难猜\n合：\n用一生去等待",
-        "artist": "周杰伦、费玉清",
+        "body": "这里的秋天\n开始变得寒冷\n孤独了忙碌的人\n总会有一些\n善良的狗\n心中藏着秘密\n我在黑夜里\n听见你的歌唱\n是我没有听过的歌\n我会用一千个夜晚\n陪伴着湖北的江\n你和我一样\n都是说谎的人\n拥抱城市的灰尘\n请你轻轻的\n摘下我的面具\n亲吻这短暂时光\n我会在每个\n柔软的黄昏\n喝一杯温柔的酒\n管他是与非\n管他忧和愁\n只要你还在我的北方\n这里的秋天\n忽然下起雨\n打湿了我的头发\n快说再见吧\n善良的人们\n趁我们还有酒喝\n你在人群中\n照一张相\n妩媚了他们的时光\n快些打扮\n快些梳妆\n我们还要去四川的湖\n你和我一样\n都是诚实的人\n看不见回来的路\n我想我只能\n给你说这些话\n已经是我的全部\n我会在每个\n陌生的早晨\n唱一首温暖的歌\n管他时光流逝\n管他四季变换\n只要你还在我的北方\n后来在一个\n慌张的夜晚\n我找见了憔悴的人\n我想你一定\n也不能结婚\n岁月啊 那就这样吧",
+        "artist": "李玉刚",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.856Z",
+        "updatedAt": "2026-12-11T11:14:30.950Z",
+        "reviewedAt": "2026-12-11T11:14:30.950Z",
+        "language": "zh-CN",
+        "tags": [
+          "国风"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "guofeng",
+          "name": "国风",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-11-24",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-11-24"
+        ]
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "林俊杰",
+      "categoryName": "歌手：林俊杰",
+      "label": "歌手：林俊杰",
+      "question": {
+        "id": "lyrics-v4-008",
+        "type": "lyrics",
+        "categoryId": "pop",
+        "answer": "可惜没如果",
+        "aliases": [],
+        "body": "假如把犯得起的错\n能错的都错过\n应该还来得及去悔过\n假如没把一切说破\n那一场小风波 将一笑带过\n在感情面前 讲什么自我\n要得过且过 才好过\n全都怪我\n不该沉默时沉默 该勇敢时软弱\n如果不是我\n误会自己洒脱 让我们难过\n可当初的你 和现在的我\n假如重来过\n倘若那天\n把该说的话好好说\n该体谅的不执着\n如果那天我\n不受情绪挑拨\n你会怎么做\n那么多如果 可能如果我\n可惜没如果 只剩下结果\n如果早点了解\n那率性的你\n或者晚一点\n遇上成熟的我\n不过 oh\n全都怪我\n不该沉默时沉默 该勇敢时软弱\n如果不是我\n误会自己洒脱 让我们难过\n可当初的你 和现在的我\n假如重来过\n倘若那天\n把该说的话好好说\n该体谅的不执着\n如果那天我\n不受情绪挑拨\n你会怎么做\n那么多如果 可能如果我\n可惜没如果 没有你和我\n都怪我\n不该沉默时沉默 该勇敢时软弱\n如果不是我\n误会自己洒脱 让我们难过\n可当初的你 和现在的我\n假如重来过\n倘若那天\n把该说的话好好说\n该体谅的不执着\n如果那天我\n不受情绪挑拨\n你会怎么做\n那么多如果 可能如果我\n可惜没如果\n只剩下结果\n可惜没如果",
+        "artist": "林俊杰",
         "status": "reviewed",
         "version": 2,
         "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
         "demo": false,
         "language": "zh-CN",
         "tags": [
-          "国风"
+          "流行"
         ],
         "createdAt": "2026-12-11T19:55:57.175Z",
         "updatedAt": "2026-12-13T07:39:37Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-10-15",
+        "usedDate": "2026-11-15",
         "typeLabel": "猜歌词",
         "category": {
-          "id": "guofeng",
-          "name": "国风",
+          "id": "pop",
+          "name": "流行",
           "type": "lyrics"
         },
-        "usedDates": [],
+        "usedDates": [
+          "2026-11-15"
+        ],
         "isNew": false
       }
     },
     {
       "dimension": "artist",
-      "artist": "周深",
-      "categoryName": "歌手：周深",
-      "label": "歌手：周深",
+      "artist": "林俊杰、蔡卓妍",
+      "categoryName": "歌手：林俊杰、蔡卓妍",
+      "label": "歌手：林俊杰、蔡卓妍",
       "question": {
-        "id": "lyrics-v4-080",
+        "id": "lyrics-v4-009",
         "type": "lyrics",
-        "categoryId": "guofeng",
-        "answer": "大鱼",
+        "categoryId": "pop",
+        "answer": "小酒窝",
         "aliases": [],
-        "body": "海浪无声将夜幕深深淹没\n漫过天空尽头的角落\n大鱼在梦境的缝隙里游过\n凝望你沉睡的轮廓\n看海天一色 听风起雨落\n执子手吹散苍茫茫烟波\n大鱼的翅膀 已经太辽阔\n我松开时间的绳索\n怕你飞远去 怕你离我而去\n更怕你永远停留在这里\n每一滴泪水 都向你流淌去\n倒流进天空的海底\n海浪无声将夜幕深深淹没\n漫过天空尽头的角落\n大鱼在梦境的缝隙里游过\n凝望你沉睡的轮廓\n看海天一色 听风起雨落\n执子手吹散苍茫茫烟波\n大鱼的翅膀 已经太辽阔\n我松开时间的绳索\n看你飞远去 看你离我而去\n原来你生来就属于天际\n每一滴泪水 都向你流淌去\n倒流回最初的相遇",
-        "artist": "周深",
+        "body": "男：\n我还在寻找 一个依靠\n和一个拥抱\n谁替我祈祷 替我烦恼\n为我生气为我闹\n女：\n幸福开始有预兆\n缘分让我们慢慢紧靠\n然后孤单被吞没了\n无聊变得有话聊\n有变化了\n合：\n小酒窝 长睫毛\n是你最美的记号\n女：\n我每天睡不着\n想念你的微笑\n合：\n你不知道\n女：\n你对我\n合：\n多么重要\n女：\n有了你 生命完整得刚好\n合：\n小酒窝 长睫毛\n迷人得无可救药\n男：\n我放慢了步调\n感觉像是喝醉了\n合：\n终于找到 心有灵犀的美好\n一辈子暖暖的好\n我永远爱你到老\n女：\n幸福开始有预兆\n缘分让我们慢慢紧靠\n然后孤单被吞没了\n无聊变得有话聊\n有变化了\n合：\n小酒窝 长睫毛\n是你最美的记号\n女：\n我每天睡不着\n想念你的微笑\n合：\n你不知道\n女：\n你对我\n合：\n多么重要\n女：\n有了你 生命完整得刚好\n合：\n小酒窝 长睫毛\n迷人得无可救药\n男：\n我放慢了步调\n感觉像是喝醉了\n合：\n终于找到 心有灵犀的美好\n一辈子暖暖的好\n我永远爱你到老\n小酒窝 长睫毛\n迷人得无可救药\n男：\n我放慢了步调\n感觉像是喝醉了\n合：\n终于找到 心有灵犀的美好\n一辈子暖暖的好\n我永远爱你到老",
+        "artist": "林俊杰、蔡卓妍",
         "status": "reviewed",
         "version": 2,
         "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
         "demo": false,
         "language": "zh-CN",
         "tags": [
-          "国风"
+          "流行"
         ],
         "createdAt": "2026-12-11T19:55:57.175Z",
         "updatedAt": "2026-12-13T07:39:37Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "new",
-        "usedDate": null,
+        "pool": "old",
+        "usedDate": "2026-10-14",
         "typeLabel": "猜歌词",
         "category": {
-          "id": "guofeng",
-          "name": "国风",
+          "id": "pop",
+          "name": "流行",
           "type": "lyrics"
         },
-        "usedDates": [],
+        "usedDates": [
+          "2026-10-14"
+        ],
         "isNew": false
+      }
+    },
+    {
+      "dimension": "artist",
+      "artist": "水木年华",
+      "categoryName": "歌手：水木年华",
+      "label": "歌手：水木年华",
+      "question": {
+        "id": "lyrics-v4-031",
+        "type": "lyrics",
+        "categoryId": "folk",
+        "answer": "一生有你",
+        "aliases": [],
+        "body": "徘徊着的\n在路上的\n你要走吗\nVia via\n易碎的\n骄傲着\n那也曾是我的模样\n沸腾着的\n不安着的\n你要去哪\nVia via\n谜一样的\n沉默着的\n故事你真的\n在听吗\n我曾经跨过山和大海\n也穿过人山人海\n我曾经拥有着的一切\n转眼都飘散如烟\n我曾经失落失望\n失掉所有方向\n直到看见平凡\n才是唯一的答案\n当你仍然\n还在幻想\n你的明天\nVia via\n她会好吗\n还是更烂\n对我而言\n是另一天\n我曾经毁了我的一切\n只想永远地离开\n我曾经堕入无边黑暗\n想挣扎无法自拔\n我曾经像你像他\n像那野草野花\n绝望着\n也渴望着\n也哭也笑平凡着\nwooh\nyeah\nla mo\nza so\n向前走\n就这么走\n就算你被给过什么\n向前走\n就这么走\n就算你被夺走什么\n向前走\n就这么走\n就算会错过什么\n向前走\n就这么走\n就算会\n我曾经跨过山和大海\n也穿过人山人海\n我曾经拥有着的一切\n转眼都飘散如烟\n我曾经失落失望\n失掉所有方向\n直到看见平凡\n才是唯一的答案\n我曾经毁了我的一切\n只想永远地离开\n我曾经堕入无边黑暗\n想挣扎无法自拔\n我曾经像你像他\n像那野草野花\n绝望着\n渴望着\n也哭也笑的平凡着\n我曾经跨过山和大海\n也穿过人山人海\n我曾经问遍整个世界\n从来没得到答案\n我不过像你像他\n像那野草野花\n冥冥中\n这是我\n唯一要走的路啊\n时间无言\n如此这般\n明天已在hia hia\n风吹过的\n路依然远\n你的故事讲到了哪",
+        "artist": "水木年华",
+        "status": "reviewed",
+        "version": 1,
+        "source": "歌曲公开资料；题面为原创线索，未引用原词；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:10.855Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "language": "zh-CN",
+        "tags": [
+          "民谣"
+        ],
+        "typeLabel": "猜歌词",
+        "category": {
+          "id": "folk",
+          "name": "民谣",
+          "type": "lyrics"
+        },
+        "isNew": false,
+        "publishedDate": "2026-12-11",
+        "pool": "old",
+        "demo": false,
+        "usedDates": [
+          "2026-12-11"
+        ]
       }
     }
   ]
