@@ -959,17 +959,19 @@
         "摇滚"
       ],
       "createdAt": "2026-12-11T19:55:57.175Z",
-      "updatedAt": "2026-12-13T07:39:37Z",
+      "updatedAt": "2026-12-15T11:13:39.265Z",
       "reviewedAt": "2026-12-11T19:55:57.175Z",
-      "pool": "new",
-      "usedDate": null,
+      "pool": "old",
+      "usedDate": "2026-12-15",
       "typeLabel": "猜歌词",
       "category": {
         "id": "rock",
         "name": "摇滚",
         "type": "lyrics"
       },
-      "usedDates": [],
+      "usedDates": [
+        "2026-12-15"
+      ],
       "isNew": false
     },
     {

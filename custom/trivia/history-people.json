@@ -3782,17 +3782,19 @@
       "source": "https://wapbaike.baidu.com/item/%E5%90%B4%E5%B9%BF/12096；百度百科；核验 2026-12-12",
       "demo": false,
       "createdAt": "2026-12-11T19:55:57.175Z",
-      "updatedAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-15T11:13:39.256Z",
       "reviewedAt": "2026-12-11T19:55:57.175Z",
-      "pool": "new",
-      "usedDate": null,
+      "pool": "old",
+      "usedDate": "2026-12-15",
       "typeLabel": "猜百科",
       "category": {
         "id": "history-people",
         "name": "历史与人物",
         "type": "trivia"
       },
-      "usedDates": [],
+      "usedDates": [
+        "2026-12-15"
+      ],
       "isNew": false
     },
     {

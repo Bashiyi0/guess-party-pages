@@ -1,7 +1,66 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 65,
+  "days": 66,
   "history": [
+    {
+      "date": "2026-12-15",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-931",
+          "type": "trivia",
+          "categoryId": "history-people",
+          "answer": "吴广",
+          "aliases": [],
+          "body": "字叔，秦朝阳夏（今河南太康）人，秦末农民起义领袖。司马迁在《史记》中评价这位人物“素爱人，士卒多为用者”。这位人物作为秦末农民起义首义领袖的历史地位，得到后世的广泛认可。它在相关历史叙述中经常被提及，后世对它的评价并不完全一致。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E5%90%B4%E5%B9%BF/12096；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "history-people",
+            "name": "历史与人物",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-15"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-144",
+          "type": "lyrics",
+          "categoryId": "rock",
+          "answer": "杀死那个石家庄人",
+          "aliases": [],
+          "body": "傍晚6 点下班 换掉药厂的衣裳\n妻子在熬粥 我去喝几瓶啤酒\n如此生活30 年 直到大厦崩塌\n云层深处的黑暗啊\n淹没心底的景观\n在八角柜台 疯狂的人民商场\n用一张假钞 买一把假枪\n保卫她的生活 直到大厦崩塌\n夜幕覆盖华北平原\n忧伤浸透她的脸\n河北师大附中 乒乓少年背向我\n沉默的注视 无法离开的教室\n生活在经验里 直到大厦崩塌\n一万匹脱缰的马 在他脑海中奔跑\n如此生活30 年 直到大厦崩塌\n一万匹脱缰的马\n在他脑海中奔跑\n如此生活30 年 直到大厦崩塌\n云层深处的黑暗啊\n淹没心底的景观",
+          "artist": "万能青年旅店",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "摇滚"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-13T07:39:37Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "rock",
+            "name": "摇滚",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-15"
+        }
+      }
+    },
     {
       "date": "2026-12-14",
       "types": {
