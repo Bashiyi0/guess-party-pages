@@ -6,7 +6,7 @@
     "name": "历史与人物",
     "type": "trivia"
   },
-  "count": 11,
+  "count": 12,
   "questions": [
     {
       "id": "trivia-mozart",
@@ -308,6 +308,34 @@
       "usedDates": [
         "2026-10-11"
       ]
+    },
+    {
+      "id": "trivia-v6-338",
+      "type": "trivia",
+      "categoryId": "history-people",
+      "answer": "袁世凯",
+      "aliases": [],
+      "body": "字慰亭，又作慰廷，号容庵、洗心亭主人，汉族，河南项城（今河南省周口市项城市）人，人称“袁项城”。中国近代史上著名政治、军事人物，北洋军阀领袖。学界对这位人物评价分歧明显。早期多全盘否定，视其为窃国大盗、阴谋家；后来部分学者肯定其改革贡献，但指出其局限；另有翻案观点受到批评；主流主张辩证看待，反对全盘否定也反对刻意拔高",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E8%A2%81%E4%B8%96%E5%87%AF/225928；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-16T07:39:36.056Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-16",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "history-people",
+        "name": "历史与人物",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-16"
+      ],
+      "isNew": false
     },
     {
       "id": "trivia-v6-931",

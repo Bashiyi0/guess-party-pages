@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-15T11:13:39.265Z",
+  "generatedAt": "2026-12-14T12:46:35.622Z",
   "questionCount": 1400,
   "pool": {
-    "new": 1277,
-    "old": 122,
+    "new": 1275,
+    "old": 124,
     "scheduled": 180,
     "archived": 1
   },
@@ -12,7 +12,7 @@
     "trivia": 1199,
     "lyrics": 200
   },
-  "historyDays": 66,
+  "historyDays": 67,
   "scheduleDays": 90,
   "files": {
     "daily": "daily.json",

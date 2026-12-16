@@ -10,25 +10,24 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-v4-001",
+        "id": "trivia-v4-006",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "火锅",
+        "answer": "兰州拉面",
         "aliases": [
-          "麻辣火锅",
-          "打边炉"
+          "兰州牛肉面"
         ],
-        "body": "起源于川渝地区的码头饮食，把毛肚、黄喉等食材放进桌中央的滚汤里边煮边吃，鸳鸯锅可同时容纳两种汤底。重庆老店至今仍用九宫格分格烫煮，不同格子火候不同。牛油锅底用豆瓣、花椒和干辣椒炒香，毛肚讲究七上八下，蘸料常用香油蒜泥，成都和重庆的味型也有差异。从造型可分为设烟筒和不设烟筒两类，规格分为大、中、小号等。",
+        "body": "一碗正宗的拉面讲究一清二白三红四绿五黄，清汤、白萝卜、红油、香菜和筋道面条缺一不可。面条可拉出毛细、二细、韭叶、大宽等多种粗细。汤底用牛肉、牛骨和香料久熬，辣油用辣椒面泼热油，面条现拉现煮；本地人常把它当早餐，配一碟牛肉和小菜。其汤色清气香，萝卜片洁白，辣椒油鲜红，配菜翠绿，面条柔滑透黄，形成独特的风味。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%81%AB%E9%94%85/274015；百度百科；核验 2026-12-12",
+        "source": "https://wapbaike.baidu.com/item/%E5%85%B0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2/346879；百度百科；核验 2026-12-12",
         "demo": false,
         "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.373Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-12-07",
+        "usedDate": "2026-10-23",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
@@ -36,7 +35,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-12-07"
+          "2026-10-23"
         ],
         "isNew": false
       }
@@ -47,18 +46,18 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-017",
+        "id": "trivia-v4-011",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "鲸鲨",
+        "answer": "长颈鹿",
         "aliases": [
-          "鲸鲨"
+          "麒麟鹿"
         ],
-        "body": "现存体型最大的鱼类，虽然名字里有鲸，却用鳃呼吸，以浮游生物和小鱼为食，身上布满斑点。性格温和，潜水员可在特定海域与它同游。滤食时张开大嘴，让浮游生物随海水进入鳃耙，体长可达十余米。别名豆腐鲨、大憨鲨、鲸鲛，它体表呈灰褐色或青褐色，具有许多黄色斑点和横纹。头平扁而宽，尾细小，每侧具2行纵行皮嵴。其通常体长为10米左右，最大可达20米，体重大于5000千克，是世界上最大的鱼类。它们的生长周期缓慢，在30岁左右达到性成熟，平均寿命为70~80岁。",
+        "body": "生活在非洲稀树草原，靠极长的脖子够到金合欢树冠，舌头呈蓝紫色，是现存最高的陆生动物。喝水时要大幅叉开前腿，脖子才能降到地面。睡眠时间很短，站着也能打盹，幼崽出生时就从近两米高处落地。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%B2%B8%E9%B2%A8/8456；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E9%95%BF%E9%A2%88%E9%B9%BF/618417；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -69,11 +68,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-24",
+        "publishedDate": "2026-10-20",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-24"
+          "2026-10-20"
         ]
       }
     },
@@ -83,21 +82,22 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-v4-026",
+        "id": "trivia-everest",
         "type": "trivia",
-        "categoryId": "geo-landmarks",
-        "answer": "兵马俑",
+        "answer": "珠穆朗玛峰",
         "aliases": [
-          "秦始皇兵马俑"
+          "珠峰",
+          "圣母峰"
         ],
-        "body": "陕西临潼的秦始皇陵陪葬坑，陶制士兵、战马和战车排成军阵，1974 年村民打井时发现。不同陶俑的发式、胡须和铠甲细节各不相同。出土时彩绘多已脱落，修复工作仍在继续，一号坑规模最大。1974年3月发现，三坑共出土陶俑、陶马约8000件。",
+        "body": "这座山峰位于中国与尼泊尔边界，是地球海拔最高峰；2020 年中尼联合公布其雪面高程为 8848.86 米。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%85%B5%E9%A9%AC%E4%BF%91/60649；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.851Z",
+        "source": "https://www.britannica.com/place/Mount-Everest；2020 中尼联合测量 8848.86 米；核验 2026-12-07",
+        "createdAt": "2026-12-06T17:48:09.782Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "geo-landmarks",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
@@ -105,11 +105,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-10",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-19"
+          "2026-11-10"
         ]
       }
     },
@@ -119,34 +119,32 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-v4-031",
+        "id": "trivia-v6-931",
         "type": "trivia",
         "categoryId": "history-people",
-        "answer": "李白",
-        "aliases": [
-          "青莲居士"
-        ],
-        "body": "唐代诗人，号自号居士，诗风豪放飘逸，写下《将进酒》《蜀道难》等名篇，被后人称为诗仙。他曾供奉翰林，后来漫游各地，晚年投靠族叔李阳冰。诗中有大量饮酒、月亮和山川意象，与杜甫并称李杜。其出生地有蜀郡绵州昌隆县、西域碎叶等说法，祖籍陇西成纪，也有山东人之说，一说为李暠九世孙。杜甫曾评价其“笔落惊风雨，诗成泣鬼神”，其不羁的人格特质与极高的文学造诣，成为中国古典文化中极具代表性的符号之一。",
+        "answer": "吴广",
+        "aliases": [],
+        "body": "字叔，秦朝阳夏（今河南太康）人，秦末农民起义领袖。司马迁在《史记》中评价这位人物“素爱人，士卒多为用者”。这位人物作为秦末农民起义首义领袖的历史地位，得到后世的广泛认可。它在相关历史叙述中经常被提及，后世对它的评价并不完全一致。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E6%9D%8E%E7%99%BD/1043；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.851Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "source": "https://wapbaike.baidu.com/item/%E5%90%B4%E5%B9%BF/12096；百度百科；核验 2026-12-12",
+        "demo": false,
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-15T11:13:39.256Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-15",
         "typeLabel": "猜百科",
         "category": {
           "id": "history-people",
           "name": "历史与人物",
           "type": "trivia"
         },
-        "isNew": false,
-        "publishedDate": "2026-11-13",
-        "pool": "old",
-        "demo": false,
         "usedDates": [
-          "2026-11-13"
-        ]
+          "2026-12-15"
+        ],
+        "isNew": false
       }
     },
     {
@@ -155,18 +153,18 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-v4-040",
+        "id": "trivia-v4-041",
         "type": "trivia",
         "categoryId": "science-tech",
-        "answer": "疫苗",
+        "answer": "黑洞",
         "aliases": [
-          "疫苗"
+          "黑洞"
         ],
-        "body": "用减毒或灭活的病原体刺激免疫系统，让身体提前产生抗体，牛痘接种是早期成功例子，天花的消灭靠它。按工艺可分减毒、灭活和亚单位等类型，接种后可能有短暂反应。群体接种能形成免疫屏障，冷链运输影响效果，天花已在全球消灭。据估计，免疫接种每年能避免200万至300万例因白喉、破伤风、百日咳和麻疹导致的死亡。",
+        "body": "引力强到连光也无法逃逸的天体，边界叫事件视界，2019 年人类首次拍到它的照片。它周围的吸积盘会发光，引力波探测器也观测到天体合并。恒星级和超大质量类型成因不同，银河系中心有一颗超大质量天体。2026年2月9日，中国“天关”卫星在巡天中捕捉到一个异常X射线源",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%96%AB%E8%8B%97/784976；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E9%BB%91%E6%B4%9E/10952；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -177,11 +175,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-11",
+        "publishedDate": "2026-11-30",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-11"
+          "2026-11-30"
         ]
       }
     },
@@ -228,19 +226,18 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-060",
+        "id": "trivia-v4-054",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "哆啦A梦",
+        "answer": "泰坦尼克号",
         "aliases": [
-          "机器猫",
-          "叮当猫"
+          "铁达尼号"
         ],
-        "body": "日本动漫角色，来自未来的蓝色猫型机器人，四次元口袋里有竹蜻蜓、任意门和翻译魔芋。作者藤子·F·不二雄，动画主题曲传唱度很高。大雄、静香、胖虎和小夫是固定伙伴，道具多来自未来，剧场版每年上映。",
+        "body": "1997 年电影，豪华邮轮处女航撞上冰山沉没，杰克和露丝在船上相爱，结尾留下海洋之心。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱。真实沉船 1985 年被发现，残骸正在被微生物侵蚀，杰克和露丝是虚构人物。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%93%86%E5%95%A6A%E6%A2%A6/185384；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7/6162581；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -251,11 +248,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-17",
+        "publishedDate": "2026-12-04",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-17"
+          "2026-12-04"
         ]
       }
     },
@@ -265,18 +262,18 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v4-067",
+        "id": "trivia-v4-066",
         "type": "trivia",
         "categoryId": "sports",
-        "answer": "围棋",
+        "answer": "马拉松",
         "aliases": [
-          "围棋"
+          "马拉松"
         ],
-        "body": "在十九乘十九的棋盘上黑白交替落子，围地多者获胜，起源于中国，AlphaGo 曾击败顶尖棋手。中日韩都有职业联赛，棋手按段位分级。布局、定式、官子构成完整理论，AI 改变了训练方式，让子棋用于教学。它是中华民族发明的迄今最久远、最复杂的智力博弈活动之一。南北朝时经朝鲜半岛传入日本，流传到欧美各国。因黑方有先手优势，故规定局终时黑方要贴目给白方。中日韩等不同国家制定的竞赛规则略有不同。",
+        "body": "长跑比赛，距离四十二点一九五公里，源于古希腊士兵报捷的传说，现代赛事常在城市道路举行。现代赛事常设补给站和关门时间，完赛奖牌是纪念。城市赛道会影响交通，志愿者服务很重要，世界纪录不断刷新。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%9B%B4%E6%A3%8B/111288；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E9%A9%AC%E6%8B%89%E6%9D%BE/18579；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -287,11 +284,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-12-10",
+        "publishedDate": "2026-10-25",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-12-10"
+          "2026-10-25"
         ]
       }
     }

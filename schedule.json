@@ -1,47 +1,8 @@
 {
   "schema": 1,
   "timezone": "Asia/Shanghai",
-  "unlockedThrough": "2026-12-15",
+  "unlockedThrough": "2026-12-16",
   "entries": [
-    {
-      "date": "2026-12-15",
-      "trivia": {
-        "id": "trivia-v6-931",
-        "type": "trivia",
-        "categoryId": "history-people",
-        "category": {
-          "id": "history-people",
-          "name": "历史与人物",
-          "type": "trivia"
-        },
-        "answer": "吴广",
-        "aliases": [],
-        "body": "字叔，秦朝阳夏（今河南太康）人，秦末农民起义领袖。司马迁在《史记》中评价这位人物“素爱人，士卒多为用者”。这位人物作为秦末农民起义首义领袖的历史地位，得到后世的广泛认可。它在相关历史叙述中经常被提及，后世对它的评价并不完全一致。",
-        "artist": "",
-        "typeLabel": "猜百科",
-        "version": 1
-      },
-      "lyrics": {
-        "id": "lyrics-v4-144",
-        "type": "lyrics",
-        "categoryId": "rock",
-        "category": {
-          "id": "rock",
-          "name": "摇滚",
-          "type": "lyrics"
-        },
-        "answer": "杀死那个石家庄人",
-        "aliases": [],
-        "body": "傍晚6 点下班 换掉药厂的衣裳\n妻子在熬粥 我去喝几瓶啤酒\n如此生活30 年 直到大厦崩塌\n云层深处的黑暗啊\n淹没心底的景观\n在八角柜台 疯狂的人民商场\n用一张假钞 买一把假枪\n保卫她的生活 直到大厦崩塌\n夜幕覆盖华北平原\n忧伤浸透她的脸\n河北师大附中 乒乓少年背向我\n沉默的注视 无法离开的教室\n生活在经验里 直到大厦崩塌\n一万匹脱缰的马 在他脑海中奔跑\n如此生活30 年 直到大厦崩塌\n一万匹脱缰的马\n在他脑海中奔跑\n如此生活30 年 直到大厦崩塌\n云层深处的黑暗啊\n淹没心底的景观",
-        "artist": "万能青年旅店",
-        "language": "zh-CN",
-        "tags": [
-          "摇滚"
-        ],
-        "typeLabel": "猜歌词",
-        "version": 2
-      }
-    },
     {
       "date": "2026-12-16",
       "trivia": {
@@ -3536,7 +3497,46 @@
         "typeLabel": "猜歌词",
         "version": 2
       }
+    },
+    {
+      "date": "2027-03-15",
+      "trivia": {
+        "id": "trivia-v6-551",
+        "type": "trivia",
+        "categoryId": "literature-folklore",
+        "category": {
+          "id": "literature-folklore",
+          "name": "文学与民俗",
+          "type": "trivia"
+        },
+        "answer": "东周列国志",
+        "aliases": [],
+        "body": "明末冯梦龙著、清代蔡元放改编的长篇历史演义小说，最终成书于清乾隆年间。该书详细展现了当时上层建筑领域的复杂斗争而值得一读，但未涉及同期社会经济基础变化是其缺憾。它在相关作品或民俗活动中经常出现，不同地区的版本略有差异。",
+        "artist": "",
+        "typeLabel": "猜百科",
+        "version": 1
+      },
+      "lyrics": {
+        "id": "lyrics-v4-108",
+        "type": "lyrics",
+        "categoryId": "pop",
+        "category": {
+          "id": "pop",
+          "name": "流行",
+          "type": "lyrics"
+        },
+        "answer": "等你下课",
+        "aliases": [],
+        "body": "Jay：你住的 巷子里\n我租了一间公寓\n为了想与你不期而遇\n高中三年 我为什么\n为什么不好好读书\n没考上跟你一样的大学\n我找了份工作\n离你宿舍很近\n当我开始学会做蛋饼\n才发现你 不吃早餐\n喔 你又擦肩而过\n你耳机听什么\n能不能告诉我\n合：躺在你学校的操场看星空\n教室里的灯还亮着你没走\n记得 我写给你的情书\n都什么年代了\n到现在我还在写着\n总有一天总有一年会发现\n有人默默的陪在你的身边\n也许 我不该在你的世界\n当你收到情书\n也代表我已经走远\nGary：学校旁 的广场\n我在这等钟声响\n等你下课一起走好吗\nJay：弹着琴 唱你爱的歌\n暗恋一点都不痛苦\nGary：一点都不痛苦\nJay：痛苦的是你\n合：根本没看我\nJay：我唱这么走心\nGary：这么走心\nJay：却走不进你心里\nGary：进你心里\nJay：在人来人往\n合：找寻着你 守护着你\n不求结局\n合：喔\nGary：你又擦肩\n合：而过\nJay：我唱告白气球\n终于你回了头\n合：躺在你学校的操场看星空\n教室里的灯还亮着你没走\n记得 我写给你的情书\n都什么年代了\n到现在我还在写着\n总有一天总有一年会发现\n有人默默的陪在你的身边\n也许 我不该在你的世界\n当你收到情书\n也代表我已经走远",
+        "artist": "周杰伦",
+        "language": "zh-CN",
+        "tags": [
+          "流行"
+        ],
+        "typeLabel": "猜歌词",
+        "version": 2
+      }
     }
   ],
-  "generatedAt": "2026-12-15T11:36:13.449Z"
+  "generatedAt": "2026-12-16T07:39:35.619Z"
 }

@@ -21,7 +21,7 @@
     {
       "id": "history-people",
       "name": "历史与人物",
-      "count": 11,
+      "count": 12,
       "file": "custom/trivia/history-people.json"
     },
     {
@@ -65,7 +65,7 @@
     {
       "id": "folk",
       "name": "民谣",
-      "count": 10,
+      "count": 11,
       "file": "custom/lyrics/folk.json"
     },
     {
