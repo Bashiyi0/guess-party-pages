@@ -1,7 +1,66 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 67,
+  "days": 68,
   "history": [
+    {
+      "date": "2026-12-17",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-688",
+          "type": "trivia",
+          "categoryId": "screen-anime-games",
+          "answer": "蜡笔小新",
+          "aliases": [],
+          "body": "日本漫画家臼井仪人创作的搞笑漫画，1990年8月起在《weekly漫画action》连载，1992年改编为同名电视动画并在朝日电视台播出。作品以埼玉县春日部市为背景，描绘就读双叶幼稚园的5岁男孩野原新之助与家人的日常生活，通过童言无忌展现社会百态与家庭温情。主角家庭起初与父母组成三人家庭，从小房子搬入两层平房，后经历煤气爆炸暂居鸡飞狗跳庄，最终搬回原址，并陆续收养小狗小白和迎来妹妹野原向日葵。臼井仪人根据自身育儿观察创作，家庭设定反映日本90年代中产阶级“核家庭”现象。漫画初期定位成人青年向，动画化后调整为全年龄向风格，长期占据日本动画收视率前十。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E8%9C%A1%E7%AC%94%E5%B0%8F%E6%96%B0/29538；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "screen-anime-games",
+            "name": "影视、动漫与游戏",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-17"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-103",
+          "type": "lyrics",
+          "categoryId": "pop",
+          "answer": "一路向北",
+          "aliases": [],
+          "body": "后视镜里的世界\n越来越远的道别\n你转身向背 侧脸还是很美\n我用眼光去追 竟听见你的泪\n在车窗外面徘徊 是我错失的机会\n你站的方位 跟我中间隔着泪\n街景一直在后退\n你的崩溃在窗外零碎\n我一路向北 离开有你的季节\n你说你好累 已无法再爱上谁\n风在山路吹\n过往的画面全都是我不对\n细数惭愧 我伤你几回\n后视镜里的世界 越来越远的道别\n你转身向背 侧脸还是很美\n我用眼光去追 竟听见你的泪\n在车窗外面徘徊 是我错失的机会\n你站的方位 跟我中间隔着泪\n街景一直在后退\n你的崩溃在窗外零碎\n我一路向北 离开有你的季节\n你说你好累 已无法再爱上谁\n风在山路吹\n过往的画面全都是我不对\n细数惭愧 我伤你几回\n我一路向北 离开有你的季节\n方向盘周围 回转着我的后悔\n我加速超越\n却甩不掉紧紧跟随的伤悲\n细数惭愧我 伤你几回\n停止狼狈就 让错纯粹",
+          "artist": "周杰伦",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "流行"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-13T07:39:37Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "pop",
+            "name": "流行",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-17"
+        }
+      }
+    },
     {
       "date": "2026-12-16",
       "types": {

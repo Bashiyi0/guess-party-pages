@@ -1,7 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 67,
+  "days": 68,
   "dates": [
+    {
+      "date": "2026-12-17",
+      "trivia": "trivia-v6-688",
+      "lyrics": "lyrics-v4-103"
+    },
     {
       "date": "2026-12-16",
       "trivia": "trivia-v6-338",

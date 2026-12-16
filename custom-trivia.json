@@ -10,24 +10,24 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-v4-006",
+        "id": "trivia-v4-008",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "兰州拉面",
+        "answer": "茶叶蛋",
         "aliases": [
-          "兰州牛肉面"
+          "茶蛋"
         ],
-        "body": "一碗正宗的拉面讲究一清二白三红四绿五黄，清汤、白萝卜、红油、香菜和筋道面条缺一不可。面条可拉出毛细、二细、韭叶、大宽等多种粗细。汤底用牛肉、牛骨和香料久熬，辣油用辣椒面泼热油，面条现拉现煮；本地人常把它当早餐，配一碟牛肉和小菜。其汤色清气香，萝卜片洁白，辣椒油鲜红，配菜翠绿，面条柔滑透黄，形成独特的风味。",
+        "body": "把鸡蛋煮熟后敲出裂纹，放进酱油、茶叶和八角桂皮熬成的卤汁里慢煮浸泡，越煮越入味。卤汁可以反复使用，泡一夜后花纹和味道更明显。卤汁里加冰糖、生抽和老抽上色，蛋壳敲得越均匀越容易入味；火车站和便利店常把它当热食早餐，冷却后再加热风味更浓。历史记载可追溯至北宋《东京梦华录》中的“煑卵”及明代《多能鄙事》腌渍禽蛋之法，现代工艺定型于清代。制作时需选用耐泡红茶以保证色泽，闽北岩茶、正山小种因单宁含量高可有效去除蛋腥味。关键工艺包括蛋壳裂纹处理、香料配比及文火慢煨后隔夜浸泡。部分现代创新做法加入咖啡粉、香茅草或采用低温慢煮工艺制成溏心口味。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%85%B0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2/346879；百度百科；核验 2026-12-12",
+        "source": "https://wapbaike.baidu.com/item/%E8%8C%B6%E5%8F%B6%E8%9B%8B/253959；百度百科；核验 2026-12-12",
         "demo": false,
         "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-11T19:55:57.373Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-10-23",
+        "usedDate": "2026-10-22",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
@@ -35,7 +35,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-10-23"
+          "2026-10-22"
         ],
         "isNew": false
       }
@@ -46,18 +46,18 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-011",
+        "id": "trivia-v4-013",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "长颈鹿",
+        "answer": "蜜蜂",
         "aliases": [
-          "麒麟鹿"
+          "蜜蜂"
         ],
-        "body": "生活在非洲稀树草原，靠极长的脖子够到金合欢树冠，舌头呈蓝紫色，是现存最高的陆生动物。喝水时要大幅叉开前腿，脖子才能降到地面。睡眠时间很短，站着也能打盹，幼崽出生时就从近两米高处落地。",
+        "body": "群居昆虫，工蜂采回花蜜和花粉，用摇摆舞告诉同伴蜜源方向，授粉让许多农作物结果。一个蜂群通常有一只蜂王、少量雄蜂和大量工蜂。工蜂的舞蹈角度能指示蜜源方向，摇尾时间表示距离，蜂王专司产卵。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%95%BF%E9%A2%88%E9%B9%BF/618417；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E8%9C%9C%E8%9C%82/37730；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -68,11 +68,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-20",
+        "publishedDate": "2026-11-24",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-20"
+          "2026-11-24"
         ]
       }
     },
@@ -82,22 +82,21 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-everest",
+        "id": "trivia-v4-021",
         "type": "trivia",
-        "answer": "珠穆朗玛峰",
+        "categoryId": "geo-landmarks",
+        "answer": "金字塔",
         "aliases": [
-          "珠峰",
-          "圣母峰"
+          "埃及金字塔"
         ],
-        "body": "这座山峰位于中国与尼泊尔边界，是地球海拔最高峰；2020 年中尼联合公布其雪面高程为 8848.86 米。",
+        "body": "古埃及法老陵墓，用巨石垒成四面锥体，吉萨的胡夫那座最高，内部有甬道和墓室。巨型建筑内部温度相对稳定，石块之间贴合紧密。塔身原本覆盖光滑石灰岩，后来多被取走，入口和通道设计精巧。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://www.britannica.com/place/Mount-Everest；2020 中尼联合测量 8848.86 米；核验 2026-12-07",
-        "createdAt": "2026-12-06T17:48:09.782Z",
+        "source": "https://wapbaike.baidu.com/item/%E9%87%91%E5%AD%97%E5%A1%94/2608533；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "geo-landmarks",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
@@ -105,11 +104,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-11-20",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-10"
+          "2026-11-20"
         ]
       }
     },
@@ -119,32 +118,34 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-v6-931",
+        "id": "trivia-v4-029",
         "type": "trivia",
         "categoryId": "history-people",
-        "answer": "吴广",
-        "aliases": [],
-        "body": "字叔，秦朝阳夏（今河南太康）人，秦末农民起义领袖。司马迁在《史记》中评价这位人物“素爱人，士卒多为用者”。这位人物作为秦末农民起义首义领袖的历史地位，得到后世的广泛认可。它在相关历史叙述中经常被提及，后世对它的评价并不完全一致。",
+        "answer": "秦始皇",
+        "aliases": [
+          "嬴政"
+        ],
+        "body": "战国末年的秦王，先后灭掉六国，建立中国第一个中央集权王朝，统一文字、货币和度量衡。他修驰道、筑长城，也因焚书坑儒和严刑峻法受批评。陵墓在骊山，兵马俑只是陪葬坑之一，统一后推行郡县制。是中国古代政治家、战略家、改革家，中国历史上第一个专制主义中央集权朝代——秦朝的建立者，中国第一个自称“皇帝”的君主。公元前221年，完成统一，自称“始皇帝”。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%90%B4%E5%B9%BF/12096；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-15T11:13:39.256Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-12-15",
+        "source": "https://wapbaike.baidu.com/item/%E7%A7%A6%E5%A7%8B%E7%9A%87/6164；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "history-people",
           "name": "历史与人物",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-12-01",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-12-15"
-        ],
-        "isNew": false
+          "2026-12-01"
+        ]
       }
     },
     {
@@ -153,18 +154,18 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-v4-041",
+        "id": "trivia-v4-042",
         "type": "trivia",
         "categoryId": "science-tech",
-        "answer": "黑洞",
+        "answer": "光合作用",
         "aliases": [
-          "黑洞"
+          "光合作用"
         ],
-        "body": "引力强到连光也无法逃逸的天体，边界叫事件视界，2019 年人类首次拍到它的照片。它周围的吸积盘会发光，引力波探测器也观测到天体合并。恒星级和超大质量类型成因不同，银河系中心有一颗超大质量天体。2026年2月9日，中国“天关”卫星在巡天中捕捉到一个异常X射线源",
+        "body": "绿色植物在叶绿体里利用光能，把二氧化碳和水合成有机物，同时释放氧气，是食物链的基础。叶绿素吸收红光和蓝紫光，反射绿光，所以叶子看起来是绿色。光反应和暗反应分工完成，氧气来自水的分解。暗反应则利用这些能量将二氧化碳固定为稳定的有机物。整个过程涉及光吸收、电子传递、光合磷酸化、碳同化等重要反应步骤，展现了生命体精妙的能量转换能力。它不仅是自然界能量转换的起点，将太阳能持续输入到生态系统中，同时也承担着调节大气组分的重要功能，通过吸收二氧化碳和释放氧气，有力地维持了地球大气中碳与氧的动态平衡。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%BB%91%E6%B4%9E/10952；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8/24205；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -175,11 +176,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-30",
+        "publishedDate": "2026-11-23",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-30"
+          "2026-11-23"
         ]
       }
     },
@@ -189,20 +190,19 @@
       "categoryName": "文学与民俗",
       "label": "文学与民俗",
       "question": {
-        "id": "trivia-spring-festival",
+        "id": "trivia-v4-051",
         "type": "trivia",
         "categoryId": "literature-folklore",
-        "answer": "春节",
+        "answer": "白蛇传",
         "aliases": [
-          "农历新年",
-          "过年"
+          "白娘子"
         ],
-        "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
+        "body": "修炼千年的白蛇化身为白素贞，与许仙相爱，法海把她压在雷峰塔下，端午雄黄酒让她现形。故事发生在杭州西湖，断桥相会是经典场景。法海、雷峰塔和雄黄酒构成冲突，青蛇是重要配角，端午习俗因此入戏。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
-        "createdAt": "2026-12-07T13:16:29.994Z",
+        "source": "https://wapbaike.baidu.com/item/%E7%99%BD%E8%9B%87%E4%BC%A0/17510；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
@@ -212,11 +212,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-27",
+        "publishedDate": "2026-11-05",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-27"
+          "2026-11-05"
         ]
       }
     },
@@ -226,34 +226,34 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-054",
+        "id": "trivia-v4-089",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "泰坦尼克号",
+        "answer": "我的世界",
         "aliases": [
-          "铁达尼号"
+          "Minecraft"
         ],
-        "body": "1997 年电影，豪华邮轮处女航撞上冰山沉没，杰克和露丝在船上相爱，结尾留下海洋之心。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱。真实沉船 1985 年被发现，残骸正在被微生物侵蚀，杰克和露丝是虚构人物。",
+        "body": "沙盒游戏，用方块搭建世界，玩家可生存、挖矿、合成，夜晚要提防会爆炸的苦力怕。游戏有生存和创造模式，红石系统可搭逻辑电路。游戏有生存和创造模式，红石系统可搭逻辑电路；模组和服务器让玩法持续扩展，下界和末地是不同维度，村民可交易。游戏由MojangStudios维护，现隶属于微软Xbox游戏工作室。游戏最初于2009年5月17日作为Classic版本发布，并于2011年11月18日发布Java正式版。Switch2版2026年10月27日发售。游戏平台囊括桌面设备、移动设备和游戏主机。中国版于2016年5月20日在中国大陆运营，由网易游戏代理。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7/6162581；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.852Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "source": "https://wapbaike.baidu.com/item/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C/6036091；百度百科；核验 2026-12-12",
+        "demo": false,
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-12T20:20:23.951Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-13",
         "typeLabel": "猜百科",
         "category": {
           "id": "screen-anime-games",
           "name": "影视、动漫与游戏",
           "type": "trivia"
         },
-        "isNew": false,
-        "publishedDate": "2026-12-04",
-        "pool": "old",
-        "demo": false,
         "usedDates": [
-          "2026-12-04"
-        ]
+          "2026-12-13"
+        ],
+        "isNew": false
       }
     },
     {
@@ -262,18 +262,18 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v4-066",
+        "id": "trivia-v4-070",
         "type": "trivia",
         "categoryId": "sports",
-        "answer": "马拉松",
+        "answer": "滑板",
         "aliases": [
-          "马拉松"
+          "滑板"
         ],
-        "body": "长跑比赛，距离四十二点一九五公里，源于古希腊士兵报捷的传说，现代赛事常在城市道路举行。现代赛事常设补给站和关门时间，完赛奖牌是纪念。城市赛道会影响交通，志愿者服务很重要，世界纪录不断刷新。",
+        "body": "踩带轮子的板在街道或碗池做动作，2020 东京奥运会首次成为正式项目，分街式和公园赛。街式赛利用栏杆和台阶，公园赛在碗池里做空中动作。板面、桥和轮子可以按习惯搭配，摔倒后要快速起身，护具能减少受伤。是板类运动项目之一，是运动员脚踩滑动的器材，在不同地形、地面及特定设施上，在音乐的旋律下，完成各种复杂的滑行、跳跃、旋转﹑翻腾等高难动作的技巧性运动。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%A9%AC%E6%8B%89%E6%9D%BE/18579；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E6%BB%91%E6%9D%BF/24181；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -284,11 +284,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-25",
+        "publishedDate": "2026-11-01",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-25"
+          "2026-11-01"
         ]
       }
     }

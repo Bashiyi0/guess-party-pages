@@ -39,7 +39,7 @@
     {
       "id": "screen-anime-games",
       "name": "影视、动漫与游戏",
-      "count": 9,
+      "count": 10,
       "file": "custom/trivia/screen-anime-games.json"
     },
     {
@@ -53,7 +53,7 @@
     {
       "id": "pop",
       "name": "流行",
-      "count": 11,
+      "count": 12,
       "file": "custom/lyrics/pop.json"
     },
     {

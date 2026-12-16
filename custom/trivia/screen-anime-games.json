@@ -6,7 +6,7 @@
     "name": "影视、动漫与游戏",
     "type": "trivia"
   },
-  "count": 9,
+  "count": 10,
   "questions": [
     {
       "id": "trivia-mickey",
@@ -277,6 +277,34 @@
       },
       "usedDates": [
         "2026-12-13"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-688",
+      "type": "trivia",
+      "categoryId": "screen-anime-games",
+      "answer": "蜡笔小新",
+      "aliases": [],
+      "body": "日本漫画家臼井仪人创作的搞笑漫画，1990年8月起在《weekly漫画action》连载，1992年改编为同名电视动画并在朝日电视台播出。作品以埼玉县春日部市为背景，描绘就读双叶幼稚园的5岁男孩野原新之助与家人的日常生活，通过童言无忌展现社会百态与家庭温情。主角家庭起初与父母组成三人家庭，从小房子搬入两层平房，后经历煤气爆炸暂居鸡飞狗跳庄，最终搬回原址，并陆续收养小狗小白和迎来妹妹野原向日葵。臼井仪人根据自身育儿观察创作，家庭设定反映日本90年代中产阶级“核家庭”现象。漫画初期定位成人青年向，动画化后调整为全年龄向风格，长期占据日本动画收视率前十。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E8%9C%A1%E7%AC%94%E5%B0%8F%E6%96%B0/29538；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-16T22:58:39.085Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-17",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "screen-anime-games",
+        "name": "影视、动漫与游戏",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-17"
       ],
       "isNew": false
     }
