@@ -10,24 +10,24 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-v4-008",
+        "id": "trivia-v4-005",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "茶叶蛋",
+        "answer": "北京烤鸭",
         "aliases": [
-          "茶蛋"
+          "烤鸭"
         ],
-        "body": "把鸡蛋煮熟后敲出裂纹，放进酱油、茶叶和八角桂皮熬成的卤汁里慢煮浸泡，越煮越入味。卤汁可以反复使用，泡一夜后花纹和味道更明显。卤汁里加冰糖、生抽和老抽上色，蛋壳敲得越均匀越容易入味；火车站和便利店常把它当热食早餐，冷却后再加热风味更浓。历史记载可追溯至北宋《东京梦华录》中的“煑卵”及明代《多能鄙事》腌渍禽蛋之法，现代工艺定型于清代。制作时需选用耐泡红茶以保证色泽，闽北岩茶、正山小种因单宁含量高可有效去除蛋腥味。关键工艺包括蛋壳裂纹处理、香料配比及文火慢煨后隔夜浸泡。部分现代创新做法加入咖啡粉、香茅草或采用低温慢煮工艺制成溏心口味。",
+        "body": "选用填鸭，以果木挂炉烤至皮色枣红，片成薄片后配薄饼、甜面酱和葱丝卷食。全聚德挂炉和便宜坊焖炉是两种代表做法。片鸭讲究皮肉分开或相连，鸭架可熬汤或椒盐；配菜有黄瓜条、萝卜条和葱丝，便宜坊焖炉不见明火，全聚德挂炉用果木明火。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E8%8C%B6%E5%8F%B6%E8%9B%8B/253959；百度百科；核验 2026-12-12",
+        "source": "https://wapbaike.baidu.com/item/%E5%8C%97%E4%BA%AC%E7%83%A4%E9%B8%AD/664769；百度百科；核验 2026-12-12",
         "demo": false,
         "createdAt": "2026-12-11T19:55:57.175Z",
         "updatedAt": "2026-12-11T19:55:57.175Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-10-22",
+        "usedDate": "2026-10-26",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
@@ -35,7 +35,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-10-22"
+          "2026-10-26"
         ],
         "isNew": false
       }
@@ -46,18 +46,16 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-013",
+        "id": "trivia-v4-020",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "蜜蜂",
-        "aliases": [
-          "蜜蜂"
-        ],
-        "body": "群居昆虫，工蜂采回花蜜和花粉，用摇摆舞告诉同伴蜜源方向，授粉让许多农作物结果。一个蜂群通常有一只蜂王、少量雄蜂和大量工蜂。工蜂的舞蹈角度能指示蜜源方向，摇尾时间表示距离，蜂王专司产卵。",
+        "answer": "竹子",
+        "aliases": [],
+        "body": "禾本科植物，茎中空有节，生长速度极快，熊猫爱吃箭竹，人们也用它盖房和编器具。地下竹鞭横向蔓延，一片竹林可能来自同一根系。竹笋在雨季快速长出，几年后即可成材，竹节中空却很有韧性。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E8%9C%9C%E8%9C%82/37730；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E7%AB%B9/2233570?fromtitle=%E7%AB%B9%E5%AD%90&fromid=127506；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -68,11 +66,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-24",
+        "publishedDate": "2026-11-18",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-24"
+          "2026-11-18"
         ]
       }
     },
@@ -82,21 +80,22 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-v4-021",
+        "id": "trivia-forbidden-city",
         "type": "trivia",
-        "categoryId": "geo-landmarks",
-        "answer": "金字塔",
+        "answer": "故宫",
         "aliases": [
-          "埃及金字塔"
+          "紫禁城",
+          "北京故宫"
         ],
-        "body": "古埃及法老陵墓，用巨石垒成四面锥体，吉萨的胡夫那座最高，内部有甬道和墓室。巨型建筑内部温度相对稳定，石块之间贴合紧密。塔身原本覆盖光滑石灰岩，后来多被取走，入口和通道设计精巧。",
+        "body": "它是明清两代皇宫，位于北京中轴线中心，始建于明永乐年间，1925 年成立博物院，1987 年列入世界文化遗产。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%87%91%E5%AD%97%E5%A1%94/2608533；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.851Z",
+        "source": "https://whc.unesco.org/en/list/439/；UNESCO 世界遗产；明清皇宫；1925 年建院；核验 2026-12-07",
+        "createdAt": "2026-12-06T17:48:08.387Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "geo-landmarks",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
@@ -104,11 +103,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-20",
+        "publishedDate": "2026-12-05",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-20"
+          "2026-12-05"
         ]
       }
     },
@@ -118,21 +117,21 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-v4-029",
+        "id": "trivia-mozart",
         "type": "trivia",
-        "categoryId": "history-people",
-        "answer": "秦始皇",
+        "answer": "莫扎特",
         "aliases": [
-          "嬴政"
+          "W.A.莫扎特"
         ],
-        "body": "战国末年的秦王，先后灭掉六国，建立中国第一个中央集权王朝，统一文字、货币和度量衡。他修驰道、筑长城，也因焚书坑儒和严刑峻法受批评。陵墓在骊山，兵马俑只是陪葬坑之一，统一后推行郡县制。是中国古代政治家、战略家、改革家，中国历史上第一个专制主义中央集权朝代——秦朝的建立者，中国第一个自称“皇帝”的君主。公元前221年，完成统一，自称“始皇帝”。",
+        "body": "这位奥地利作曲家 1756 年生于萨尔茨堡，1791 年去世，代表作包括《费加罗的婚礼》《唐璜》和《安魂曲》。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%A7%A6%E5%A7%8B%E7%9A%87/6164；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.851Z",
+        "source": "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart；1756–1791；核验 2026-12-07",
+        "createdAt": "2026-12-06T17:48:10.518Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "categoryId": "history-people",
         "typeLabel": "猜百科",
         "category": {
           "id": "history-people",
@@ -140,11 +139,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-12-01",
+        "publishedDate": "2026-11-07",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-12-01"
+          "2026-11-07"
         ]
       }
     },
@@ -154,18 +153,18 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-v4-042",
+        "id": "trivia-v4-041",
         "type": "trivia",
         "categoryId": "science-tech",
-        "answer": "光合作用",
+        "answer": "黑洞",
         "aliases": [
-          "光合作用"
+          "黑洞"
         ],
-        "body": "绿色植物在叶绿体里利用光能，把二氧化碳和水合成有机物，同时释放氧气，是食物链的基础。叶绿素吸收红光和蓝紫光，反射绿光，所以叶子看起来是绿色。光反应和暗反应分工完成，氧气来自水的分解。暗反应则利用这些能量将二氧化碳固定为稳定的有机物。整个过程涉及光吸收、电子传递、光合磷酸化、碳同化等重要反应步骤，展现了生命体精妙的能量转换能力。它不仅是自然界能量转换的起点，将太阳能持续输入到生态系统中，同时也承担着调节大气组分的重要功能，通过吸收二氧化碳和释放氧气，有力地维持了地球大气中碳与氧的动态平衡。",
+        "body": "引力强到连光也无法逃逸的天体，边界叫事件视界，2019 年人类首次拍到它的照片。它周围的吸积盘会发光，引力波探测器也观测到天体合并。恒星级和超大质量类型成因不同，银河系中心有一颗超大质量天体。2026年2月9日，中国“天关”卫星在巡天中捕捉到一个异常X射线源",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8/24205；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E9%BB%91%E6%B4%9E/10952；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -176,11 +175,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-23",
+        "publishedDate": "2026-11-30",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-23"
+          "2026-11-30"
         ]
       }
     },
@@ -190,19 +189,20 @@
       "categoryName": "文学与民俗",
       "label": "文学与民俗",
       "question": {
-        "id": "trivia-v4-051",
+        "id": "trivia-spring-festival",
         "type": "trivia",
         "categoryId": "literature-folklore",
-        "answer": "白蛇传",
+        "answer": "春节",
         "aliases": [
-          "白娘子"
+          "农历新年",
+          "过年"
         ],
-        "body": "修炼千年的白蛇化身为白素贞，与许仙相爱，法海把她压在雷峰塔下，端午雄黄酒让她现形。故事发生在杭州西湖，断桥相会是经典场景。法海、雷峰塔和雄黄酒构成冲突，青蛇是重要配角，端午习俗因此入戏。",
+        "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%99%BD%E8%9B%87%E4%BC%A0/17510；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.852Z",
+        "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
+        "createdAt": "2026-12-07T13:16:29.994Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
@@ -212,11 +212,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-05",
+        "publishedDate": "2026-11-27",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-05"
+          "2026-11-27"
         ]
       }
     },
@@ -226,34 +226,34 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-089",
+        "id": "trivia-v4-061",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "我的世界",
+        "answer": "名侦探柯南",
         "aliases": [
-          "Minecraft"
+          "柯南"
         ],
-        "body": "沙盒游戏，用方块搭建世界，玩家可生存、挖矿、合成，夜晚要提防会爆炸的苦力怕。游戏有生存和创造模式，红石系统可搭逻辑电路。游戏有生存和创造模式，红石系统可搭逻辑电路；模组和服务器让玩法持续扩展，下界和末地是不同维度，村民可交易。游戏由MojangStudios维护，现隶属于微软Xbox游戏工作室。游戏最初于2009年5月17日作为Classic版本发布，并于2011年11月18日发布Java正式版。Switch2版2026年10月27日发售。游戏平台囊括桌面设备、移动设备和游戏主机。中国版于2016年5月20日在中国大陆运营，由网易游戏代理。",
+        "body": "高中生侦探被灌药变小，寄住毛利侦探事务所，靠麻醉针和变声领结破案。作品中经常出现密室、不在场证明和暗号。毛利小五郎、灰原哀和黑衣组织是重要角色，麻醉针和变声领结是破案道具。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C/6036091；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-12T20:20:23.951Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-12-13",
+        "source": "https://wapbaike.baidu.com/item/%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97/3469662；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.852Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "screen-anime-games",
           "name": "影视、动漫与游戏",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-10-29",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-12-13"
-        ],
-        "isNew": false
+          "2026-10-29"
+        ]
       }
     },
     {

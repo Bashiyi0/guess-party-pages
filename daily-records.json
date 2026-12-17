@@ -1,7 +1,66 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 68,
+  "days": 69,
   "history": [
+    {
+      "date": "2026-12-18",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-989",
+          "type": "trivia",
+          "categoryId": "literature-folklore",
+          "answer": "竹林七贤",
+          "aliases": [],
+          "body": "指三国魏正始年间（240年—249年），嵇康、阮籍、山涛、向秀、刘伶、王戎及阮咸七人。因常在当时的山阳县（今河南焦作修武县，一说为现今云台山一带）竹林之下，喝酒、纵歌，肆意酣畅而得名，与正始名士、中朝名士一同被视为魏晋名士三大团体。魏晋更迭之际，以曹爽为首的曹氏宗族和以司马懿为首的司马氏集团展开了激烈的政治斗争。自正始八年起（公元247年），山涛、嵇康、阮籍等人不愿卷入政斗，纷纷辞官归隐，形成了早期的竹林之游核心。至魏正始九年（公元248年），“这部作品”中的七人均已加入到竹林之游中，虽无“这部作品”之名已有“这部作品”之实。魏正始十年（公元249年）正月，司马懿发动高平陵事变诛杀曹爽一党，把持了曹魏大权。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E7%AB%B9%E6%9E%97%E4%B8%83%E8%B4%A4/345；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "literature-folklore",
+            "name": "文学与民俗",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-18"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-147",
+          "type": "lyrics",
+          "categoryId": "folk",
+          "answer": "安和桥",
+          "aliases": [],
+          "body": "让我再看你一遍从南到北\n像是被五环路蒙住的双眼\n请你再讲一遍关于那天\n抱着盒子的姑娘和擦汗的男人\n我知道那些夏天\n就像青春一样回不来\n代替梦想的也只能是勉为其难\n我知道吹过的牛逼\n也会随青春一笑了之\n让我困在城市里纪念你\n让我再尝一口秋天的酒\n一直往南方开不会太久\n让我再听一遍最美的那一句\n你回家了我在等你呢\n我知道那些夏天\n就像青春一样回不来\n代替梦想的也只能是勉为其难\n我知道吹过的牛逼\n也会随青春一笑了之\n让我困在城市里 纪念你\n我知道那些夏天\n就像你一样回不来\n我也不会再对谁满怀期待\n我知道这个世界\n每天都有太多遗憾\n所以你好再见",
+          "artist": "宋冬野",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "民谣"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-13T07:39:37Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "folk",
+            "name": "民谣",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-18"
+        }
+      }
+    },
     {
       "date": "2026-12-17",
       "types": {

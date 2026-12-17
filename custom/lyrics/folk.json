@@ -6,7 +6,7 @@
     "name": "民谣",
     "type": "lyrics"
   },
-  "count": 11,
+  "count": 12,
   "questions": [
     {
       "id": "lyrics-mengjiangnv",
@@ -330,6 +330,38 @@
       "usedDates": [
         "2026-11-08"
       ]
+    },
+    {
+      "id": "lyrics-v4-147",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "安和桥",
+      "aliases": [],
+      "body": "让我再看你一遍从南到北\n像是被五环路蒙住的双眼\n请你再讲一遍关于那天\n抱着盒子的姑娘和擦汗的男人\n我知道那些夏天\n就像青春一样回不来\n代替梦想的也只能是勉为其难\n我知道吹过的牛逼\n也会随青春一笑了之\n让我困在城市里纪念你\n让我再尝一口秋天的酒\n一直往南方开不会太久\n让我再听一遍最美的那一句\n你回家了我在等你呢\n我知道那些夏天\n就像青春一样回不来\n代替梦想的也只能是勉为其难\n我知道吹过的牛逼\n也会随青春一笑了之\n让我困在城市里 纪念你\n我知道那些夏天\n就像你一样回不来\n我也不会再对谁满怀期待\n我知道这个世界\n每天都有太多遗憾\n所以你好再见",
+      "artist": "宋冬野",
+      "status": "reviewed",
+      "version": 2,
+      "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-17T20:25:46.340Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-18",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-18"
+      ],
+      "isNew": false
     },
     {
       "id": "lyrics-v4-153",

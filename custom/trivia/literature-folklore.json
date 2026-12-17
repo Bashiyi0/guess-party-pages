@@ -6,7 +6,7 @@
     "name": "文学与民俗",
     "type": "trivia"
   },
-  "count": 8,
+  "count": 9,
   "questions": [
     {
       "id": "trivia-spring-festival",
@@ -248,6 +248,34 @@
       "usedDates": [
         "2026-11-22"
       ]
+    },
+    {
+      "id": "trivia-v6-989",
+      "type": "trivia",
+      "categoryId": "literature-folklore",
+      "answer": "竹林七贤",
+      "aliases": [],
+      "body": "指三国魏正始年间（240年—249年），嵇康、阮籍、山涛、向秀、刘伶、王戎及阮咸七人。因常在当时的山阳县（今河南焦作修武县，一说为现今云台山一带）竹林之下，喝酒、纵歌，肆意酣畅而得名，与正始名士、中朝名士一同被视为魏晋名士三大团体。魏晋更迭之际，以曹爽为首的曹氏宗族和以司马懿为首的司马氏集团展开了激烈的政治斗争。自正始八年起（公元247年），山涛、嵇康、阮籍等人不愿卷入政斗，纷纷辞官归隐，形成了早期的竹林之游核心。至魏正始九年（公元248年），“这部作品”中的七人均已加入到竹林之游中，虽无“这部作品”之名已有“这部作品”之实。魏正始十年（公元249年）正月，司马懿发动高平陵事变诛杀曹爽一党，把持了曹魏大权。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E7%AB%B9%E6%9E%97%E4%B8%83%E8%B4%A4/345；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-17T20:25:46.326Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-18",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "literature-folklore",
+        "name": "文学与民俗",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-18"
+      ],
+      "isNew": false
     }
   ]
 }
