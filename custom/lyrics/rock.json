@@ -6,7 +6,7 @@
     "name": "摇滚",
     "type": "lyrics"
   },
-  "count": 13,
+  "count": 14,
   "questions": [
     {
       "id": "lyrics-v4-012",
@@ -389,6 +389,38 @@
       },
       "usedDates": [
         "2026-12-14"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-143",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "你要跳舞吗",
+      "aliases": [],
+      "body": "每当浪潮来临的时候\n你会不会也伤心\n在拥挤孤独的房间里\n我已经透不过气\n在这冰冷无情的城市里\n在摩登颓废的派对里\n每当吉他噪音又响起\n电流穿过我和你\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n每当浪潮来临的时候\n我当然也会伤心\n在拥挤孤独的房间里\n我已经透不过气\n在这冰冷无情的城市里\n在摩登颓废的派对里\n每当吉他噪音又响起\n电流穿过我和你\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗",
+      "artist": "新裤子",
+      "status": "reviewed",
+      "version": 2,
+      "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-18T20:25:58.804Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-19",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-19"
       ],
       "isNew": false
     },

@@ -10,24 +10,24 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-v4-005",
+        "id": "trivia-v4-007",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "北京烤鸭",
+        "answer": "小笼包",
         "aliases": [
-          "烤鸭"
+          "小笼汤包"
         ],
-        "body": "选用填鸭，以果木挂炉烤至皮色枣红，片成薄片后配薄饼、甜面酱和葱丝卷食。全聚德挂炉和便宜坊焖炉是两种代表做法。片鸭讲究皮肉分开或相连，鸭架可熬汤或椒盐；配菜有黄瓜条、萝卜条和葱丝，便宜坊焖炉不见明火，全聚德挂炉用果木明火。",
+        "body": "江南点心师傅把肉馅和皮冻包进薄面皮，蒸熟后提起像灯笼，先咬小口吸汤再吃。南翔小笼以皮薄、馅嫩、卤汁多而闻名。皮冻由猪皮熬煮冷却而成，拌进肉馅蒸化出汤；吃时配姜丝和香醋，上海南翔、无锡和常州的小笼各有甜咸差异。南朝时期出现汤包雏形，清代常州万华茶楼首创加蟹小笼馒头，后衍生无锡鲜甜、上海南翔等分支。制作时将肉馅与皮冻混合，蒸制后佐姜丝、醋食用。清代同治年间上海南翔镇黄明贤将包子由大改小形成重馅薄皮特色，光绪年间城隍庙长兴楼加入皮冻制成汤包，确立“轻轻提、慢慢移、先开窗、后吃汤”的食用方法。20世纪随移民传入西班牙，当地餐馆将其译为“小龙包”或“BruceLee”。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%8C%97%E4%BA%AC%E7%83%A4%E9%B8%AD/664769；百度百科；核验 2026-12-12",
+        "source": "https://wapbaike.baidu.com/item/%E5%B0%8F%E7%AC%BC%E5%8C%85/2076317；百度百科；核验 2026-12-12",
         "demo": false,
         "createdAt": "2026-12-11T19:55:57.175Z",
         "updatedAt": "2026-12-11T19:55:57.175Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-10-26",
+        "usedDate": "2026-11-15",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
@@ -35,7 +35,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-10-26"
+          "2026-11-15"
         ],
         "isNew": false
       }
@@ -46,16 +46,18 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-020",
+        "id": "trivia-v4-019",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "竹子",
-        "aliases": [],
-        "body": "禾本科植物，茎中空有节，生长速度极快，熊猫爱吃箭竹，人们也用它盖房和编器具。地下竹鞭横向蔓延，一片竹林可能来自同一根系。竹笋在雨季快速长出，几年后即可成材，竹节中空却很有韧性。",
+        "answer": "蝙蝠",
+        "aliases": [
+          "蝙蝠"
+        ],
+        "body": "唯一能真正飞行的哺乳动物，前肢演化成翼膜，夜间靠回声定位捕捉昆虫，倒挂着休息。一些种类会迁徙，城市屋檐和洞穴都能成为栖息地。冬眠时体温下降，心跳和呼吸变慢，幼崽靠母乳长大。形态特征：物种体型差距极大，最小猪鼻蝠约2克，最大狐蝠翼展超1.5米。前肢演化成飞行结构，指骨延长，翼膜连接指骨、躯干、后肢与尾部，胸肌强健。多数小型食虫蝠为异温动物，休眠时代谢降低、寿命更长。其食性繁杂，主食昆虫，部分取食植物，少数捕食小动物或吸血。分布范围：翼手目是分布最广的哺乳动物类群之一，广泛分布遍于全世界；",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%AB%B9/2233570?fromtitle=%E7%AB%B9%E5%AD%90&fromid=127506；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E8%9D%99%E8%9D%A0/1209；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -66,11 +68,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-18",
+        "publishedDate": "2026-10-18",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-18"
+          "2026-10-18"
         ]
       }
     },
@@ -80,22 +82,21 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-forbidden-city",
+        "id": "trivia-v4-021",
         "type": "trivia",
-        "answer": "故宫",
+        "categoryId": "geo-landmarks",
+        "answer": "金字塔",
         "aliases": [
-          "紫禁城",
-          "北京故宫"
+          "埃及金字塔"
         ],
-        "body": "它是明清两代皇宫，位于北京中轴线中心，始建于明永乐年间，1925 年成立博物院，1987 年列入世界文化遗产。",
+        "body": "古埃及法老陵墓，用巨石垒成四面锥体，吉萨的胡夫那座最高，内部有甬道和墓室。巨型建筑内部温度相对稳定，石块之间贴合紧密。塔身原本覆盖光滑石灰岩，后来多被取走，入口和通道设计精巧。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://whc.unesco.org/en/list/439/；UNESCO 世界遗产；明清皇宫；1925 年建院；核验 2026-12-07",
-        "createdAt": "2026-12-06T17:48:08.387Z",
+        "source": "https://wapbaike.baidu.com/item/%E9%87%91%E5%AD%97%E5%A1%94/2608533；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "geo-landmarks",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
@@ -103,11 +104,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-12-05",
+        "publishedDate": "2026-11-20",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-12-05"
+          "2026-11-20"
         ]
       }
     },
@@ -117,21 +118,21 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-mozart",
+        "id": "trivia-v4-034",
         "type": "trivia",
-        "answer": "莫扎特",
+        "categoryId": "history-people",
+        "answer": "达芬奇",
         "aliases": [
-          "W.A.莫扎特"
+          "列奥纳多·达·芬奇"
         ],
-        "body": "这位奥地利作曲家 1756 年生于萨尔茨堡，1791 年去世，代表作包括《费加罗的婚礼》《唐璜》和《安魂曲》。",
+        "body": "意大利文艺复兴时期的画家、发明家和解剖研究者，留下《蒙娜丽莎》和大量手稿。他研究飞行器、水利和人体比例，笔记多用镜像文字。《维特鲁威人》展示人体比例，手稿至今仍在整理，他也在米兰宫廷服务。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart；1756–1791；核验 2026-12-07",
-        "createdAt": "2026-12-06T17:48:10.518Z",
+        "source": "https://wapbaike.baidu.com/item/%E8%BE%BE%E8%8A%AC%E5%A5%87/63730798；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "history-people",
         "typeLabel": "猜百科",
         "category": {
           "id": "history-people",
@@ -139,11 +140,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-07",
+        "publishedDate": "2026-11-17",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-07"
+          "2026-11-17"
         ]
       }
     },
@@ -153,18 +154,18 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-v4-041",
+        "id": "trivia-v4-042",
         "type": "trivia",
         "categoryId": "science-tech",
-        "answer": "黑洞",
+        "answer": "光合作用",
         "aliases": [
-          "黑洞"
+          "光合作用"
         ],
-        "body": "引力强到连光也无法逃逸的天体，边界叫事件视界，2019 年人类首次拍到它的照片。它周围的吸积盘会发光，引力波探测器也观测到天体合并。恒星级和超大质量类型成因不同，银河系中心有一颗超大质量天体。2026年2月9日，中国“天关”卫星在巡天中捕捉到一个异常X射线源",
+        "body": "绿色植物在叶绿体里利用光能，把二氧化碳和水合成有机物，同时释放氧气，是食物链的基础。叶绿素吸收红光和蓝紫光，反射绿光，所以叶子看起来是绿色。光反应和暗反应分工完成，氧气来自水的分解。暗反应则利用这些能量将二氧化碳固定为稳定的有机物。整个过程涉及光吸收、电子传递、光合磷酸化、碳同化等重要反应步骤，展现了生命体精妙的能量转换能力。它不仅是自然界能量转换的起点，将太阳能持续输入到生态系统中，同时也承担着调节大气组分的重要功能，通过吸收二氧化碳和释放氧气，有力地维持了地球大气中碳与氧的动态平衡。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%BB%91%E6%B4%9E/10952；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8/24205；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -175,11 +176,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-30",
+        "publishedDate": "2026-11-23",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-30"
+          "2026-11-23"
         ]
       }
     },
@@ -189,20 +190,19 @@
       "categoryName": "文学与民俗",
       "label": "文学与民俗",
       "question": {
-        "id": "trivia-spring-festival",
+        "id": "trivia-v4-051",
         "type": "trivia",
         "categoryId": "literature-folklore",
-        "answer": "春节",
+        "answer": "白蛇传",
         "aliases": [
-          "农历新年",
-          "过年"
+          "白娘子"
         ],
-        "body": "它是农历正月初一，家家贴春联、吃年夜饭、拜年，2024 年列入联合国非遗名录。",
+        "body": "修炼千年的白蛇化身为白素贞，与许仙相爱，法海把她压在雷峰塔下，端午雄黄酒让她现形。故事发生在杭州西湖，断桥相会是经典场景。法海、雷峰塔和雄黄酒构成冲突，青蛇是重要配角，端午习俗因此入戏。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://ich.unesco.org/en/RL/02126；联合国教科文组织人类非遗；核验 2026-12-07",
-        "createdAt": "2026-12-07T13:16:29.994Z",
+        "source": "https://wapbaike.baidu.com/item/%E7%99%BD%E8%9B%87%E4%BC%A0/17510；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
@@ -212,11 +212,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-27",
+        "publishedDate": "2026-11-05",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-27"
+          "2026-11-05"
         ]
       }
     },
@@ -226,18 +226,19 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-061",
+        "id": "trivia-v4-062",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "名侦探柯南",
+        "answer": "海贼王",
         "aliases": [
-          "柯南"
+          "航海王",
+          "One Piece"
         ],
-        "body": "高中生侦探被灌药变小，寄住毛利侦探事务所，靠麻醉针和变声领结破案。作品中经常出现密室、不在场证明和暗号。毛利小五郎、灰原哀和黑衣组织是重要角色，麻醉针和变声领结是破案道具。",
+        "body": "路飞寻找大秘宝，组成草帽海贼团，他是橡胶果实能力者，梦想绕行伟大航路。漫画由尾田荣一郎创作，长期连载并打破销量纪录。恶魔果实、霸气和海贼团构成战斗体系，草帽是路飞的标志，伙伴各有梦想。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97/3469662；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E8%88%AA%E6%B5%B7%E7%8E%8B/75861?fromtitle=%E6%B5%B7%E8%B4%BC%E7%8E%8B&fromid=8904；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -248,11 +249,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-29",
+        "publishedDate": "2026-11-16",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-29"
+          "2026-11-16"
         ]
       }
     },
@@ -262,18 +263,18 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v4-070",
+        "id": "trivia-v4-063",
         "type": "trivia",
         "categoryId": "sports",
-        "answer": "滑板",
+        "answer": "篮球",
         "aliases": [
-          "滑板"
+          "篮球"
         ],
-        "body": "踩带轮子的板在街道或碗池做动作，2020 东京奥运会首次成为正式项目，分街式和公园赛。街式赛利用栏杆和台阶，公园赛在碗池里做空中动作。板面、桥和轮子可以按习惯搭配，摔倒后要快速起身，护具能减少受伤。是板类运动项目之一，是运动员脚踩滑动的器材，在不同地形、地面及特定设施上，在音乐的旋律下，完成各种复杂的滑行、跳跃、旋转﹑翻腾等高难动作的技巧性运动。",
+        "body": "每队五人，把球投进对方篮筐得分，三分线外命中得三分，运球、传球和防守都有规则。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大。国际比赛采用 FIBA 规则，三分线距离不同，篮板和助攻也统计。1891年12月21日，由美国马萨诸塞州斯普林菲尔德基督教青年会训练学校体育教师詹姆斯·奈史密斯发明。2002年，国际篮联将比赛时间改为4节，每节10min，中间休息2min，半场休息15min的形式。2008年，国际篮联首次在奥运会上启用3人裁判制度。2010年，24s规则被进一步改进，重新定义了14s规则：限制区重新设计为5.8mx4.9m的矩形区。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E6%BB%91%E6%9D%BF/24181；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E7%AF%AE%E7%90%83/123564；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -284,11 +285,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-01",
+        "publishedDate": "2026-11-06",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-01"
+          "2026-11-06"
         ]
       }
     }

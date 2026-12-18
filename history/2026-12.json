@@ -1,8 +1,67 @@
 {
   "timezone": "Asia/Shanghai",
   "month": "2026-12",
-  "days": 18,
+  "days": 19,
   "history": [
+    {
+      "date": "2026-12-19",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-258",
+          "type": "trivia",
+          "categoryId": "geo-landmarks",
+          "answer": "天坛",
+          "aliases": [],
+          "body": "原名“天地坛”，位于北京市东城区永定门大街东侧，为明、清两代皇帝祭天、祈谷和祈雨的场所，整体占地面积273公顷，是中国现存最大的古代祭祀性建筑群。它的名称常出现在地理读物和旅行资料中，周边还有不少相关景点。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E5%A4%A9%E5%9D%9B/2820294；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "geo-landmarks",
+            "name": "地理与地标",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-19"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-143",
+          "type": "lyrics",
+          "categoryId": "rock",
+          "answer": "你要跳舞吗",
+          "aliases": [],
+          "body": "每当浪潮来临的时候\n你会不会也伤心\n在拥挤孤独的房间里\n我已经透不过气\n在这冰冷无情的城市里\n在摩登颓废的派对里\n每当吉他噪音又响起\n电流穿过我和你\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n每当浪潮来临的时候\n我当然也会伤心\n在拥挤孤独的房间里\n我已经透不过气\n在这冰冷无情的城市里\n在摩登颓废的派对里\n每当吉他噪音又响起\n电流穿过我和你\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你你你你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗\n你要跳舞吗",
+          "artist": "新裤子",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "摇滚"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-13T07:39:37Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "rock",
+            "name": "摇滚",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-19"
+        }
+      }
+    },
     {
       "date": "2026-12-18",
       "types": {

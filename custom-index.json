@@ -15,7 +15,7 @@
     {
       "id": "geo-landmarks",
       "name": "地理与地标",
-      "count": 8,
+      "count": 9,
       "file": "custom/trivia/geo-landmarks.json"
     },
     {
@@ -59,7 +59,7 @@
     {
       "id": "rock",
       "name": "摇滚",
-      "count": 13,
+      "count": 14,
       "file": "custom/lyrics/rock.json"
     },
     {
