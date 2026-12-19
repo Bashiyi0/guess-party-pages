@@ -33,7 +33,7 @@
     {
       "id": "literature-folklore",
       "name": "文学与民俗",
-      "count": 9,
+      "count": 10,
       "file": "custom/trivia/literature-folklore.json"
     },
     {
@@ -83,7 +83,7 @@
     {
       "id": "other",
       "name": "其他",
-      "count": 11,
+      "count": 12,
       "file": "custom/lyrics/other.json"
     }
   ]

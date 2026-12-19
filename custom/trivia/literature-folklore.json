@@ -6,7 +6,7 @@
     "name": "文学与民俗",
     "type": "trivia"
   },
-  "count": 9,
+  "count": 10,
   "questions": [
     {
       "id": "trivia-spring-festival",
@@ -248,6 +248,34 @@
       "usedDates": [
         "2026-11-22"
       ]
+    },
+    {
+      "id": "trivia-v6-981",
+      "type": "trivia",
+      "categoryId": "literature-folklore",
+      "answer": "随园食单",
+      "aliases": [],
+      "body": "清代美食家袁枚创作的饮食文化著作，首次出版于清朝乾隆五十七年（1792年）。该书记录了袁枚40年间对美食的品鉴以及追寻烹饪技艺等经历。书中对食材、食谱的介绍兼顾南北，对作者所处的时代以及前代的传统烹饪技艺进行了妥帖的归纳总结。尽管该作品受限于时代，未能直接援引现代物理、化学、生物学及营养学的深入解析，但其在清代便已初露科学之光，尤其是在食材甄选与烹饪技艺的养生哲学上，展现出超越时代的前瞻性。该书不仅系统梳理并精炼了中国烹饪艺术的精髓，更引领了中国烹饪向科学化探索的先河。该作品自问世以来多次再版，还被翻译成英、法、德、日等多国语言流传海外，受到了广大中外食客的喜爱，影响着全世界的饮食习惯与爱好，被誉为烹饪界的《论语》和《本草纲目》",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E9%9A%8F%E5%9B%AD%E9%A3%9F%E5%8D%95/3082399；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-19T19:39:51.030Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-20",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "literature-folklore",
+        "name": "文学与民俗",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-20"
+      ],
+      "isNew": false
     },
     {
       "id": "trivia-v6-989",
