@@ -10,24 +10,24 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-v4-009",
+        "id": "trivia-v4-005",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "糖葫芦",
+        "answer": "北京烤鸭",
         "aliases": [
-          "冰糖葫芦"
+          "烤鸭"
         ],
-        "body": "北方冬天常见，把山楂去核串在竹签上，蘸一层熬好的麦芽糖，冷却后糖衣透明发亮。除了山楂，也有草莓、葡萄和橘瓣等变种。熬糖加水熬到能拉丝，裹好后放在抹油的板上冷却；山楂的酸和糖壳的脆形成对比，老北京庙会上还有山药豆和核桃仁版本。北方冬天常见的小吃，一般用山楂串成，糖稀冻硬，吃起来又酸又甜，还很冰。茶楼、戏院、大街小巷到处可见，现已成为中国传统小吃。",
+        "body": "选用填鸭，以果木挂炉烤至皮色枣红，片成薄片后配薄饼、甜面酱和葱丝卷食。全聚德挂炉和便宜坊焖炉是两种代表做法。片鸭讲究皮肉分开或相连，鸭架可熬汤或椒盐；配菜有黄瓜条、萝卜条和葱丝，便宜坊焖炉不见明火，全聚德挂炉用果木明火。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%86%B0%E7%B3%96%E8%91%AB%E8%8A%A6/5696?fromtitle=%E7%B3%96%E8%91%AB%E8%8A%A6&fromid=504754；百度百科；核验 2026-12-12",
+        "source": "https://wapbaike.baidu.com/item/%E5%8C%97%E4%BA%AC%E7%83%A4%E9%B8%AD/664769；百度百科；核验 2026-12-12",
         "demo": false,
         "createdAt": "2026-12-11T19:55:57.175Z",
         "updatedAt": "2026-12-11T19:55:57.175Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-11-28",
+        "usedDate": "2026-10-26",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
@@ -35,7 +35,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-11-28"
+          "2026-10-26"
         ],
         "isNew": false
       }
@@ -46,16 +46,18 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-020",
+        "id": "trivia-v4-019",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "竹子",
-        "aliases": [],
-        "body": "禾本科植物，茎中空有节，生长速度极快，熊猫爱吃箭竹，人们也用它盖房和编器具。地下竹鞭横向蔓延，一片竹林可能来自同一根系。竹笋在雨季快速长出，几年后即可成材，竹节中空却很有韧性。",
+        "answer": "蝙蝠",
+        "aliases": [
+          "蝙蝠"
+        ],
+        "body": "唯一能真正飞行的哺乳动物，前肢演化成翼膜，夜间靠回声定位捕捉昆虫，倒挂着休息。一些种类会迁徙，城市屋檐和洞穴都能成为栖息地。冬眠时体温下降，心跳和呼吸变慢，幼崽靠母乳长大。形态特征：物种体型差距极大，最小猪鼻蝠约2克，最大狐蝠翼展超1.5米。前肢演化成飞行结构，指骨延长，翼膜连接指骨、躯干、后肢与尾部，胸肌强健。多数小型食虫蝠为异温动物，休眠时代谢降低、寿命更长。其食性繁杂，主食昆虫，部分取食植物，少数捕食小动物或吸血。分布范围：翼手目是分布最广的哺乳动物类群之一，广泛分布遍于全世界；",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%AB%B9/2233570?fromtitle=%E7%AB%B9%E5%AD%90&fromid=127506；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E8%9D%99%E8%9D%A0/1209；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -66,11 +68,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-18",
+        "publishedDate": "2026-10-18",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-18"
+          "2026-10-18"
         ]
       }
     },
@@ -80,35 +82,32 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-everest",
+        "id": "trivia-v6-258",
         "type": "trivia",
-        "answer": "珠穆朗玛峰",
-        "aliases": [
-          "珠峰",
-          "圣母峰"
-        ],
-        "body": "这座山峰位于中国与尼泊尔边界，是地球海拔最高峰；2020 年中尼联合公布其雪面高程为 8848.86 米。",
+        "categoryId": "geo-landmarks",
+        "answer": "天坛",
+        "aliases": [],
+        "body": "原名“天地坛”，位于北京市东城区永定门大街东侧，为明、清两代皇帝祭天、祈谷和祈雨的场所，整体占地面积273公顷，是中国现存最大的古代祭祀性建筑群。它的名称常出现在地理读物和旅行资料中，周边还有不少相关景点。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://www.britannica.com/place/Mount-Everest；2020 中尼联合测量 8848.86 米；核验 2026-12-07",
-        "createdAt": "2026-12-06T17:48:09.782Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "geo-landmarks",
+        "source": "https://wapbaike.baidu.com/item/%E5%A4%A9%E5%9D%9B/2820294；百度百科；核验 2026-12-12",
+        "demo": false,
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-18T20:25:58.792Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-19",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
           "name": "地理与地标",
           "type": "trivia"
         },
-        "isNew": false,
-        "publishedDate": "2026-11-10",
-        "pool": "old",
-        "demo": false,
         "usedDates": [
-          "2026-11-10"
-        ]
+          "2026-12-19"
+        ],
+        "isNew": false
       }
     },
     {
@@ -117,18 +116,18 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-v4-031",
+        "id": "trivia-v4-030",
         "type": "trivia",
         "categoryId": "history-people",
-        "answer": "李白",
+        "answer": "武则天",
         "aliases": [
-          "青莲居士"
+          "武曌"
         ],
-        "body": "唐代诗人，号自号居士，诗风豪放飘逸，写下《将进酒》《蜀道难》等名篇，被后人称为诗仙。他曾供奉翰林，后来漫游各地，晚年投靠族叔李阳冰。诗中有大量饮酒、月亮和山川意象，与杜甫并称李杜。其出生地有蜀郡绵州昌隆县、西域碎叶等说法，祖籍陇西成纪，也有山东人之说，一说为李暠九世孙。杜甫曾评价其“笔落惊风雨，诗成泣鬼神”，其不羁的人格特质与极高的文学造诣，成为中国古典文化中极具代表性的符号之一。",
+        "body": "中国历史上唯一正统女皇帝，建立武周，晚年退位，与唐高宗合葬在乾陵，留下无字碑。她重视科举，开创殿试，提拔狄仁杰等官员。晚年被迫退位，唐朝复辟，乾陵无字碑任人评说，她曾出家为尼。永徽六年，在“废王立武”事件后被立为皇后。上元元年，加号“天后”，与高宗并称“二圣”，参预朝政。高宗去世后，她以皇太后身份于唐中宗、唐睿宗朝临朝称制。当朝期间，开创殿试、武举、自举、试官等制；经济上采取薄赋敛、息干戈、省力役等措施；军事上与吐蕃频繁交战，复安西四镇，一度使后突厥归降。但她任用酷吏，贬逐老臣，滥杀无辜，晚年豪奢专断，渐生弊政。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E6%9D%8E%E7%99%BD/1043；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E6%AD%A6%E5%88%99%E5%A4%A9/61872；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -139,11 +138,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-13",
+        "publishedDate": "2026-12-12",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-13"
+          "2026-12-12"
         ]
       }
     },
@@ -153,21 +152,21 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-compass",
+        "id": "trivia-v4-040",
         "type": "trivia",
-        "answer": "指南针",
+        "categoryId": "science-tech",
+        "answer": "疫苗",
         "aliases": [
-          "指北针"
+          "疫苗"
         ],
-        "body": "这种利用磁针在地磁场中指示方向的工具，是中国古代四大发明之一，宋代文献已记载其用于航海。",
+        "body": "用减毒或灭活的病原体刺激免疫系统，让身体提前产生抗体，牛痘接种是早期成功例子，天花的消灭靠它。按工艺可分减毒、灭活和亚单位等类型，接种后可能有短暂反应。群体接种能形成免疫屏障，冷链运输影响效果，天花已在全球消灭。据估计，免疫接种每年能避免200万至300万例因白喉、破伤风、百日咳和麻疹导致的死亡。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://www.britannica.com/technology/compass；四大发明；宋代航海记载；核验 2026-12-07",
-        "createdAt": "2026-12-06T17:48:11.941Z",
+        "source": "https://wapbaike.baidu.com/item/%E7%96%AB%E8%8B%97/784976；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
-        "categoryId": "science-tech",
         "typeLabel": "猜百科",
         "category": {
           "id": "science-tech",
@@ -175,11 +174,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-14",
+        "publishedDate": "2026-11-11",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-14"
+          "2026-11-11"
         ]
       }
     },
@@ -189,18 +188,18 @@
       "categoryName": "文学与民俗",
       "label": "文学与民俗",
       "question": {
-        "id": "trivia-v4-045",
+        "id": "trivia-v4-047",
         "type": "trivia",
         "categoryId": "literature-folklore",
-        "answer": "红楼梦",
+        "answer": "水浒传",
         "aliases": [
-          "石头记"
+          "水浒"
         ],
-        "body": "清代长篇小说，以贾宝玉、林黛玉和薛宝钗的感情纠葛为主线，写贾府由盛转衰，作者曹雪芹。书中诗词、饮食和服饰细节丰富，形成专门的红学。后四十回作者和续书问题仍有争议，人物关系复杂，大观园是主要舞台。其通行本共120回，前80回为清代作家曹雪芹所著，后40回为无名氏续，整理者为程伟元、高鹗。角色介绍：贾宝玉，背离科举仕途，富有鲜明时代特征的贵族青年叛逆者。林黛玉，寄居贾府，集美质与不幸于一身的绝代佳人。作品特点：小说以家族日常叙事承载时代风貌，人物刻画立体鲜活，突破传统小说叙事范式，兼具思想深度与艺术表现力，被学界视为中国古典小说现实主义创作的代表性作品。",
+        "body": "写北宋末年一百零八位好汉聚义梁山的长篇小说，宋江是首领，施耐庵通常被认为是作者。书中人物各有绰号，武松打虎、鲁智深倒拔垂杨柳广为流传。招安和征方腊让结局充满悲剧，梁山有忠义堂，一百单八将排座次。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%BA%A2%E6%A5%BC%E6%A2%A6/15311；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E6%B0%B4%E6%B5%92%E4%BC%A0/348；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -211,11 +210,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-21",
+        "publishedDate": "2026-10-28",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-21"
+          "2026-10-28"
         ]
       }
     },
@@ -225,18 +224,19 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-061",
+        "id": "trivia-v4-060",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "名侦探柯南",
+        "answer": "哆啦A梦",
         "aliases": [
-          "柯南"
+          "机器猫",
+          "叮当猫"
         ],
-        "body": "高中生侦探被灌药变小，寄住毛利侦探事务所，靠麻醉针和变声领结破案。作品中经常出现密室、不在场证明和暗号。毛利小五郎、灰原哀和黑衣组织是重要角色，麻醉针和变声领结是破案道具。",
+        "body": "日本动漫角色，来自未来的蓝色猫型机器人，四次元口袋里有竹蜻蜓、任意门和翻译魔芋。作者藤子·F·不二雄，动画主题曲传唱度很高。大雄、静香、胖虎和小夫是固定伙伴，道具多来自未来，剧场版每年上映。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97/3469662；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E5%93%86%E5%95%A6A%E6%A2%A6/185384；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -247,11 +247,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-29",
+        "publishedDate": "2026-10-17",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-29"
+          "2026-10-17"
         ]
       }
     },
@@ -261,18 +261,18 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v4-063",
+        "id": "trivia-v4-066",
         "type": "trivia",
         "categoryId": "sports",
-        "answer": "篮球",
+        "answer": "马拉松",
         "aliases": [
-          "篮球"
+          "马拉松"
         ],
-        "body": "每队五人，把球投进对方篮筐得分，三分线外命中得三分，运球、传球和防守都有规则。NBA 是最高水平职业联赛之一，乔丹和詹姆斯影响巨大。国际比赛采用 FIBA 规则，三分线距离不同，篮板和助攻也统计。1891年12月21日，由美国马萨诸塞州斯普林菲尔德基督教青年会训练学校体育教师詹姆斯·奈史密斯发明。2002年，国际篮联将比赛时间改为4节，每节10min，中间休息2min，半场休息15min的形式。2008年，国际篮联首次在奥运会上启用3人裁判制度。2010年，24s规则被进一步改进，重新定义了14s规则：限制区重新设计为5.8mx4.9m的矩形区。",
+        "body": "长跑比赛，距离四十二点一九五公里，源于古希腊士兵报捷的传说，现代赛事常在城市道路举行。现代赛事常设补给站和关门时间，完赛奖牌是纪念。城市赛道会影响交通，志愿者服务很重要，世界纪录不断刷新。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%AF%AE%E7%90%83/123564；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E9%A9%AC%E6%8B%89%E6%9D%BE/18579；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -283,11 +283,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-06",
+        "publishedDate": "2026-10-25",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-06"
+          "2026-10-25"
         ]
       }
     }

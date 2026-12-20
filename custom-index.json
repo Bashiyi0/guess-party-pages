@@ -9,7 +9,7 @@
     {
       "id": "plants-animals",
       "name": "动植物",
-      "count": 7,
+      "count": 8,
       "file": "custom/trivia/plants-animals.json"
     },
     {
@@ -77,7 +77,7 @@
     {
       "id": "guofeng",
       "name": "国风",
-      "count": 11,
+      "count": 12,
       "file": "custom/lyrics/guofeng.json"
     },
     {
