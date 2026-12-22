@@ -6,7 +6,7 @@
     "name": "影视、动漫与游戏",
     "type": "trivia"
   },
-  "count": 10,
+  "count": 11,
   "questions": [
     {
       "id": "trivia-mickey",
@@ -305,6 +305,34 @@
       },
       "usedDates": [
         "2026-12-17"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-719",
+      "type": "trivia",
+      "categoryId": "screen-anime-games",
+      "answer": "拳皇",
+      "aliases": [],
+      "body": "1994年日本SNK公司旗下在MVS游戏机板上发售的一款对战型格斗街机游戏，简称“KOF”，也是在剧情中举行的世界规模的格斗大赛的名称。最初为该公司旗下另外两部作品《饿狼传说》系列和《龙虎之拳2》中以南镇为舞台举办的格斗大赛。“KOF”为官方的简称，取自每个单词的首字母。商标注册于SNK公司的名下。中国大陆和中国香港称“这部作品”。游戏官方公认的中译名为\"这部作品\"(可从SNK Playmore中国香港官网或部分系列作中的部分背景的文字得知)。中国台湾译为\"格斗之王\"，则是来自当初游戏机台招式贴纸的译名。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E6%8B%B3%E7%9A%87/62260；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-22T21:20:34.867Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-23",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "screen-anime-games",
+        "name": "影视、动漫与游戏",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-23"
       ],
       "isNew": false
     }

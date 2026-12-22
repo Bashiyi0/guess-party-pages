@@ -6,7 +6,7 @@
     "name": "摇滚",
     "type": "lyrics"
   },
-  "count": 14,
+  "count": 15,
   "questions": [
     {
       "id": "lyrics-v4-012",
@@ -389,6 +389,38 @@
       },
       "usedDates": [
         "2026-12-14"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-133",
+      "type": "lyrics",
+      "categoryId": "rock",
+      "answer": "世界第一等",
+      "aliases": [],
+      "body": "原唱：刘德华\n在写了这么多歌给别人唱之后\n总想自己资源回收一下\n我们来唱一个很芭乐的歌好不好\n人生的风景\n亲像大海的风涌\n有时猛有时平\n亲爱朋友你着小心\n人生的环境\n乞食嘛会出头天\n莫怨天莫尤人\n命顺命歹拢是一生\n一杯酒两角银\n三不五时嘛来凑阵\n若要讲搏感情\n我是世界第一等\n是缘份是注定\n好汉剖腹来参见\n呒惊风呒惊涌\n有情有义好兄弟\n短短仔的光阴\n七逃着趁少年时\n求名利无了时\n千金难买好人生\n一杯酒两角银\n三不五时嘛来凑阵\n若要讲搏感情\n我是世界第一等\n是缘份是注定\n好汉剖腹来参见\n呒惊风呒惊涌\n有情有义好兄弟\n短短仔的光阴\n七逃着趁少年时\n求名利无了时\n千金难买好人生\n求名利无了时\n千金难买好人生",
+      "artist": "伍佰",
+      "status": "reviewed",
+      "version": 2,
+      "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "摇滚"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-22T21:20:34.957Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-23",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "rock",
+        "name": "摇滚",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-23"
       ],
       "isNew": false
     },

@@ -1,8 +1,67 @@
 {
   "timezone": "Asia/Shanghai",
   "month": "2026-12",
-  "days": 22,
+  "days": 23,
   "history": [
+    {
+      "date": "2026-12-23",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-719",
+          "type": "trivia",
+          "categoryId": "screen-anime-games",
+          "answer": "拳皇",
+          "aliases": [],
+          "body": "1994年日本SNK公司旗下在MVS游戏机板上发售的一款对战型格斗街机游戏，简称“KOF”，也是在剧情中举行的世界规模的格斗大赛的名称。最初为该公司旗下另外两部作品《饿狼传说》系列和《龙虎之拳2》中以南镇为舞台举办的格斗大赛。“KOF”为官方的简称，取自每个单词的首字母。商标注册于SNK公司的名下。中国大陆和中国香港称“这部作品”。游戏官方公认的中译名为\"这部作品\"(可从SNK Playmore中国香港官网或部分系列作中的部分背景的文字得知)。中国台湾译为\"格斗之王\"，则是来自当初游戏机台招式贴纸的译名。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E6%8B%B3%E7%9A%87/62260；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "screen-anime-games",
+            "name": "影视、动漫与游戏",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-23"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-133",
+          "type": "lyrics",
+          "categoryId": "rock",
+          "answer": "世界第一等",
+          "aliases": [],
+          "body": "原唱：刘德华\n在写了这么多歌给别人唱之后\n总想自己资源回收一下\n我们来唱一个很芭乐的歌好不好\n人生的风景\n亲像大海的风涌\n有时猛有时平\n亲爱朋友你着小心\n人生的环境\n乞食嘛会出头天\n莫怨天莫尤人\n命顺命歹拢是一生\n一杯酒两角银\n三不五时嘛来凑阵\n若要讲搏感情\n我是世界第一等\n是缘份是注定\n好汉剖腹来参见\n呒惊风呒惊涌\n有情有义好兄弟\n短短仔的光阴\n七逃着趁少年时\n求名利无了时\n千金难买好人生\n一杯酒两角银\n三不五时嘛来凑阵\n若要讲搏感情\n我是世界第一等\n是缘份是注定\n好汉剖腹来参见\n呒惊风呒惊涌\n有情有义好兄弟\n短短仔的光阴\n七逃着趁少年时\n求名利无了时\n千金难买好人生\n求名利无了时\n千金难买好人生",
+          "artist": "伍佰",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "摇滚"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-13T07:39:37Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "rock",
+            "name": "摇滚",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-23"
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "types": {
