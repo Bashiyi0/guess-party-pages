@@ -6,7 +6,7 @@
     "name": "地理与地标",
     "type": "trivia"
   },
-  "count": 9,
+  "count": 10,
   "questions": [
     {
       "id": "trivia-everest",
@@ -219,6 +219,34 @@
       "usedDates": [
         "2026-11-19"
       ]
+    },
+    {
+      "id": "trivia-v6-253",
+      "type": "trivia",
+      "categoryId": "geo-landmarks",
+      "answer": "昆明",
+      "aliases": [],
+      "body": "截至2025年10月，下辖7个区、6个县、代管安宁市（县级市），总面积21012.54平方千米。截至2025年末，常住人口874.4万人。市人民政府驻地在呈贡区。截至2022年底，这座城市有全国重点文物保护单位27项，国家级非物质文化遗产项目7项",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E6%98%86%E6%98%8E%E5%B8%82/406229?fromtitle=%E6%98%86%E6%98%8E&fromid=161012；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-23T21:11:01.730Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-24",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "geo-landmarks",
+        "name": "地理与地标",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-24"
+      ],
+      "isNew": false
     },
     {
       "id": "trivia-v6-258",

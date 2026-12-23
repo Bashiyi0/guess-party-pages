@@ -3,8 +3,8 @@
   "generatedAt": "2026-12-14T12:46:35.622Z",
   "questionCount": 1400,
   "pool": {
-    "new": 1261,
-    "old": 138,
+    "new": 1259,
+    "old": 140,
     "scheduled": 180,
     "archived": 1
   },
@@ -12,7 +12,7 @@
     "trivia": 1199,
     "lyrics": 200
   },
-  "historyDays": 74,
+  "historyDays": 75,
   "scheduleDays": 90,
   "files": {
     "daily": "daily.json",
