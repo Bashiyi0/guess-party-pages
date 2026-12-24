@@ -6,7 +6,7 @@
     "name": "历史与人物",
     "type": "trivia"
   },
-  "count": 12,
+  "count": 13,
   "questions": [
     {
       "id": "trivia-mozart",
@@ -308,6 +308,34 @@
       "usedDates": [
         "2026-10-11"
       ]
+    },
+    {
+      "id": "trivia-v6-308",
+      "type": "trivia",
+      "categoryId": "history-people",
+      "answer": "孙权",
+      "aliases": [],
+      "body": "字仲谋，吴郡富春（今浙江富阳）人，三国时期孙吴开国皇帝、政治家、军事统帅。曹操称赞这位人物善守基业，陈寿肯定其才略，也提及他晚年多疑。近现代学界认为，这位人物割据江东，开发江南，拓展海上交流；晚年储位失策，造成朝堂动乱，是孙吴衰败的转折点。它在相关历史叙述中经常被提及，后世对它的评价并不完全一致。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E5%AD%99%E6%9D%83/17337；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-24T21:12:37.253Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-25",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "history-people",
+        "name": "历史与人物",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-25"
+      ],
+      "isNew": false
     },
     {
       "id": "trivia-v6-338",

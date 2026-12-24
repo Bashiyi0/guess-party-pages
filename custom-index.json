@@ -21,7 +21,7 @@
     {
       "id": "history-people",
       "name": "历史与人物",
-      "count": 12,
+      "count": 13,
       "file": "custom/trivia/history-people.json"
     },
     {
@@ -71,7 +71,7 @@
     {
       "id": "rap",
       "name": "说唱",
-      "count": 10,
+      "count": 11,
       "file": "custom/lyrics/rap.json"
     },
     {
