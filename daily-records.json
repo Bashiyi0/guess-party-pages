@@ -1,7 +1,66 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 76,
+  "days": 77,
   "history": [
+    {
+      "date": "2026-12-26",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-924",
+          "type": "trivia",
+          "categoryId": "geo-landmarks",
+          "answer": "的的喀喀湖",
+          "aliases": [],
+          "body": "位于玻利维亚和秘鲁交界的科亚奥高原，面积8300平方公里，湖面海拔3821米，是南美洲地势最高、世界海拔最高的大型可通航淡水湖，也是南美洲第三大湖（仅次于马拉开波湖和帕图斯潟湖）。湖泊由安第斯山脉构造运动形成，蒂基纳水道将其分为两部分，平均水深140-180米，最深处达280米，湖水经德萨瓜德罗河流入波波湖。2023年因干旱导致水位降至3807.8米，为1996年以来最低水平，并可能打破1998年历史最低纪录。湖名源自印第安语，意为\"美洲豹的山崖\"或\"酋长的山崖\"。湖中有51个岛屿，乌鲁斯人用香蒲草建造漂浮岛居住，岛上建有学校、邮局和商店，形成独特的文化景观。最大的的的喀喀岛存有印加时代神庙遗址，被视为印第安人圣湖。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E7%9A%84%E7%9A%84%E5%96%80%E5%96%80%E6%B9%96；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "geo-landmarks",
+            "name": "地理与地标",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-26"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-080",
+          "type": "lyrics",
+          "categoryId": "guofeng",
+          "answer": "大鱼",
+          "aliases": [],
+          "body": "海浪无声将夜幕深深淹没\n漫过天空尽头的角落\n大鱼在梦境的缝隙里游过\n凝望你沉睡的轮廓\n看海天一色 听风起雨落\n执子手吹散苍茫茫烟波\n大鱼的翅膀 已经太辽阔\n我松开时间的绳索\n怕你飞远去 怕你离我而去\n更怕你永远停留在这里\n每一滴泪水 都向你流淌去\n倒流进天空的海底\n海浪无声将夜幕深深淹没\n漫过天空尽头的角落\n大鱼在梦境的缝隙里游过\n凝望你沉睡的轮廓\n看海天一色 听风起雨落\n执子手吹散苍茫茫烟波\n大鱼的翅膀 已经太辽阔\n我松开时间的绳索\n看你飞远去 看你离我而去\n原来你生来就属于天际\n每一滴泪水 都向你流淌去\n倒流回最初的相遇",
+          "artist": "周深",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "国风"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-13T07:39:37Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "guofeng",
+            "name": "国风",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-26"
+        }
+      }
+    },
     {
       "date": "2026-12-25",
       "types": {
