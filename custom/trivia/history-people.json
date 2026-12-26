@@ -6,7 +6,7 @@
     "name": "历史与人物",
     "type": "trivia"
   },
-  "count": 13,
+  "count": 14,
   "questions": [
     {
       "id": "trivia-mozart",
@@ -362,6 +362,34 @@
       },
       "usedDates": [
         "2026-12-16"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-394",
+      "type": "trivia",
+      "categoryId": "history-people",
+      "answer": "改革开放",
+      "aliases": [],
+      "body": "1978年12月十一届三中全会中国开始实行的对内改革、对外开放的政策。中国的对内改革先从农村开始，1978年11月，安徽省滁州市凤阳县小岗村实行“分田到户，自负盈亏”的家庭联产承包责任制（大包干），拉开了中国对内改革的大幕。在城市，明显提升了国营企业的自主经营权。1979年7月15日，中央正式批准广东、福建两省在对外经济活动中实行特殊政策、灵活措施，迈开了这一事件的历史性脚步，对外开放成为中国的一项基本国策，中国的强国之路，是社会主义事业发展的强大动力。这一事件建立了社会主义市场经济体制。1992年南方谈话发布，中国改革进入了新的阶段。这一事件使中国发生了巨大的变化。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E6%94%B9%E9%9D%A9%E5%BC%80%E6%94%BE/886098；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-26T19:59:41.713Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-27",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "history-people",
+        "name": "历史与人物",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-27"
       ],
       "isNew": false
     },

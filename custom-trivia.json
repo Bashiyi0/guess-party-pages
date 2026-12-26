@@ -10,24 +10,24 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-v4-010",
+        "id": "trivia-v4-007",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "臭豆腐",
+        "answer": "小笼包",
         "aliases": [
-          "臭干子"
+          "小笼汤包"
         ],
-        "body": "豆腐经过发酵后气味浓烈，下油锅炸到外壳金黄酥脆，内部仍柔软，常配辣酱和泡菜。长沙的黑色流派和绍兴的白色流派都很有名。卤水通常含苋菜梗、香菇和香料，炸好后戳洞灌入辣酱和蒜汁；南京、长沙和绍兴的口味各有拥趸，街头摊常配泡菜解腻。",
+        "body": "江南点心师傅把肉馅和皮冻包进薄面皮，蒸熟后提起像灯笼，先咬小口吸汤再吃。南翔小笼以皮薄、馅嫩、卤汁多而闻名。皮冻由猪皮熬煮冷却而成，拌进肉馅蒸化出汤；吃时配姜丝和香醋，上海南翔、无锡和常州的小笼各有甜咸差异。南朝时期出现汤包雏形，清代常州万华茶楼首创加蟹小笼馒头，后衍生无锡鲜甜、上海南翔等分支。制作时将肉馅与皮冻混合，蒸制后佐姜丝、醋食用。清代同治年间上海南翔镇黄明贤将包子由大改小形成重馅薄皮特色，光绪年间城隍庙长兴楼加入皮冻制成汤包，确立“轻轻提、慢慢移、先开窗、后吃汤”的食用方法。20世纪随移民传入西班牙，当地餐馆将其译为“小龙包”或“BruceLee”。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E8%87%AD%E8%B1%86%E8%85%90/24468；百度百科；核验 2026-12-12",
+        "source": "https://wapbaike.baidu.com/item/%E5%B0%8F%E7%AC%BC%E5%8C%85/2076317；百度百科；核验 2026-12-12",
         "demo": false,
         "createdAt": "2026-12-11T19:55:57.175Z",
         "updatedAt": "2026-12-11T19:55:57.175Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-12-11",
+        "usedDate": "2026-11-15",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
@@ -35,7 +35,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-12-11"
+          "2026-11-15"
         ],
         "isNew": false
       }
@@ -46,35 +46,32 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-015",
+        "id": "trivia-v6-883",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "银杏",
-        "aliases": [
-          "白果树",
-          "公孙树"
-        ],
-        "body": "古老的裸子植物，扇形叶片在秋天变成金黄色，种子俗称白果，常被叫作活化石。雌雄异株，秋天落下的种子外皮有强烈气味。叶片提取物被用于改善循环，园林中常作行道树，寿命可达千年。",
+        "answer": "黑颈鹤",
+        "aliases": [],
+        "body": "鹤科、鹤属一种大型涉禽。体长约139厘米，是大型灰白色鹤。有着喙长、颈长、腿长和身高等特征。这种生物头、枕和整个颈部均为黑色，眼后斑和冠斑呈白色。眼先和头顶裸露皮肤红色，其上被有稀疏黑色短羽；飞羽和尾羽黑色，余部体羽灰白色，间杂少量棕褐色羽毛。雌雄羽色相似。虹膜黄色；嘴和脚黑色。这种生物栖息于海拔2500-5000米的高原沼泽地、湖泊及河滩等湿地环境。喜食植物叶、根茎、块茎、水藻、玉米等，也吃昆虫、蛙、小鱼等动物性食物。叫声高亢而有穿透力。这种生物为单配制，繁殖期在5-7月份，求偶时伴随着跳舞与共鸣，双双把头部伸向前方，并彼此呼应发出“咯咯咯”声，营巢于水环绕的草墩上或茂密的芦苇丛中，窝卵数通常2枚。这种生物寿命大约是10-15年。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%93%B6%E6%9D%8F/229130；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.851Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "source": "https://wapbaike.baidu.com/item/%E9%BB%91%E9%A2%88%E9%B9%A4/352219；百度百科；核验 2026-12-12",
+        "demo": false,
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-20T19:53:18.298Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-21",
         "typeLabel": "猜百科",
         "category": {
           "id": "plants-animals",
           "name": "动植物",
           "type": "trivia"
         },
-        "isNew": false,
-        "publishedDate": "2026-11-25",
-        "pool": "old",
-        "demo": false,
         "usedDates": [
-          "2026-11-25"
-        ]
+          "2026-12-21"
+        ],
+        "isNew": false
       }
     },
     {
@@ -83,32 +80,34 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-v6-273",
+        "id": "trivia-v4-022",
         "type": "trivia",
         "categoryId": "geo-landmarks",
-        "answer": "云冈石窟",
-        "aliases": [],
-        "body": "位于山西省大同市城西约16公里的武州山南麓、武州川北岸，东西绵延约1公里，是北魏皇家敕建的大型佛教石窟群，现存主要洞窟45个、附属洞窟209个，雕刻面积1.8万余平方米。1961年3列为月4日，被国务院公布为第一批全国重点文物保护单位。2001年，列入《世界遗产名录》。历史沿革：这个地方主要洞窟始凿于北魏和平元年（460年），昙曜主持开凿第16~20窟“昙曜五窟”；皇家工程延续至太和十八年（494年）前，小型窟龛直至正光年间（520~525年），历时约65年。2021年2月19日，云冈研究院挂牌，统筹石窟病害治理、微环境监测与数字化保护。主要建筑：第16~20窟为“昙曜五窟”，第20窟露天大佛高13.7米，是云冈石刻的象征。",
+        "answer": "埃菲尔铁塔",
+        "aliases": [
+          "巴黎铁塔"
+        ],
+        "body": "1889 年巴黎世博会留下的铁制镂空塔，矗立在塞纳河畔，起初被艺术家批评，后来成为城市标志。塔身分三层观景台，夜晚整点会闪灯。1889 年建成时是世界最高建筑，曾计划在展会后拆除，现在每年吸引大量游客。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E4%BA%91%E5%86%88%E7%9F%B3%E7%AA%9F/1252；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-14T01:25:51.085Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2026-12-14",
+        "source": "https://wapbaike.baidu.com/item/%E5%9F%83%E8%8F%B2%E5%B0%94%E9%93%81%E5%A1%94/559934；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.851Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
           "name": "地理与地标",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-10-19",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2026-12-14"
-        ],
-        "isNew": false
+          "2026-10-19"
+        ]
       }
     },
     {
@@ -117,18 +116,18 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-v4-034",
+        "id": "trivia-v4-029",
         "type": "trivia",
         "categoryId": "history-people",
-        "answer": "达芬奇",
+        "answer": "秦始皇",
         "aliases": [
-          "列奥纳多·达·芬奇"
+          "嬴政"
         ],
-        "body": "意大利文艺复兴时期的画家、发明家和解剖研究者，留下《蒙娜丽莎》和大量手稿。他研究飞行器、水利和人体比例，笔记多用镜像文字。《维特鲁威人》展示人体比例，手稿至今仍在整理，他也在米兰宫廷服务。",
+        "body": "战国末年的秦王，先后灭掉六国，建立中国第一个中央集权王朝，统一文字、货币和度量衡。他修驰道、筑长城，也因焚书坑儒和严刑峻法受批评。陵墓在骊山，兵马俑只是陪葬坑之一，统一后推行郡县制。是中国古代政治家、战略家、改革家，中国历史上第一个专制主义中央集权朝代——秦朝的建立者，中国第一个自称“皇帝”的君主。公元前221年，完成统一，自称“始皇帝”。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E8%BE%BE%E8%8A%AC%E5%A5%87/63730798；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E7%A7%A6%E5%A7%8B%E7%9A%87/6164；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -139,11 +138,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-17",
+        "publishedDate": "2026-12-01",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-17"
+          "2026-12-01"
         ]
       }
     },
@@ -153,18 +152,18 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-v4-040",
+        "id": "trivia-v4-039",
         "type": "trivia",
         "categoryId": "science-tech",
-        "answer": "疫苗",
+        "answer": "互联网",
         "aliases": [
-          "疫苗"
+          "因特网"
         ],
-        "body": "用减毒或灭活的病原体刺激免疫系统，让身体提前产生抗体，牛痘接种是早期成功例子，天花的消灭靠它。按工艺可分减毒、灭活和亚单位等类型，接种后可能有短暂反应。群体接种能形成免疫屏障，冷链运输影响效果，天花已在全球消灭。据估计，免疫接种每年能避免200万至300万例因白喉、破伤风、百日咳和麻疹导致的死亡。",
+        "body": "全球计算机网络，起源于美国阿帕网，采用 TCP/IP 协议互联，万维网只是其上的一种服务。电子邮件、网页和即时通信都建立在它的分组传输之上。IP 地址和域名把人可读的名字映射到机器地址，IPv6 解决地址不足。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%96%AB%E8%8B%97/784976；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E4%BA%92%E8%81%94%E7%BD%91/199186；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -175,11 +174,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-11",
+        "publishedDate": "2026-10-13",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-11"
+          "2026-10-13"
         ]
       }
     },
@@ -225,18 +224,18 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-054",
+        "id": "trivia-v4-058",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "泰坦尼克号",
+        "answer": "星球大战",
         "aliases": [
-          "铁达尼号"
+          "星战"
         ],
-        "body": "1997 年电影，豪华邮轮处女航撞上冰山沉没，杰克和露丝在船上相爱，结尾留下海洋之心。电影获得十一项奥斯卡奖，主题曲由席琳·迪翁演唱。真实沉船 1985 年被发现，残骸正在被微生物侵蚀，杰克和露丝是虚构人物。",
+        "body": "科幻系列，有绝地武士、光剑、原力和死星，天行者家族的故事贯穿多部电影。1977 年第一部上映，光剑和原力成为流行文化符号。天行者家族、帝国和反抗军构成主线，前传和续集扩展世界观。2020年7月24日，据外媒报道，受北美疫情影响，未定名的新《星球大",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7/6162581；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E6%98%9F%E7%90%83%E5%A4%A7%E6%88%98/33861；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -247,11 +246,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-12-04",
+        "publishedDate": "2026-11-02",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-12-04"
+          "2026-11-02"
         ]
       }
     },
@@ -261,18 +260,18 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v4-064",
+        "id": "trivia-v4-066",
         "type": "trivia",
         "categoryId": "sports",
-        "answer": "足球",
+        "answer": "马拉松",
         "aliases": [
-          "足球"
+          "马拉松"
         ],
-        "body": "十一人一队，用脚踢球射门，世界杯每四年举办一次，越位和点球是常见规则。全球观众最多的运动，梅西和 C 罗是当代代表。越位、任意球和点球规则复杂，VAR 用于辅助判罚，欧冠是俱乐部顶级赛事。",
+        "body": "长跑比赛，距离四十二点一九五公里，源于古希腊士兵报捷的传说，现代赛事常在城市道路举行。现代赛事常设补给站和关门时间，完赛奖牌是纪念。城市赛道会影响交通，志愿者服务很重要，世界纪录不断刷新。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E8%B6%B3%E7%90%83/122380；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E9%A9%AC%E6%8B%89%E6%9D%BE/18579；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -283,11 +282,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-10-25",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-12-02"
+          "2026-10-25"
         ]
       }
     }
