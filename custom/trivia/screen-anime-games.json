@@ -6,7 +6,7 @@
     "name": "影视、动漫与游戏",
     "type": "trivia"
   },
-  "count": 11,
+  "count": 12,
   "questions": [
     {
       "id": "trivia-mickey",
@@ -277,6 +277,36 @@
       },
       "usedDates": [
         "2026-12-13"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v4-183",
+      "type": "trivia",
+      "categoryId": "screen-anime-games",
+      "answer": "功夫",
+      "aliases": [
+        "功夫电影"
+      ],
+      "body": "周星驰电影，街头小混混想加入斧头帮，最后领悟如来神掌，打败火云邪神。片中包租婆、火云邪神和棒棒糖都是经典元素。片中包租婆、火云邪神和棒棒糖都是经典元素；小混混最终打通任督二脉，用如来神掌取胜，周星驰自导自演。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E5%8A%9F%E5%A4%AB/5607641；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-27T20:29:53.922Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-28",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "screen-anime-games",
+        "name": "影视、动漫与游戏",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-28"
       ],
       "isNew": false
     },

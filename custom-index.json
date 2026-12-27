@@ -39,7 +39,7 @@
     {
       "id": "screen-anime-games",
       "name": "影视、动漫与游戏",
-      "count": 11,
+      "count": 12,
       "file": "custom/trivia/screen-anime-games.json"
     },
     {
@@ -65,7 +65,7 @@
     {
       "id": "folk",
       "name": "民谣",
-      "count": 12,
+      "count": 13,
       "file": "custom/lyrics/folk.json"
     },
     {

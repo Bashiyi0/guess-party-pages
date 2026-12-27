@@ -6,7 +6,7 @@
     "name": "民谣",
     "type": "lyrics"
   },
-  "count": 12,
+  "count": 13,
   "questions": [
     {
       "id": "lyrics-mengjiangnv",
@@ -330,6 +330,38 @@
       "usedDates": [
         "2026-11-08"
       ]
+    },
+    {
+      "id": "lyrics-v4-146",
+      "type": "lyrics",
+      "categoryId": "folk",
+      "answer": "斑马,斑马",
+      "aliases": [],
+      "body": "斑马斑马 你不要睡着啦\n再给我看看你受伤的尾巴\n我不想去触碰你伤口的疤\n我只想掀起你的头发\n斑马斑马 你回到了你的家\n可我浪费着我寒冷的年华\n你的城市没有一扇门为我打开啊\n我终究还要回到路上\n斑马斑马 你来自南方的红色啊\n是否也是个动人的故事啊\n你隔壁的戏子如果不能留下\n谁会和你睡到天亮\n斑马斑马 你还记得我吗\n我是只会歌唱的傻瓜\n斑马斑马 你睡吧睡吧\n我会背上吉他离开北方\n斑马斑马 你还记得我吗\n我是强说着忧愁的孩子啊\n斑马斑马 你睡吧睡吧\n我把你的青草带回故乡\n斑马斑马 你不要睡着啦\n我只是个匆忙的旅人啊\n斑马斑马 你睡吧睡吧\n我要卖掉我的房子\n浪迹天涯",
+      "artist": "宋冬野",
+      "status": "reviewed",
+      "version": 2,
+      "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "民谣"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-27T20:29:53.942Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-28",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "folk",
+        "name": "民谣",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-28"
+      ],
+      "isNew": false
     },
     {
       "id": "lyrics-v4-147",

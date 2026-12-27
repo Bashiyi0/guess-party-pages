@@ -1,7 +1,68 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 78,
+  "days": 79,
   "history": [
+    {
+      "date": "2026-12-28",
+      "types": {
+        "trivia": {
+          "id": "trivia-v4-183",
+          "type": "trivia",
+          "categoryId": "screen-anime-games",
+          "answer": "功夫",
+          "aliases": [
+            "功夫电影"
+          ],
+          "body": "周星驰电影，街头小混混想加入斧头帮，最后领悟如来神掌，打败火云邪神。片中包租婆、火云邪神和棒棒糖都是经典元素。片中包租婆、火云邪神和棒棒糖都是经典元素；小混混最终打通任督二脉，用如来神掌取胜，周星驰自导自演。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E5%8A%9F%E5%A4%AB/5607641；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "screen-anime-games",
+            "name": "影视、动漫与游戏",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-28"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-146",
+          "type": "lyrics",
+          "categoryId": "folk",
+          "answer": "斑马,斑马",
+          "aliases": [],
+          "body": "斑马斑马 你不要睡着啦\n再给我看看你受伤的尾巴\n我不想去触碰你伤口的疤\n我只想掀起你的头发\n斑马斑马 你回到了你的家\n可我浪费着我寒冷的年华\n你的城市没有一扇门为我打开啊\n我终究还要回到路上\n斑马斑马 你来自南方的红色啊\n是否也是个动人的故事啊\n你隔壁的戏子如果不能留下\n谁会和你睡到天亮\n斑马斑马 你还记得我吗\n我是只会歌唱的傻瓜\n斑马斑马 你睡吧睡吧\n我会背上吉他离开北方\n斑马斑马 你还记得我吗\n我是强说着忧愁的孩子啊\n斑马斑马 你睡吧睡吧\n我把你的青草带回故乡\n斑马斑马 你不要睡着啦\n我只是个匆忙的旅人啊\n斑马斑马 你睡吧睡吧\n我要卖掉我的房子\n浪迹天涯",
+          "artist": "宋冬野",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "民谣"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-13T07:39:37Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "folk",
+            "name": "民谣",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-28"
+        }
+      }
+    },
     {
       "date": "2026-12-27",
       "types": {
