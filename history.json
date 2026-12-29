@@ -1,7 +1,66 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 80,
+  "days": 81,
   "history": [
+    {
+      "date": "2026-12-30",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-373",
+          "type": "trivia",
+          "categoryId": "history-people",
+          "answer": "黄巢起义",
+          "aliases": [],
+          "body": "指的是乾符二年（875年）至中和四年（884年）由黄巢领导的农民起义，是唐末农民战争的主体部分。它在相关历史叙述中经常被提及，后世对它的评价并不完全一致。它的具体细节可参考来源条目。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E9%BB%84%E5%B7%A2%E8%B5%B7%E4%B9%89/214246；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "history-people",
+            "name": "历史与人物",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-30"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-033-m9b6c522280",
+          "type": "lyrics",
+          "categoryId": "rock",
+          "answer": "无地自容",
+          "aliases": [],
+          "body": "人潮人海中\n有你有我\n相遇相识相互琢磨\n人潮人海中\n是你是我\n装作正派面带笑容\n不必过分多说自己清楚\n你我到底想要谋些什么\n不必在乎许多 更不必难过\n终究有一天你会明白我\n人潮人海中\n又看到你\n一样迷人一样美丽\n慢慢的放松慢慢的抛弃\n同样仍是并不在意\n你不必过分多说 你自己清楚\n你我到底想要做些什么\n不必在乎许多 更不必难过\n终究有一天你会离开我\n人潮人海中\n又看到你\n一样迷人一样美丽\n慢慢的放松慢慢的抛弃\n同样仍是并不在意\n不必过分多说 自己清楚\n你我到底想要做些什么\n不必在乎许多 更不必难过\n终究有一天你会明白我\n不再相信 相信什么道理\n人们已是如此冷漠\n不再回忆 回忆什么过去\n现在不是从前的我\n曾感到过寂寞\n也曾被别人冷落\n却从未有感觉\n我无地自容\n来啊\n人潮人海中\n又看到你\n一样迷人一样美丽\n慢慢的放松慢慢的抛弃\n同样仍是并不在意\n不必过分多说 自己清楚\n你我到底想要做些什么\n不必在乎许多 更不必难过\n终究有一天你会明白我\n不再相信 相信什么道理\n人们已是如此冷漠\n我不再回忆 回忆什么过去\n现在不是从前的我\n曾感到过寂寞\n也曾被别人冷落\n却从未有感觉\n我无地自容\n不再相信 相信什么道理\n我不再相信 woo\n不再回忆 回忆什么过去\n现在不是从前的我\n不再相信 相信什么道理\n我不再相信 woo\n不再回忆 回忆什么过去\n现在不是从前的我\nYi yo\nYi yo\nYeah\nYi yo",
+          "artist": "黑豹乐队",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "摇滚"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-14T12:41:51.444Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "rock",
+            "name": "摇滚",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2026-12-30"
+        }
+      }
+    },
     {
       "date": "2026-12-29",
       "types": {

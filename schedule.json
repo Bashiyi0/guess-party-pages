@@ -1,47 +1,8 @@
 {
   "schema": 1,
   "timezone": "Asia/Shanghai",
-  "unlockedThrough": "2026-12-29",
+  "unlockedThrough": "2026-12-30",
   "entries": [
-    {
-      "date": "2026-12-29",
-      "trivia": {
-        "id": "trivia-v6-914",
-        "type": "trivia",
-        "categoryId": "geo-landmarks",
-        "category": {
-          "id": "geo-landmarks",
-          "name": "地理与地标",
-          "type": "trivia"
-        },
-        "answer": "呼伦贝尔草原",
-        "aliases": [],
-        "body": "世界三大草原之一，位于中国内蒙古自治区东北部，地处大兴安岭以西的呼伦贝尔高原上（北纬47°20'～ 50°15'，东经115°30'～121°10'之间），因呼伦湖、贝尔湖而得名。东西宽约350公里，南北长约300公里，总面积约10万平方千米，可利用草场11803.3平方千米。这个地方是天然牧场，被称为世界上最好的草原，是中国旅游二十胜景之一。这个地方由东向西地跨草甸草原、典型草原和半荒漠草原三个地带。整体地势东高西低，海拔在650～700米之间，草原上有3000多条河流，500多个湖泊。在地质时期，这个地方曾是大海、大湖，200~300万年前，呼伦湖区发生断裂，西部抬升较高，形成低缓山脉，东部形成了这个地方。",
-        "artist": "",
-        "typeLabel": "猜百科",
-        "version": 1
-      },
-      "lyrics": {
-        "id": "lyrics-v4-198",
-        "type": "lyrics",
-        "categoryId": "other",
-        "category": {
-          "id": "other",
-          "name": "其他",
-          "type": "lyrics"
-        },
-        "answer": "对你爱不完",
-        "aliases": [],
-        "body": "灯初上夜未央来往的人多匆忙\n我不要太紧张和别人一模样\n但是你对我望两只眼睛大又亮\n我开始失去了主张\n风吹得路好长一颗心晃呀晃\n多想找人陪我逛累了睡在马路上\n表面上很倔强其实内心一团糟\n怕自己爱的像太阳\n胸中藏着一把火\n这种日子不好过\n把承诺交给你把微笑当作信\n却怎么也抓不住你\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难\n风吹得路好长一颗心晃呀晃\n多想找人陪我逛累了睡在马路上\n表面上很倔强其实内心一团糟\n怕自己爱的像太阳\n胸中藏着一把火\n这种日子不好过\n把承诺交给你把微笑当作信\n却怎么也抓不住你\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难",
-        "artist": "郭富城",
-        "language": "zh-CN",
-        "tags": [
-          "其他"
-        ],
-        "typeLabel": "猜歌词",
-        "version": 2
-      }
-    },
     {
       "date": "2026-12-30",
       "trivia": {
@@ -3538,7 +3499,46 @@
         "typeLabel": "猜歌词",
         "version": 2
       }
+    },
+    {
+      "date": "2027-03-29",
+      "trivia": {
+        "id": "trivia-v6-312",
+        "type": "trivia",
+        "categoryId": "history-people",
+        "category": {
+          "id": "history-people",
+          "name": "历史与人物",
+          "type": "trivia"
+        },
+        "answer": "赵云",
+        "aliases": [],
+        "body": "字子龙，常山真定（今河北省正定县）人，三国时期蜀汉将领，与关羽、张飞并称“燕南三士”。史学界对这位人物的历史评价较为一致，陈寿在《三国志》中评价其“强挚壮猛，并作爪牙”，将其列为蜀汉重要武将序列。裴松之注引的《云别传》补充其仁德、多谋的相关事迹，进一步丰富这位人物的历史形象",
+        "artist": "",
+        "typeLabel": "猜百科",
+        "version": 1
+      },
+      "lyrics": {
+        "id": "lyrics-v4-070",
+        "type": "lyrics",
+        "categoryId": "rap",
+        "category": {
+          "id": "rap",
+          "name": "说唱",
+          "type": "lyrics"
+        },
+        "answer": "Queendom",
+        "aliases": [],
+        "body": "Trick or treat\nIf I ain't lie\n那条延续的线\n插在目中的耀眼的剑\nIf I ain't lie\n看那是光还是电\n那你信不信我随你的便\n我随时都能弓起我受伤的背\n看世界总是布满着邪恶的罪\n有几个永远窥视着伊甸的贼\n只想得到繁华却怕落尽的胚\n你不是沉默就是胡说\n又要快活又要解脱\n你生下来就是为了取悦\n如果你不行动就不会得到收获\nBoy just come and kiss me please\n我的房间贴满金色的壁纸\n这气质把骄横的玫瑰都溺死\n这必是我写下的故事变历史\n纸牌做的桥 玻璃做的鸟\n自大或自卑 伟大或渺小\n云涌再风起 什么是真理\n海市蜃楼也就仅此而已\n世间一切 就像南柯一梦\n没有永恒 像刺入的针\n像刺入的根 是刺下的人\n比你刺中的深\nForever faster\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby\n童心未泯埋于大火之中\n在深秋寒冬感受热烈的风\n你们总是分不清什么所需什么所求\n什么是爱什么是依靠\n最后只能被摆布才有了感触\n现在跟着我\nWake up\n堆满瓦砾的城堡\n只有使用武器才能对得起称号\n星辰下我好苦恼\n什么时候才能听不见看不见\n穿过针眼躲尘嚣\nHold up\n而我什么都没有\nNothing can lost\n那时才敢\nBe tough\n作为孤独的猎手是我留下的线索\n为有更多的时间\n为了更大的权利\n让我更不能停歇\n能做更大的决定\n不止为了我自己\n不能停留在这里\n人生一次就过瘾\n我用胭脂沾墨笔\n书下女人的话语\n我是下一个话题\n我是下一个话题\nGirls be taking over son\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nI don't know who you are\nI don't care who you be\nYou wanna follow my path\nBetter don't mess with me\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby\nShout out to my hater this is my turn\nWelcome to my city\nIt is a queendom\nLife is complicated like a trap\nBaby fly to me\nFly to me baby",
+        "artist": "万妮达",
+        "language": "zh-CN",
+        "tags": [
+          "说唱"
+        ],
+        "typeLabel": "猜歌词",
+        "version": 2
+      }
     }
   ],
-  "generatedAt": "2026-12-29T00:34:06.380Z"
+  "generatedAt": "2026-12-29T22:06:23.808Z"
 }

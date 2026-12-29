@@ -6,7 +6,7 @@
     "name": "历史与人物",
     "type": "trivia"
   },
-  "count": 14,
+  "count": 15,
   "questions": [
     {
       "id": "trivia-mozart",
@@ -362,6 +362,34 @@
       },
       "usedDates": [
         "2026-12-16"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-373",
+      "type": "trivia",
+      "categoryId": "history-people",
+      "answer": "黄巢起义",
+      "aliases": [],
+      "body": "指的是乾符二年（875年）至中和四年（884年）由黄巢领导的农民起义，是唐末农民战争的主体部分。它在相关历史叙述中经常被提及，后世对它的评价并不完全一致。它的具体细节可参考来源条目。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E9%BB%84%E5%B7%A2%E8%B5%B7%E4%B9%89/214246；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-29T22:06:24.243Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-30",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "history-people",
+        "name": "历史与人物",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-30"
       ],
       "isNew": false
     },

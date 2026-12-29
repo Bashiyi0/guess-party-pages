@@ -21,7 +21,7 @@
     {
       "id": "history-people",
       "name": "历史与人物",
-      "count": 14,
+      "count": 15,
       "file": "custom/trivia/history-people.json"
     },
     {
@@ -59,7 +59,7 @@
     {
       "id": "rock",
       "name": "摇滚",
-      "count": 15,
+      "count": 16,
       "file": "custom/lyrics/rock.json"
     },
     {
