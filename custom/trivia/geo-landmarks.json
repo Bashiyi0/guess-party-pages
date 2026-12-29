@@ -6,7 +6,7 @@
     "name": "地理与地标",
     "type": "trivia"
   },
-  "count": 11,
+  "count": 12,
   "questions": [
     {
       "id": "trivia-everest",
@@ -301,6 +301,34 @@
       },
       "usedDates": [
         "2026-12-14"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-914",
+      "type": "trivia",
+      "categoryId": "geo-landmarks",
+      "answer": "呼伦贝尔草原",
+      "aliases": [],
+      "body": "世界三大草原之一，位于中国内蒙古自治区东北部，地处大兴安岭以西的呼伦贝尔高原上（北纬47°20'～ 50°15'，东经115°30'～121°10'之间），因呼伦湖、贝尔湖而得名。东西宽约350公里，南北长约300公里，总面积约10万平方千米，可利用草场11803.3平方千米。这个地方是天然牧场，被称为世界上最好的草原，是中国旅游二十胜景之一。这个地方由东向西地跨草甸草原、典型草原和半荒漠草原三个地带。整体地势东高西低，海拔在650～700米之间，草原上有3000多条河流，500多个湖泊。在地质时期，这个地方曾是大海、大湖，200~300万年前，呼伦湖区发生断裂，西部抬升较高，形成低缓山脉，东部形成了这个地方。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94%E8%8D%89%E5%8E%9F；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-29T00:34:06.562Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-29",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "geo-landmarks",
+        "name": "地理与地标",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-29"
       ],
       "isNew": false
     },

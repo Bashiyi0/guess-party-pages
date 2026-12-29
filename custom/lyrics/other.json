@@ -6,7 +6,7 @@
     "name": "其他",
     "type": "lyrics"
   },
-  "count": 13,
+  "count": 14,
   "questions": [
     {
       "id": "lyrics-baluobo",
@@ -392,6 +392,38 @@
       },
       "usedDates": [
         "2026-12-13"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "lyrics-v4-198",
+      "type": "lyrics",
+      "categoryId": "other",
+      "answer": "对你爱不完",
+      "aliases": [],
+      "body": "灯初上夜未央来往的人多匆忙\n我不要太紧张和别人一模样\n但是你对我望两只眼睛大又亮\n我开始失去了主张\n风吹得路好长一颗心晃呀晃\n多想找人陪我逛累了睡在马路上\n表面上很倔强其实内心一团糟\n怕自己爱的像太阳\n胸中藏着一把火\n这种日子不好过\n把承诺交给你把微笑当作信\n却怎么也抓不住你\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难\n风吹得路好长一颗心晃呀晃\n多想找人陪我逛累了睡在马路上\n表面上很倔强其实内心一团糟\n怕自己爱的像太阳\n胸中藏着一把火\n这种日子不好过\n把承诺交给你把微笑当作信\n却怎么也抓不住你\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难\n对你爱爱爱不完\n我可以天天月月年年到永远\nSo we love love love tonight\n不愿意丝丝点点些些去面对\n对你爱爱爱不完\n相爱原本总是这么难",
+      "artist": "郭富城",
+      "status": "reviewed",
+      "version": 2,
+      "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+      "demo": false,
+      "language": "zh-CN",
+      "tags": [
+        "其他"
+      ],
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-29T00:34:06.572Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-29",
+      "typeLabel": "猜歌词",
+      "category": {
+        "id": "other",
+        "name": "其他",
+        "type": "lyrics"
+      },
+      "usedDates": [
+        "2026-12-29"
       ],
       "isNew": false
     },
