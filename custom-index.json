@@ -15,7 +15,7 @@
     {
       "id": "geo-landmarks",
       "name": "地理与地标",
-      "count": 12,
+      "count": 13,
       "file": "custom/trivia/geo-landmarks.json"
     },
     {
@@ -65,7 +65,7 @@
     {
       "id": "folk",
       "name": "民谣",
-      "count": 13,
+      "count": 14,
       "file": "custom/lyrics/folk.json"
     },
     {

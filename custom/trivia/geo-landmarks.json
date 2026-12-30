@@ -6,7 +6,7 @@
     "name": "地理与地标",
     "type": "trivia"
   },
-  "count": 12,
+  "count": 13,
   "questions": [
     {
       "id": "trivia-everest",
@@ -301,6 +301,34 @@
       },
       "usedDates": [
         "2026-12-14"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-913",
+      "type": "trivia",
+      "categoryId": "geo-landmarks",
+      "answer": "稻城亚丁",
+      "aliases": [],
+      "body": "甘孜藏族自治州这个地方旅游景区，简称这个地方景区（Daocheng Yading Scenic Area）、亚丁景区，是位于四川省甘孜藏族自治州稻城县香格里拉镇境内的旅游景区，景区面积为32.44平方千米。这个地方景区藏语名为“念青贡嘎日松贡布”，意为“向阳之地””。1996年开始开发，以区内藏族小山村“亚丁”命名了该景区，并沿用至今。景区内北峰“仙乃日”意为观音菩萨，海拔6032米，南峰“央迈勇”意为文殊菩萨，海拔5958米，东峰“夏诺多吉”意为金刚手菩萨，海拔5958米。区内森林保持着原始状态，森林面积达560平方千米，有维管束植物1126种、脊椎动物291种。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E7%94%98%E5%AD%9C%E8%97%8F%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E7%A8%BB%E5%9F%8E%E4%BA%9A%E4%B8%81%E6%97%85%E6%B8%B8%E6%99%AF%E5%8C%BA/64869704?fromtitle=%E7%A8%BB%E5%9F%8E%E4%BA%9A%E4%B8%81&fromid=659694；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-30T23:55:18.119Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2026-12-31",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "geo-landmarks",
+        "name": "地理与地标",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2026-12-31"
       ],
       "isNew": false
     },
