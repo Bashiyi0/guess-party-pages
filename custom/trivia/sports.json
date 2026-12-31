@@ -6,7 +6,7 @@
     "name": "体育与竞技",
     "type": "trivia"
   },
-  "count": 8,
+  "count": 9,
   "questions": [
     {
       "id": "trivia-v4-063",
@@ -243,6 +243,34 @@
       },
       "usedDates": [
         "2026-12-22"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-826",
+      "type": "trivia",
+      "categoryId": "sports",
+      "answer": "环法自行车赛",
+      "aliases": [],
+      "body": "环法自行车（Tour de France），每年在法国及周边国家举行的多赛段公路自行车赛。1903年，首届这项运动在法国举行。20世纪50年代，随着环法赛事影响力扩大，来自美洲、大洋洲和俄罗斯的选手也开始在环法赛场上崭露头角。20世纪50年代末至90年代，雅克·安奎蒂尔、贝尔纳·希诺、艾迪·莫克斯、米格尔·安杜兰等车手先后统治环法赛事。20世纪90年末至21世纪初，环法赛事频繁陷入禁药丑闻，多名车手和车队因服用禁药而被禁赛。2013年，环法七冠王兰斯·阿姆斯特朗因为承认服用过兴奋剂，而导致自己的所有冠军头衔被剥夺，并且处以被终身禁赛。2014年，第101届这项运动上，中国车手计成获得了第164名，成为首位完成环法赛事的中国车手。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E7%8E%AF%E6%B3%95%E8%87%AA%E8%A1%8C%E8%BD%A6%E8%B5%9B；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2026-12-31T21:46:46.548Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2027-01-01",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "sports",
+        "name": "体育与竞技",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2027-01-01"
       ],
       "isNew": false
     }

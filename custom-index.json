@@ -45,7 +45,7 @@
     {
       "id": "sports",
       "name": "体育与竞技",
-      "count": 8,
+      "count": 9,
       "file": "custom/trivia/sports.json"
     }
   ],
@@ -83,7 +83,7 @@
     {
       "id": "other",
       "name": "其他",
-      "count": 14,
+      "count": 15,
       "file": "custom/lyrics/other.json"
     }
   ]
