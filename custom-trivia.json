@@ -10,34 +10,34 @@
       "categoryName": "生活与美食",
       "label": "生活与美食",
       "question": {
-        "id": "trivia-dumpling",
+        "id": "trivia-v4-007",
         "type": "trivia",
         "categoryId": "life-food",
-        "answer": "饺子",
+        "answer": "小笼包",
         "aliases": [
-          "水饺"
+          "小笼汤包"
         ],
-        "body": "这种面食用薄面皮包住肉或菜馅，捏成半月形，北方年夜饭常见。",
+        "body": "江南点心师傅把肉馅和皮冻包进薄面皮，蒸熟后提起像灯笼，先咬小口吸汤再吃。南翔小笼以皮薄、馅嫩、卤汁多而闻名。皮冻由猪皮熬煮冷却而成，拌进肉馅蒸化出汤；吃时配姜丝和香醋，上海南翔、无锡和常州的小笼各有甜咸差异。南朝时期出现汤包雏形，清代常州万华茶楼首创加蟹小笼馒头，后衍生无锡鲜甜、上海南翔等分支。制作时将肉馅与皮冻混合，蒸制后佐姜丝、醋食用。清代同治年间上海南翔镇黄明贤将包子由大改小形成重馅薄皮特色，光绪年间城隍庙长兴楼加入皮冻制成汤包，确立“轻轻提、慢慢移、先开窗、后吃汤”的食用方法。20世纪随移民传入西班牙，当地餐馆将其译为“小龙包”或“BruceLee”。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://zh.wikipedia.org/wiki/饺子；中国传统面食；核验 2026-12-07",
-        "createdAt": "2026-12-07T13:16:29.993Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "source": "https://wapbaike.baidu.com/item/%E5%B0%8F%E7%AC%BC%E5%8C%85/2076317；百度百科；核验 2026-12-12",
+        "demo": false,
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-11T19:55:57.175Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-11-15",
         "typeLabel": "猜百科",
         "category": {
           "id": "life-food",
           "name": "生活与美食",
           "type": "trivia"
         },
-        "isNew": false,
-        "publishedDate": "2026-11-04",
-        "pool": "old",
-        "demo": false,
         "usedDates": [
-          "2026-11-04"
-        ]
+          "2026-11-15"
+        ],
+        "isNew": false
       }
     },
     {
@@ -46,35 +46,32 @@
       "categoryName": "动植物",
       "label": "动植物",
       "question": {
-        "id": "trivia-v4-015",
+        "id": "trivia-v6-883",
         "type": "trivia",
         "categoryId": "plants-animals",
-        "answer": "银杏",
-        "aliases": [
-          "白果树",
-          "公孙树"
-        ],
-        "body": "古老的裸子植物，扇形叶片在秋天变成金黄色，种子俗称白果，常被叫作活化石。雌雄异株，秋天落下的种子外皮有强烈气味。叶片提取物被用于改善循环，园林中常作行道树，寿命可达千年。",
+        "answer": "黑颈鹤",
+        "aliases": [],
+        "body": "鹤科、鹤属一种大型涉禽。体长约139厘米，是大型灰白色鹤。有着喙长、颈长、腿长和身高等特征。这种生物头、枕和整个颈部均为黑色，眼后斑和冠斑呈白色。眼先和头顶裸露皮肤红色，其上被有稀疏黑色短羽；飞羽和尾羽黑色，余部体羽灰白色，间杂少量棕褐色羽毛。雌雄羽色相似。虹膜黄色；嘴和脚黑色。这种生物栖息于海拔2500-5000米的高原沼泽地、湖泊及河滩等湿地环境。喜食植物叶、根茎、块茎、水藻、玉米等，也吃昆虫、蛙、小鱼等动物性食物。叫声高亢而有穿透力。这种生物为单配制，繁殖期在5-7月份，求偶时伴随着跳舞与共鸣，双双把头部伸向前方，并彼此呼应发出“咯咯咯”声，营巢于水环绕的草墩上或茂密的芦苇丛中，窝卵数通常2枚。这种生物寿命大约是10-15年。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E9%93%B6%E6%9D%8F/229130；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.851Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "source": "https://wapbaike.baidu.com/item/%E9%BB%91%E9%A2%88%E9%B9%A4/352219；百度百科；核验 2026-12-12",
+        "demo": false,
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-20T19:53:18.298Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-21",
         "typeLabel": "猜百科",
         "category": {
           "id": "plants-animals",
           "name": "动植物",
           "type": "trivia"
         },
-        "isNew": false,
-        "publishedDate": "2026-11-25",
-        "pool": "old",
-        "demo": false,
         "usedDates": [
-          "2026-11-25"
-        ]
+          "2026-12-21"
+        ],
+        "isNew": false
       }
     },
     {
@@ -83,22 +80,22 @@
       "categoryName": "地理与地标",
       "label": "地理与地标",
       "question": {
-        "id": "trivia-v6-913",
+        "id": "trivia-v6-273",
         "type": "trivia",
         "categoryId": "geo-landmarks",
-        "answer": "稻城亚丁",
+        "answer": "云冈石窟",
         "aliases": [],
-        "body": "甘孜藏族自治州这个地方旅游景区，简称这个地方景区（Daocheng Yading Scenic Area）、亚丁景区，是位于四川省甘孜藏族自治州稻城县香格里拉镇境内的旅游景区，景区面积为32.44平方千米。这个地方景区藏语名为“念青贡嘎日松贡布”，意为“向阳之地””。1996年开始开发，以区内藏族小山村“亚丁”命名了该景区，并沿用至今。景区内北峰“仙乃日”意为观音菩萨，海拔6032米，南峰“央迈勇”意为文殊菩萨，海拔5958米，东峰“夏诺多吉”意为金刚手菩萨，海拔5958米。区内森林保持着原始状态，森林面积达560平方千米，有维管束植物1126种、脊椎动物291种。",
+        "body": "位于山西省大同市城西约16公里的武州山南麓、武州川北岸，东西绵延约1公里，是北魏皇家敕建的大型佛教石窟群，现存主要洞窟45个、附属洞窟209个，雕刻面积1.8万余平方米。1961年3列为月4日，被国务院公布为第一批全国重点文物保护单位。2001年，列入《世界遗产名录》。历史沿革：这个地方主要洞窟始凿于北魏和平元年（460年），昙曜主持开凿第16~20窟“昙曜五窟”；皇家工程延续至太和十八年（494年）前，小型窟龛直至正光年间（520~525年），历时约65年。2021年2月19日，云冈研究院挂牌，统筹石窟病害治理、微环境监测与数字化保护。主要建筑：第16~20窟为“昙曜五窟”，第20窟露天大佛高13.7米，是云冈石刻的象征。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%94%98%E5%AD%9C%E8%97%8F%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E7%A8%BB%E5%9F%8E%E4%BA%9A%E4%B8%81%E6%97%85%E6%B8%B8%E6%99%AF%E5%8C%BA/64869704?fromtitle=%E7%A8%BB%E5%9F%8E%E4%BA%9A%E4%B8%81&fromid=659694；百度百科；核验 2026-12-12",
+        "source": "https://wapbaike.baidu.com/item/%E4%BA%91%E5%86%88%E7%9F%B3%E7%AA%9F/1252；百度百科；核验 2026-12-12",
         "demo": false,
         "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-30T23:55:18.119Z",
+        "updatedAt": "2026-12-14T01:25:51.085Z",
         "reviewedAt": "2026-12-11T19:55:57.175Z",
         "pool": "old",
-        "usedDate": "2026-12-31",
+        "usedDate": "2026-12-14",
         "typeLabel": "猜百科",
         "category": {
           "id": "geo-landmarks",
@@ -106,7 +103,7 @@
           "type": "trivia"
         },
         "usedDates": [
-          "2026-12-31"
+          "2026-12-14"
         ],
         "isNew": false
       }
@@ -117,35 +114,32 @@
       "categoryName": "历史与人物",
       "label": "历史与人物",
       "question": {
-        "id": "trivia-v4-028",
+        "id": "trivia-v6-338",
         "type": "trivia",
         "categoryId": "history-people",
-        "answer": "孔子",
-        "aliases": [
-          "孔丘",
-          "仲尼"
-        ],
-        "body": "春秋时期的思想家和教育家，创立儒家学派，主张仁、礼和中庸，弟子把言论编成《论语》。他周游列国十四年，晚年整理诗书，教育上主张有教无类。弟子三千，贤者七十二，思想影响东亚两千多年。后因政见不合辞官，带领弟子周游列国十三年。六十八岁，返回鲁国授徒，整理《诗》《书》、删修《春秋》，直至离世。倡导仁义孝悌、克己由己，奉行中庸，重视教化学习。",
+        "answer": "袁世凯",
+        "aliases": [],
+        "body": "字慰亭，又作慰廷，号容庵、洗心亭主人，汉族，河南项城（今河南省周口市项城市）人，人称“袁项城”。中国近代史上著名政治、军事人物，北洋军阀领袖。学界对这位人物评价分歧明显。早期多全盘否定，视其为窃国大盗、阴谋家；后来部分学者肯定其改革贡献，但指出其局限；另有翻案观点受到批评；主流主张辩证看待，反对全盘否定也反对刻意拔高",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%AD%94%E5%AD%90/1584；百度百科；核验 2026-12-11",
-        "createdAt": "2026-12-11T11:14:05.851Z",
-        "updatedAt": "2026-12-11T11:14:30.949Z",
-        "reviewedAt": "2026-12-11T11:14:30.949Z",
+        "source": "https://wapbaike.baidu.com/item/%E8%A2%81%E4%B8%96%E5%87%AF/225928；百度百科；核验 2026-12-12",
+        "demo": false,
+        "createdAt": "2026-12-11T19:55:57.175Z",
+        "updatedAt": "2026-12-16T07:39:36.056Z",
+        "reviewedAt": "2026-12-11T19:55:57.175Z",
+        "pool": "old",
+        "usedDate": "2026-12-16",
         "typeLabel": "猜百科",
         "category": {
           "id": "history-people",
           "name": "历史与人物",
           "type": "trivia"
         },
-        "isNew": false,
-        "publishedDate": "2026-10-31",
-        "pool": "old",
-        "demo": false,
         "usedDates": [
-          "2026-10-31"
-        ]
+          "2026-12-16"
+        ],
+        "isNew": false
       }
     },
     {
@@ -154,18 +148,18 @@
       "categoryName": "科学与科技",
       "label": "科学与科技",
       "question": {
-        "id": "trivia-v4-039",
+        "id": "trivia-v4-037",
         "type": "trivia",
         "categoryId": "science-tech",
-        "answer": "互联网",
+        "answer": "电灯",
         "aliases": [
-          "因特网"
+          "白炽灯"
         ],
-        "body": "全球计算机网络，起源于美国阿帕网，采用 TCP/IP 协议互联，万维网只是其上的一种服务。电子邮件、网页和即时通信都建立在它的分组传输之上。IP 地址和域名把人可读的名字映射到机器地址，IPv6 解决地址不足。",
+        "body": "把电能转成光的照明装置，爱迪生改良了实用钨丝灯，早期灯丝用过碳化竹丝，后来换成钨丝。钨丝灯发光效率低，后来逐渐被荧光灯和 LED 取代。早期灯丝寿命很短，抽真空和材料改进很关键，钨丝成为长期标准。20世纪经历多次技术革新：20世纪初钨丝取代碳丝成为主流灯丝材料，1959年开发体积更小的卤钨灯，1993年日本工程师中村修二研制出高亮度蓝光LED，开启半导体照明时代，2014年相关研究者因此获得诺贝尔物理学奖。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E4%BA%92%E8%81%94%E7%BD%91/199186；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E7%81%AF%E6%B3%A1/978851?fromtitle=%E7%94%B5%E7%81%AF&fromid=161830；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.851Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -176,11 +170,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-10-13",
+        "publishedDate": "2026-10-27",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-10-13"
+          "2026-10-27"
         ]
       }
     },
@@ -190,18 +184,18 @@
       "categoryName": "文学与民俗",
       "label": "文学与民俗",
       "question": {
-        "id": "trivia-v4-053",
+        "id": "trivia-v4-051",
         "type": "trivia",
         "categoryId": "literature-folklore",
-        "answer": "哪吒闹海",
+        "answer": "白蛇传",
         "aliases": [
-          "哪吒"
+          "白娘子"
         ],
-        "body": "陈塘关总兵之子在东海打死龙王三太子，剔骨还父后以莲藕重塑身体，脚踩风火轮。他手持火尖枪、脚踏风火轮，形象在动画电影中多次改编。剔骨还父体现反抗父权，莲花化身象征重生，敖丙是主要对手。",
+        "body": "修炼千年的白蛇化身为白素贞，与许仙相爱，法海把她压在雷峰塔下，端午雄黄酒让她现形。故事发生在杭州西湖，断桥相会是经典场景。法海、雷峰塔和雄黄酒构成冲突，青蛇是重要配角，端午习俗因此入戏。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%93%AA%E5%90%92%E9%97%B9%E6%B5%B7/8271151；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E7%99%BD%E8%9B%87%E4%BC%A0/17510；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -212,11 +206,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-22",
+        "publishedDate": "2026-11-05",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-22"
+          "2026-11-05"
         ]
       }
     },
@@ -226,18 +220,18 @@
       "categoryName": "影视、动漫与游戏",
       "label": "影视、动漫与游戏",
       "question": {
-        "id": "trivia-v4-055",
+        "id": "trivia-v4-058",
         "type": "trivia",
         "categoryId": "screen-anime-games",
-        "answer": "千与千寻",
+        "answer": "星球大战",
         "aliases": [
-          "神隐少女"
+          "星战"
         ],
-        "body": "宫崎骏动画，少女误入神灵世界，父母变成猪，她在汤屋打工，最后救回父母。片中无脸男、汤婆婆和海上列车都是经典意象。它获得奥斯卡最佳动画长片，也是日本票房冠军，名字被夺走象征身份危机。",
+        "body": "科幻系列，有绝地武士、光剑、原力和死星，天行者家族的故事贯穿多部电影。1977 年第一部上映，光剑和原力成为流行文化符号。天行者家族、帝国和反抗军构成主线，前传和续集扩展世界观。2020年7月24日，据外媒报道，受北美疫情影响，未定名的新《星球大",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E5%8D%83%E4%B8%8E%E5%8D%83%E5%AF%BB/389041；百度百科；核验 2026-12-11",
+        "source": "https://wapbaike.baidu.com/item/%E6%98%9F%E7%90%83%E5%A4%A7%E6%88%98/33861；百度百科；核验 2026-12-11",
         "createdAt": "2026-12-11T11:14:05.852Z",
         "updatedAt": "2026-12-11T11:14:30.949Z",
         "reviewedAt": "2026-12-11T11:14:30.949Z",
@@ -248,11 +242,11 @@
           "type": "trivia"
         },
         "isNew": false,
-        "publishedDate": "2026-11-08",
+        "publishedDate": "2026-11-02",
         "pool": "old",
         "demo": false,
         "usedDates": [
-          "2026-11-08"
+          "2026-11-02"
         ]
       }
     },
@@ -262,32 +256,34 @@
       "categoryName": "体育与竞技",
       "label": "体育与竞技",
       "question": {
-        "id": "trivia-v6-826",
+        "id": "trivia-v4-065",
         "type": "trivia",
         "categoryId": "sports",
-        "answer": "环法自行车赛",
-        "aliases": [],
-        "body": "环法自行车（Tour de France），每年在法国及周边国家举行的多赛段公路自行车赛。1903年，首届这项运动在法国举行。20世纪50年代，随着环法赛事影响力扩大，来自美洲、大洋洲和俄罗斯的选手也开始在环法赛场上崭露头角。20世纪50年代末至90年代，雅克·安奎蒂尔、贝尔纳·希诺、艾迪·莫克斯、米格尔·安杜兰等车手先后统治环法赛事。20世纪90年末至21世纪初，环法赛事频繁陷入禁药丑闻，多名车手和车队因服用禁药而被禁赛。2013年，环法七冠王兰斯·阿姆斯特朗因为承认服用过兴奋剂，而导致自己的所有冠军头衔被剥夺，并且处以被终身禁赛。2014年，第101届这项运动上，中国车手计成获得了第164名，成为首位完成环法赛事的中国车手。",
+        "answer": "羽毛球",
+        "aliases": [
+          "羽毛球"
+        ],
+        "body": "隔着球网用球拍击打带羽毛的球，21 分制，落地或出界判分，奥运会正式项目。汤姆斯杯、尤伯杯和苏迪曼杯是重要团体赛事。球速可达每小时数百公里，风向影响很大，林丹和李宗伟是名将。当地时间2026年4月25日，世界羽联通过15分制改革，2027年1月启用。",
         "artist": "",
         "status": "reviewed",
         "version": 1,
-        "source": "https://wapbaike.baidu.com/item/%E7%8E%AF%E6%B3%95%E8%87%AA%E8%A1%8C%E8%BD%A6%E8%B5%9B；百度百科；核验 2026-12-12",
-        "demo": false,
-        "createdAt": "2026-12-11T19:55:57.175Z",
-        "updatedAt": "2026-12-31T21:46:46.548Z",
-        "reviewedAt": "2026-12-11T19:55:57.175Z",
-        "pool": "old",
-        "usedDate": "2027-01-01",
+        "source": "https://wapbaike.baidu.com/item/%E7%BE%BD%E6%AF%9B%E7%90%83/32511；百度百科；核验 2026-12-11",
+        "createdAt": "2026-12-11T11:14:05.852Z",
+        "updatedAt": "2026-12-11T11:14:30.949Z",
+        "reviewedAt": "2026-12-11T11:14:30.949Z",
         "typeLabel": "猜百科",
         "category": {
           "id": "sports",
           "name": "体育与竞技",
           "type": "trivia"
         },
+        "isNew": false,
+        "publishedDate": "2026-12-03",
+        "pool": "old",
+        "demo": false,
         "usedDates": [
-          "2027-01-01"
-        ],
-        "isNew": false
+          "2026-12-03"
+        ]
       }
     }
   ]

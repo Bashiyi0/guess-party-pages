@@ -3,7 +3,7 @@
     {
       "id": "life-food",
       "name": "生活与美食",
-      "count": 10,
+      "count": 11,
       "file": "custom/trivia/life-food.json"
     },
     {
@@ -53,7 +53,7 @@
     {
       "id": "pop",
       "name": "流行",
-      "count": 14,
+      "count": 15,
       "file": "custom/lyrics/pop.json"
     },
     {

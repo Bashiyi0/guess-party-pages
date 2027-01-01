@@ -6,7 +6,7 @@
     "name": "生活与美食",
     "type": "trivia"
   },
-  "count": 10,
+  "count": 11,
   "questions": [
     {
       "id": "trivia-dumpling",
@@ -306,6 +306,34 @@
       },
       "usedDates": [
         "2026-12-11"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "trivia-v6-008",
+      "type": "trivia",
+      "categoryId": "life-food",
+      "answer": "水煮鱼",
+      "aliases": [],
+      "body": "片是一道色香味俱全的地方传统名菜，制作原料主要有草鱼、豆芽、辣椒等。属于川菜，也称为江水煮江鱼。作为闻名全国的重庆特色菜，起源于渝北民间，发展于渝北食肆餐馆。其特色为“油而不腻、辣而不燥、麻而不苦、肉质滑嫩”。原始的这种美食是用水煮制而成，来自船工纤夫的粗放饮食方式。现代这种美食片可追溯至1983年，一位川菜世家出身的厨师在重庆厨艺大赛上凭此菜获奖，随后经改良于1985年前后基本定型。重庆原江北县翠云乡的餐饮从业者在借鉴近代川菜“水煮年肉”、“水煮肉片”的基础上，率先研究、制出了现代这种美食片。不久，这种美食片就逐渐风行于川东地区，乃至风靡全国，而重庆市渝北区成为当之无愧的这种美食片发源地。",
+      "artist": "",
+      "status": "reviewed",
+      "version": 1,
+      "source": "https://wapbaike.baidu.com/item/%E6%B0%B4%E7%85%AE%E9%B1%BC%E7%89%87/2822036?fromtitle=%E6%B0%B4%E7%85%AE%E9%B1%BC&fromid=30972；百度百科；核验 2026-12-12",
+      "demo": false,
+      "createdAt": "2026-12-11T19:55:57.175Z",
+      "updatedAt": "2027-01-01T22:03:09.139Z",
+      "reviewedAt": "2026-12-11T19:55:57.175Z",
+      "pool": "old",
+      "usedDate": "2027-01-02",
+      "typeLabel": "猜百科",
+      "category": {
+        "id": "life-food",
+        "name": "生活与美食",
+        "type": "trivia"
+      },
+      "usedDates": [
+        "2027-01-02"
       ],
       "isNew": false
     }

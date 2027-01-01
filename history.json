@@ -1,7 +1,66 @@
 {
   "timezone": "Asia/Shanghai",
-  "days": 83,
+  "days": 84,
   "history": [
+    {
+      "date": "2027-01-02",
+      "types": {
+        "trivia": {
+          "id": "trivia-v6-008",
+          "type": "trivia",
+          "categoryId": "life-food",
+          "answer": "水煮鱼",
+          "aliases": [],
+          "body": "片是一道色香味俱全的地方传统名菜，制作原料主要有草鱼、豆芽、辣椒等。属于川菜，也称为江水煮江鱼。作为闻名全国的重庆特色菜，起源于渝北民间，发展于渝北食肆餐馆。其特色为“油而不腻、辣而不燥、麻而不苦、肉质滑嫩”。原始的这种美食是用水煮制而成，来自船工纤夫的粗放饮食方式。现代这种美食片可追溯至1983年，一位川菜世家出身的厨师在重庆厨艺大赛上凭此菜获奖，随后经改良于1985年前后基本定型。重庆原江北县翠云乡的餐饮从业者在借鉴近代川菜“水煮年肉”、“水煮肉片”的基础上，率先研究、制出了现代这种美食片。不久，这种美食片就逐渐风行于川东地区，乃至风靡全国，而重庆市渝北区成为当之无愧的这种美食片发源地。",
+          "artist": "",
+          "status": "reviewed",
+          "version": 1,
+          "source": "https://wapbaike.baidu.com/item/%E6%B0%B4%E7%85%AE%E9%B1%BC%E7%89%87/2822036?fromtitle=%E6%B0%B4%E7%85%AE%E9%B1%BC&fromid=30972；百度百科；核验 2026-12-12",
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-11T19:55:57.175Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜百科",
+          "category": {
+            "id": "life-food",
+            "name": "生活与美食",
+            "type": "trivia"
+          },
+          "isNew": false,
+          "publishedDate": "2027-01-02"
+        },
+        "lyrics": {
+          "id": "lyrics-v4-012-mf391cf7107",
+          "type": "lyrics",
+          "categoryId": "pop",
+          "answer": "十年",
+          "aliases": [],
+          "body": "如果那两个字没有颤抖\n我不会发现 我难受\n怎么说出口\n也不过是分手\n如果对于明天没有要求\n牵牵手就像旅游\n成千上万个门口\n总有一个人要先走\n怀抱既然不能逗留\n何不在离开的时候\n一边享受 一边泪流\n十年之前\n我不认识你\n你不属于我\n我们还是一样\n陪在一个陌生人左右\n走过渐渐熟悉的街头\n十年之后\n我们是朋友\n还可以问候\n只是那种温柔\n再也找不到拥抱的理由\n情人最后难免沦为朋友\n怀抱既然不能逗留\n何不在离开的时候\n一边享受 一边泪流\n十年之前\n我不认识你\n你不属于我\n我们还是一样\n陪在一个陌生人左右\n走过渐渐熟悉的街头\n十年之后 我们是朋友\n还可以问候 只是那种温柔\n再也找不到拥抱的理由\n情人最后难免沦为朋友\n直到和你做了多年朋友\n才明白我的眼泪\n不是为你而流\n也为别人而流",
+          "artist": "陈奕迅",
+          "status": "reviewed",
+          "version": 2,
+          "source": "歌词来自 QQ 音乐公开歌词页；仅用于本项目猜歌词玩法。",
+          "language": "zh-CN",
+          "tags": [
+            "流行"
+          ],
+          "createdAt": "2026-12-11T19:55:57.175Z",
+          "updatedAt": "2026-12-14T12:41:51.444Z",
+          "reviewedAt": "2026-12-11T19:55:57.175Z",
+          "pool": "new",
+          "usedDate": null,
+          "typeLabel": "猜歌词",
+          "category": {
+            "id": "pop",
+            "name": "流行",
+            "type": "lyrics"
+          },
+          "isNew": false,
+          "publishedDate": "2027-01-02"
+        }
+      }
+    },
     {
       "date": "2027-01-01",
       "types": {
